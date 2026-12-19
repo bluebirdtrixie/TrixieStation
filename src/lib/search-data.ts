@@ -25,7 +25,12 @@ export const searchEntries: SearchableCatalogEntry[] = [
   ...shoreDwellers.map((entry) => ({ ...entry, category: "shore-dwellers" as const })),
   ...items.map((entry) => ({ ...entry, category: "items" as const })),
   ...furniture.map((entry) => ({ ...entry, category: "furniture" as const })),
-  ...neighbors.map((entry) => ({ ...entry, category: "neighbors" as const })),
+  ...neighbors.map((entry) => ({
+    ...entry,
+    category: "neighbors" as const,
+    description: entry.role,
+    keywords: entry.alias ? [{ en: entry.alias }] : [],
+  })),
   ...codes.map((entry) => ({
     ...entry,
     category: "codes" as const,
