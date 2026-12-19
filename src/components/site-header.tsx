@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -21,8 +22,14 @@ export function SiteHeader() {
 
   return (
     <header className="site-header page-shell">
-      <Link aria-label={`${t("brand")} — ${t("home")}`} className="brand" href="/">
+      <Link
+        aria-label={`${t("brand")} ${t("developmentStatus")} — ${t("home")}`}
+        className="brand"
+        href="/"
+      >
+        <Image alt="" height={28} src="/web-icon.png" width={28} />
         <span>{t("brand")}</span>
+        <span className="brand-status">{t("developmentStatus")}</span>
       </Link>
       <nav aria-label={t("menuLabel")} className="main-nav">
         {navigationItems.map((item) => {

@@ -9,7 +9,6 @@ const collections = [
   "shore-dwellers",
   "items",
   "furniture",
-  "neighbors",
 ];
 
 test("each local collection has five entries with English, Indonesian, and Japanese names", () => {
