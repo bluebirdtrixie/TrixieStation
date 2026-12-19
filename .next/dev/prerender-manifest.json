@@ -3,7 +3,10 @@
   "routes": {
     "/en": {},
     "/id": {},
-    "/ja": {}
+    "/ja": {},
+    "/en/codes": {},
+    "/id/codes": {},
+    "/ja/codes": {}
   },
   "dynamicRoutes": {
     "/[locale]": {
@@ -13,6 +16,15 @@
       "fallbackRevalidate": false,
       "fallbackSourceRoute": "/[locale]",
       "routeRegex": "^\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    },
+    "/[locale]/codes": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/[locale]/codes",
+      "routeRegex": "^\\/([^/]+?)\\/codes(?:\\/)?$",
       "allowHeader": []
     }
   },

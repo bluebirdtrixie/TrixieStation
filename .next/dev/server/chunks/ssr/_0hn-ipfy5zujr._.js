@@ -261,7 +261,7 @@ function SearchBox() {
                                 category: tNavigation(categoryKey)
                             }),
                             className: "search-result",
-                            href: `${categoryRoutes[entry.category]}/${entry.slug}`,
+                            href: entry.category === "codes" ? categoryRoutes.codes : `${categoryRoutes[entry.category]}/${entry.slug}`,
                             onClick: ()=>setQuery(""),
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
@@ -272,7 +272,7 @@ function SearchBox() {
                                     width: 40
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/search-box.tsx",
-                                    lineNumber: 105,
+                                    lineNumber: 109,
                                     columnNumber: 19
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -283,7 +283,7 @@ function SearchBox() {
                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(entry.name, locale)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/search-box.tsx",
-                                            lineNumber: 113,
+                                            lineNumber: 117,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -291,13 +291,13 @@ function SearchBox() {
                                             children: tNavigation(categoryKey)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/search-box.tsx",
-                                            lineNumber: 116,
+                                            lineNumber: 120,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/search-box.tsx",
-                                    lineNumber: 112,
+                                    lineNumber: 116,
                                     columnNumber: 19
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
@@ -306,7 +306,7 @@ function SearchBox() {
                                     size: 15
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/search-box.tsx",
-                                    lineNumber: 120,
+                                    lineNumber: 124,
                                     columnNumber: 19
                                 }, this)
                             ]

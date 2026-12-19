@@ -31,6 +31,14 @@
       "namedRegex": "^/(?<nxtPlocale>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/[locale]/codes",
+      "regex": "^/([^/]+?)/codes(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/codes(?:/)?$"
+    },
+    {
       "page": "/[locale]/opengraph-image",
       "regex": "^/([^/]+?)/opengraph\\-image(?:/)?$",
       "routeKeys": {

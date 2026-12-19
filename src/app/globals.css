@@ -733,6 +733,111 @@ a {
   line-height: 1.6;
 }
 
+.codes-page {
+  padding-block: 58px 74px;
+}
+
+.codes-page-heading {
+  max-width: 680px;
+  margin-bottom: 27px;
+}
+
+.codes-page-heading .eyebrow {
+  margin-bottom: 11px;
+}
+
+.codes-page-heading .section-description {
+  margin-top: 9px;
+}
+
+.code-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.code-card {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.code-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.code-card-value {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 620;
+  letter-spacing: 0.015em;
+}
+
+.code-status {
+  flex: 0 0 auto;
+  padding: 4px 8px;
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border));
+  border-radius: 999px;
+  color: var(--primary);
+  font-size: 10px;
+}
+
+.code-status-expired {
+  border-color: var(--border);
+  color: var(--text-subtle);
+}
+
+.code-reward {
+  margin: 16px 0 0;
+  color: var(--foreground);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.code-expiry {
+  margin: 8px 0 13px;
+  color: var(--text-subtle);
+  font-size: 11px;
+}
+
+.redeem-panel {
+  margin-top: 26px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+
+.redeem-panel h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 590;
+}
+
+.redeem-panel p {
+  margin: 9px 0 0;
+  color: var(--text-subtle);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.code-community-note {
+  margin: 13px 0 0;
+  color: var(--text-subtle);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
 .reward-entry {
   padding: 16px;
   border: 1px solid var(--border);
@@ -780,7 +885,7 @@ a {
   font-size: 12px;
 }
 
-.reward-warning {
+.reward-description {
   margin: 12px 0 0;
   color: var(--text-subtle);
   font-size: 11px;
@@ -1085,6 +1190,19 @@ a {
   .site-footer {
     display: block;
     padding-block: 19px 27px;
+  }
+
+  .codes-page {
+    padding-block: 42px 58px;
+  }
+
+  .code-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .code-card {
+    padding: 15px;
   }
 
   .site-footer a {

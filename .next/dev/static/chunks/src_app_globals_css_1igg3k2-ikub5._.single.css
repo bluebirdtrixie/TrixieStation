@@ -1779,6 +1779,120 @@ a {
   line-height: 1.6;
 }
 
+.codes-page {
+  padding-block: 58px 74px;
+}
+
+.codes-page-heading {
+  max-width: 680px;
+  margin-bottom: 27px;
+}
+
+.codes-page-heading .eyebrow {
+  margin-bottom: 11px;
+}
+
+.codes-page-heading .section-description {
+  margin-top: 9px;
+}
+
+.code-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  display: grid;
+}
+
+.code-card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 14px;
+  align-content: start;
+  min-width: 0;
+  padding: 17px;
+  display: grid;
+}
+
+.code-card-heading {
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.code-card-value {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  font-family: var(--font-mono);
+  letter-spacing: .015em;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 620;
+}
+
+.code-status {
+  border: 1px solid var(--primary);
+  flex: none;
+  padding: 4px 8px;
+}
+
+@supports (color: color-mix(in lab, red, red)) {
+  .code-status {
+    border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border));
+  }
+}
+
+.code-status {
+  color: var(--primary);
+  border-radius: 999px;
+  font-size: 10px;
+}
+
+.code-status-expired {
+  border-color: var(--border);
+  color: var(--text-subtle);
+}
+
+.code-reward {
+  color: var(--foreground);
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.code-expiry {
+  color: var(--text-subtle);
+  margin: 8px 0 13px;
+  font-size: 11px;
+}
+
+.redeem-panel {
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  border-radius: 14px;
+  margin-top: 26px;
+  padding: 20px;
+}
+
+.redeem-panel h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 590;
+}
+
+.redeem-panel p {
+  color: var(--text-subtle);
+  margin: 9px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.code-community-note {
+  color: var(--text-subtle);
+  margin: 13px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
 .reward-entry {
   border: 1px solid var(--border);
   background: var(--card);
@@ -1835,7 +1949,7 @@ a {
   font-size: 12px;
 }
 
-.reward-warning {
+.reward-description {
   color: var(--text-subtle);
   margin: 12px 0 0;
   font-size: 11px;
@@ -2137,6 +2251,19 @@ a {
   .site-footer {
     padding-block: 19px 27px;
     display: block;
+  }
+
+  .codes-page {
+    padding-block: 42px 58px;
+  }
+
+  .code-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .code-card {
+    padding: 15px;
   }
 
   .site-footer a {

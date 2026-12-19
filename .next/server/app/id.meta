@@ -6,16 +6,17 @@
   },
   "segmentPaths": [
     "/_tree",
+    "/$d$locale",
     "/$d$locale/__PAGE__"
   ],
   "prefetchHints": {
     "hints": 64,
     "slots": {
       "children": {
-        "hints": 96,
+        "hints": 32,
         "slots": {
           "children": {
-            "hints": 160,
+            "hints": 128,
             "slots": null
           }
         }

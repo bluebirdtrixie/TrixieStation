@@ -1,5 +1,6 @@
 {
   "/[locale]/[...path]/page": "app/[locale]/[...path]/page.js",
+  "/[locale]/codes/page": "app/[locale]/codes/page.js",
   "/[locale]/opengraph-image/route": "app/[locale]/opengraph-image/route.js",
   "/[locale]/page": "app/[locale]/page.js",
   "/_global-error/page": "app/_global-error/page.js",
