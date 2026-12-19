@@ -65,26 +65,36 @@ export async function generateMetadata({
 
   if (neighbor.birthday) {
     details.push(
-      t("metadataBirthdaySummary", {
+      t(
+        neighbor.birthday.status === "unverified"
+          ? "metadataBirthdayUnverifiedSummary"
+          : "metadataBirthdaySummary",
+        {
         date: formatBirthdayDate(
           neighbor.birthday.month,
           neighbor.birthday.day,
           locale,
           "long",
         ),
-      }),
+        },
+      ),
     );
   }
 
-  const favorites = (neighbor.favoriteGifts ?? []).map((id) => {
-    const item = itemsById.get(id);
-    if (!item) {
-      throw new Error(
-        `Neighbor "${neighbor.slug}" references unknown item "${id}".`,
-      );
-    }
-    return getLocalizedText(item.name, locale);
-  });
+  const favorites = [
+    ...(neighbor.favoriteGifts ?? []).map((id) => {
+      const item = itemsById.get(id);
+      if (!item) {
+        throw new Error(
+          `Neighbor "${neighbor.slug}" references unknown item "${id}".`,
+        );
+      }
+      return getLocalizedText(item.name, locale);
+    }),
+    ...(neighbor.favoriteGiftNames ?? []).map((gift) =>
+      getLocalizedText(gift, locale),
+    ),
+  ];
   if (favorites.length > 0) {
     details.push(
       t("metadataFavoritesSummary", { favorites: favorites.join(", ") }),
@@ -143,7 +153,9 @@ export default async function NeighborDetailPage({
     ? formatBirthdayDate(birthday.month, birthday.day, locale, "long")
     : null;
   const daysUntilBirthday = birthday
-    ? getDaysUntilBirthday(birthday.month, birthday.day)
+    ? birthday.status === "unverified"
+      ? null
+      : getDaysUntilBirthday(birthday.month, birthday.day)
     : null;
   const t = await getTranslations({ locale, namespace: "neighborProfile" });
   const tNavigation = await getTranslations({ locale, namespace: "navigation" });

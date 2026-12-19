@@ -86,7 +86,7 @@ function getSectionReveal(index, reducedMotion) {
 function getTagId(slug, kind, index) {
     return `${slug}-${kind}-${index}`;
 }
-function PreferencePanel({ groups, kind, neighborSlug, locale }) {
+function PreferencePanel({ groups, kind, neighborSlug, hasGifting, locale }) {
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["useTranslations"])("neighborProfile");
     const prefersReducedMotion = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useReducedMotion"])() === true;
     const [expandedTags, setExpandedTags] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])({});
@@ -99,15 +99,15 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                 children: title
             }, void 0, false, {
                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                lineNumber: 106,
+                lineNumber: 108,
                 columnNumber: 7
             }, this),
             groups.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                 className: "neighbor-data-empty",
-                children: t("noPreferenceData")
+                children: hasGifting === false ? t("noGiftingSystem") : t("noPreferenceData")
             }, void 0, false, {
                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                lineNumber: 108,
+                lineNumber: 110,
                 columnNumber: 9
             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "neighbor-preference-groups",
@@ -143,10 +143,10 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/neighbor-profile.tsx",
-                                        lineNumber: 143,
+                                        lineNumber: 149,
                                         columnNumber: 19
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    previewItems.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         "aria-hidden": "true",
                                         className: "neighbor-preference-preview",
                                         children: previewItems.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
@@ -157,23 +157,23 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                                 width: 24
                                             }, item.id, false, {
                                                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                lineNumber: 149,
-                                                columnNumber: 23
+                                                lineNumber: 156,
+                                                columnNumber: 25
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/neighbor-profile.tsx",
-                                        lineNumber: 144,
-                                        columnNumber: 19
+                                        lineNumber: 151,
+                                        columnNumber: 21
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    group.items.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "neighbor-preference-count",
                                         children: t("itemCount", {
                                             count: group.items.length
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/neighbor-profile.tsx",
-                                        lineNumber: 159,
-                                        columnNumber: 19
+                                        lineNumber: 168,
+                                        columnNumber: 21
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$down$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronDown$3e$__["ChevronDown"], {
                                         "aria-hidden": "true",
@@ -181,13 +181,13 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                         size: 16
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/neighbor-profile.tsx",
-                                        lineNumber: 162,
+                                        lineNumber: 172,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                                lineNumber: 131,
+                                lineNumber: 137,
                                 columnNumber: 17
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$components$2f$AnimatePresence$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimatePresence"], {
@@ -227,7 +227,7 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                             children: t("noItemsForTag")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 196,
+                                            lineNumber: 206,
                                             columnNumber: 25
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "neighbor-tag-items",
@@ -237,12 +237,12 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                                     size: "small"
                                                 }, item.id, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 202,
+                                                    lineNumber: 212,
                                                     columnNumber: 29
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 200,
+                                            lineNumber: 210,
                                             columnNumber: 25
                                         }, this),
                                         group.items.length > expandedItems.length && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -259,42 +259,42 @@ function PreferencePanel({ groups, kind, neighborSlug, locale }) {
                                                     size: 14
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 223,
+                                                    lineNumber: 233,
                                                     columnNumber: 27
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 212,
+                                            lineNumber: 222,
                                             columnNumber: 25
                                         }, this)
                                     ]
                                 }, tagId, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 170,
+                                    lineNumber: 180,
                                     columnNumber: 21
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                                lineNumber: 168,
+                                lineNumber: 178,
                                 columnNumber: 17
                             }, this)
                         ]
                     }, `${tagId}-${group.tag}`, true, {
                         fileName: "[project]/src/components/neighbor-profile.tsx",
-                        lineNumber: 125,
+                        lineNumber: 131,
                         columnNumber: 15
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                lineNumber: 110,
+                lineNumber: 116,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/neighbor-profile.tsx",
-        lineNumber: 105,
+        lineNumber: 107,
         columnNumber: 5
     }, this);
 }
@@ -313,20 +313,20 @@ function NeighborItemLink({ item, locale, size }) {
                 width: size === "large" ? 52 : 40
             }, void 0, false, {
                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                lineNumber: 255,
+                lineNumber: 265,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                 children: name
             }, void 0, false, {
                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                lineNumber: 262,
+                lineNumber: 272,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/neighbor-profile.tsx",
-        lineNumber: 250,
+        lineNumber: 260,
         columnNumber: 5
     }, this);
 }
@@ -336,7 +336,9 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
     const name = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(neighbor.name, locale);
     const portrait = neighbor.portrait ?? neighbor.image;
     const favoriteIds = neighbor.favoriteGifts ?? [];
+    const favoriteGiftNames = neighbor.favoriteGiftNames ?? [];
     const favoriteItems = favoriteIds.map((id)=>getReference(itemsById, id, "item", neighbor.slug));
+    const favoriteCount = favoriteItems.length + favoriteGiftNames.length;
     const decorations = (neighbor.decorations ?? []).map((id)=>getReference(furnitureById, id, "decoration", neighbor.slug));
     const signatureRecipe = neighbor.signatureRecipe;
     const routine = [
@@ -352,7 +354,8 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
             "evening",
             "night"
         ].indexOf(right.time));
-    const countdown = daysUntilBirthday === null ? t("birthdayUnknown") : daysUntilBirthday === 0 ? t("birthdayToday") : t("birthdayInDays", {
+    const birthdayUnverified = neighbor.birthday?.status === "unverified";
+    const countdown = birthdayUnverified ? t("birthdayUnverified") : daysUntilBirthday === null ? t("birthdayUnknown") : daysUntilBirthday === 0 ? t("birthdayToday") : t("birthdayInDays", {
         count: daysUntilBirthday
     });
     const motionHover = prefersReducedMotion ? undefined : {
@@ -380,12 +383,12 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                 width: 280
                             }, void 0, false, {
                                 fileName: "[project]/src/components/neighbor-profile.tsx",
-                                lineNumber: 314,
+                                lineNumber: 328,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 313,
+                            lineNumber: 327,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -398,7 +401,7 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: name
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 327,
+                                            lineNumber: 341,
                                             columnNumber: 15
                                         }, this),
                                         neighbor.gender && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -407,13 +410,40 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: neighbor.gender === "female" ? "♀" : "♂"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 329,
+                                            lineNumber: 343,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 326,
+                                    lineNumber: 340,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    className: "neighbor-role",
+                                    children: [
+                                        (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(neighbor.role, locale),
+                                        neighbor.galaxy && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    "aria-hidden": "true",
+                                                    children: " · "
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/neighbor-profile.tsx",
+                                                    lineNumber: 355,
+                                                    columnNumber: 19
+                                                }, this),
+                                                neighbor.galaxy
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/neighbor-profile.tsx",
+                                            lineNumber: 354,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/components/neighbor-profile.tsx",
+                                    lineNumber: 351,
                                     columnNumber: 13
                                 }, this),
                                 neighbor.alias && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -423,7 +453,7 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                     })
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 338,
+                                    lineNumber: 361,
                                     columnNumber: 15
                                 }, this),
                                 neighbor.traits && neighbor.traits.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -434,12 +464,12 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: trait
                                         }, trait, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 345,
+                                            lineNumber: 368,
                                             columnNumber: 19
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 343,
+                                    lineNumber: 366,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -456,35 +486,35 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             size: 15
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 355,
+                                                            lineNumber: 378,
                                                             columnNumber: 19
                                                         }, this),
                                                         t("birthday")
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 354,
+                                                    lineNumber: 377,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                     children: birthdayDateShort ?? t("birthdayUnknown")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 358,
+                                                    lineNumber: 381,
                                                     columnNumber: 17
                                                 }, this),
-                                                daysUntilBirthday !== null && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                birthdayDateShort && (daysUntilBirthday !== null || birthdayUnverified) && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "neighbor-stat-detail",
                                                     children: countdown
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 360,
-                                                    columnNumber: 19
+                                                    lineNumber: 384,
+                                                    columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 353,
+                                            lineNumber: 376,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -498,14 +528,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             size: 15
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 366,
+                                                            lineNumber: 390,
                                                             columnNumber: 19
                                                         }, this),
                                                         t("favorites")
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 365,
+                                                    lineNumber: 389,
                                                     columnNumber: 17
                                                 }, this),
                                                 favoriteItems.length > 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -518,27 +548,35 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             width: 28
                                                         }, item.id, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 375,
+                                                            lineNumber: 399,
                                                             columnNumber: 23
                                                         }, this))
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 370,
+                                                    lineNumber: 394,
                                                     columnNumber: 19
-                                                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                    children: t("noFavoriteData")
+                                                }, this) : null,
+                                                favoriteGiftNames.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    className: "neighbor-favorite-name-preview",
+                                                    children: favoriteGiftNames.slice(0, 3).map((gift)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(gift, locale)).join(", ")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 385,
+                                                    lineNumber: 410,
                                                     columnNumber: 19
                                                 }, this),
-                                                favoriteItems.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                favoriteCount === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                    children: neighbor.hasGifting === false ? t("noGiftingSystem") : t("noFavoriteData")
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/neighbor-profile.tsx",
+                                                    lineNumber: 418,
+                                                    columnNumber: 19
+                                                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                     children: t("favoriteCount", {
-                                                        count: favoriteItems.length
+                                                        count: favoriteCount
                                                     })
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 388,
+                                                    lineNumber: 424,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -551,19 +589,19 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             size: 14
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 394,
+                                                            lineNumber: 430,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 392,
+                                                    lineNumber: 428,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 364,
+                                            lineNumber: 388,
                                             columnNumber: 15
                                         }, this),
                                         signatureRecipe ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$i18n$2f$navigation$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Link"], {
@@ -581,14 +619,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             size: 15
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 407,
+                                                            lineNumber: 443,
                                                             columnNumber: 21
                                                         }, this),
                                                         t("signatureRecipe")
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 406,
+                                                    lineNumber: 442,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
@@ -599,14 +637,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                     width: 34
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 410,
+                                                    lineNumber: 446,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(signatureRecipe.name, locale)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 417,
+                                                    lineNumber: 453,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -614,13 +652,13 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                     children: t("signatureRecipe")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 418,
+                                                    lineNumber: 454,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 399,
+                                            lineNumber: 435,
                                             columnNumber: 17
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "neighbor-profile-stat",
@@ -633,45 +671,45 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                             size: 15
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 425,
+                                                            lineNumber: 461,
                                                             columnNumber: 21
                                                         }, this),
                                                         t("signatureRecipe")
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 424,
+                                                    lineNumber: 460,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                     children: t("noSignatureRecipeData")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 428,
+                                                    lineNumber: 464,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 423,
+                                            lineNumber: 459,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 352,
+                                    lineNumber: 375,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 325,
+                            lineNumber: 339,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                    lineNumber: 308,
+                    lineNumber: 322,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2d$async$2f$proxy$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["motion"].section, {
@@ -688,14 +726,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                     size: 19
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 442,
+                                    lineNumber: 478,
                                     columnNumber: 13
                                 }, this),
                                 t("giftPreferences")
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 441,
+                            lineNumber: 477,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -708,62 +746,77 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: t("favoriteGifts")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 447,
+                                            lineNumber: 483,
                                             columnNumber: 15
                                         }, this),
-                                        favoriteItems.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        favoriteCount === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "neighbor-data-empty",
-                                            children: t("noFavoriteData")
+                                            children: neighbor.hasGifting === false ? t("noGiftingSystem") : t("noFavoriteData")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 449,
+                                            lineNumber: 485,
                                             columnNumber: 17
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "neighbor-favorite-grid",
-                                            children: favoriteItems.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(NeighborItemLink, {
-                                                    item: item,
-                                                    locale: locale,
-                                                    size: "large"
-                                                }, item.id, false, {
-                                                    fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 453,
-                                                    columnNumber: 21
-                                                }, this))
-                                        }, void 0, false, {
+                                            children: [
+                                                favoriteItems.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(NeighborItemLink, {
+                                                        item: item,
+                                                        locale: locale,
+                                                        size: "large"
+                                                    }, item.id, false, {
+                                                        fileName: "[project]/src/components/neighbor-profile.tsx",
+                                                        lineNumber: 493,
+                                                        columnNumber: 21
+                                                    }, this)),
+                                                favoriteGiftNames.map((gift, index)=>{
+                                                    const giftName = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(gift, locale);
+                                                    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "neighbor-gift-name",
+                                                        children: giftName
+                                                    }, `${giftName}-${index}`, false, {
+                                                        fileName: "[project]/src/components/neighbor-profile.tsx",
+                                                        lineNumber: 503,
+                                                        columnNumber: 23
+                                                    }, this);
+                                                })
+                                            ]
+                                        }, void 0, true, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 451,
+                                            lineNumber: 491,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 446,
+                                    lineNumber: 482,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(PreferencePanel, {
                                     groups: neighbor.likes ?? [],
+                                    hasGifting: neighbor.hasGifting,
                                     kind: "likes",
                                     locale: locale,
                                     neighborSlug: neighbor.slug
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 463,
+                                    lineNumber: 514,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(PreferencePanel, {
                                     groups: neighbor.dislikes ?? [],
+                                    hasGifting: neighbor.hasGifting,
                                     kind: "dislikes",
                                     locale: locale,
                                     neighborSlug: neighbor.slug
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 469,
+                                    lineNumber: 521,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 445,
+                            lineNumber: 481,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -771,13 +824,13 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                             children: t("preferenceNote")
                         }, void 0, false, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 476,
+                            lineNumber: 529,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                    lineNumber: 435,
+                    lineNumber: 471,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -796,14 +849,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             size: 19
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 486,
+                                            lineNumber: 539,
                                             columnNumber: 15
                                         }, this),
                                         t("birthdayRoutine")
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 485,
+                                    lineNumber: 538,
                                     columnNumber: 13
                                 }, this),
                                 birthdayDateLong ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -813,27 +866,27 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: birthdayDateLong
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 491,
+                                            lineNumber: 544,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             children: countdown
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 492,
+                                            lineNumber: 545,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 490,
+                                    lineNumber: 543,
                                     columnNumber: 15
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "neighbor-data-empty",
                                     children: t("birthdayUnknown")
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 495,
+                                    lineNumber: 548,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -843,7 +896,7 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: t("routine")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 498,
+                                            lineNumber: 551,
                                             columnNumber: 15
                                         }, this),
                                         routine.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -851,7 +904,7 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             children: t("noRoutineData")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 500,
+                                            lineNumber: 553,
                                             columnNumber: 17
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
                                             children: routine.map((slot)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -863,14 +916,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                                     size: 15
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                                    lineNumber: 506,
+                                                                    lineNumber: 559,
                                                                     columnNumber: 25
                                                                 }, this),
                                                                 t(`times.${slot.time}`)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 505,
+                                                            lineNumber: 558,
                                                             columnNumber: 23
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -880,37 +933,37 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                                                     size: 14
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                                    lineNumber: 510,
+                                                                    lineNumber: 563,
                                                                     columnNumber: 25
                                                                 }, this),
                                                                 (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$catalog$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getLocalizedText"])(slot.location, locale)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                            lineNumber: 509,
+                                                            lineNumber: 562,
                                                             columnNumber: 23
                                                         }, this)
                                                     ]
                                                 }, `${slot.time}-${slot.location.en}`, true, {
                                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                                    lineNumber: 504,
+                                                    lineNumber: 557,
                                                     columnNumber: 21
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 502,
+                                            lineNumber: 555,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 497,
+                                    lineNumber: 550,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 480,
+                            lineNumber: 533,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2d$async$2f$proxy$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["motion"].section, {
@@ -926,14 +979,14 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             size: 19
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 526,
+                                            lineNumber: 579,
                                             columnNumber: 15
                                         }, this),
                                         t("planetDecorations")
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 525,
+                                    lineNumber: 578,
                                     columnNumber: 13
                                 }, this),
                                 decorations.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -941,7 +994,7 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                     children: t("noDecorationData")
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 530,
+                                    lineNumber: 583,
                                     columnNumber: 15
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "neighbor-decoration-grid",
@@ -951,35 +1004,35 @@ function NeighborProfile({ neighbor, locale, birthdayDateShort, birthdayDateLong
                                             size: "large"
                                         }, item.id, false, {
                                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                                            lineNumber: 536,
+                                            lineNumber: 589,
                                             columnNumber: 19
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                                    lineNumber: 534,
+                                    lineNumber: 587,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/neighbor-profile.tsx",
-                            lineNumber: 520,
+                            lineNumber: 573,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/neighbor-profile.tsx",
-                    lineNumber: 479,
+                    lineNumber: 532,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/neighbor-profile.tsx",
-            lineNumber: 307,
+            lineNumber: 321,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/neighbor-profile.tsx",
-        lineNumber: 306,
+        lineNumber: 320,
         columnNumber: 5
     }, this);
 }
