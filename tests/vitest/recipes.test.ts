@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { recipesSchema, recipeSchema } from "../../src/lib/recipe-schema";
+import { getRecipeInstructions } from "../../src/lib/recipe-format";
 import { getRecipeName, recipes } from "../../src/lib/recipes";
 import {
   aggregateBatchIngredients,
@@ -106,6 +107,21 @@ describe("recipe data validation", () => {
         ingredients: [{ type: "item", itemId: "wheat", qty: 0 }],
       }),
     ).toThrow();
+  });
+});
+
+describe("recipe instructions", () => {
+  it("uses localized instructions and falls back to English when a translation is empty", () => {
+    const recipe = makeRecipe({
+      howToMake: {
+        en: ["Add rice and milk."],
+        id: ["Masukkan nasi dan susu."],
+        ja: [],
+      },
+    });
+
+    expect(getRecipeInstructions(recipe, "id")).toEqual(["Masukkan nasi dan susu."]);
+    expect(getRecipeInstructions(recipe, "ja")).toEqual(["Add rice and milk."]);
   });
 });
 

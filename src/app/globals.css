@@ -3368,6 +3368,20 @@ a {
   gap: 8px;
 }
 
+.recipe-method-steps {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding-left: 20px;
+  color: var(--text-subtle);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.recipe-method-steps li::marker {
+  color: var(--primary);
+}
+
 .recipe-generic-expansion {
   border-radius: 9px;
 }

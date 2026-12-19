@@ -17,7 +17,11 @@ import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { getLocalizedText } from "@/lib/catalog";
 import { isRecipeComplete } from "@/lib/recipe-domain";
-import { getRecipeImagePath, getRecipeName } from "@/lib/recipe-format";
+import {
+  getRecipeImagePath,
+  getRecipeInstructions,
+  getRecipeName,
+} from "@/lib/recipe-format";
 import { getRecipeBySlug, recipes } from "@/lib/recipes";
 import type { RecipeItem } from "@/types/catalog";
 import itemsData from "../../../../../data/items.json";
@@ -85,6 +89,7 @@ export default async function RecipeDetailPage({
   if (!recipe) notFound();
   const t = await getTranslations({ locale, namespace: "recipesPage" });
   const name = getRecipeName(recipe, locale);
+  const instructions = getRecipeInstructions(recipe, locale);
   const recipeIndex = recipes.findIndex(({ slug: recipeSlug }) => recipeSlug === slug);
   const previous = recipes[recipeIndex - 1];
   const next = recipes[recipeIndex + 1];
@@ -206,6 +211,13 @@ export default async function RecipeDetailPage({
                   </div>
                 </div>
               </>
+            ) : null}
+            {instructions.length ? (
+              <ol className="recipe-method-steps">
+                {instructions.map((instruction, index) => (
+                  <li key={`${recipe.id}-${index}`}>{instruction}</li>
+                ))}
+              </ol>
             ) : (
               <p className="recipe-data-empty">{t("detail.dataNotAvailable")}</p>
             )}
