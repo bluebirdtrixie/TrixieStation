@@ -1,0 +1,57 @@
+[
+  {
+    "id": "item-flour",
+    "slug": "cloud-flour",
+    "name": { "en": "Cloud Flour", "id": "Tepung Awan", "ja": "くものこな" },
+    "description": { "en": "Placeholder material. Replace with verified game data.", "id": "Contoh bahan. Ganti dengan data game yang terverifikasi.", "ja": "素材の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "material",
+    "uses": { "en": "Used in sample baking recipes.", "id": "Dipakai dalam contoh resep panggang.", "ja": "サンプルの焼き菓子レシピに使います。" },
+    "sources": [{ "en": "Sample market stall", "id": "Kios contoh", "ja": "サンプル市場の屋台" }],
+    "usedIn": ["recipe-01", "recipe-03", "recipe-05"]
+  },
+  {
+    "id": "item-moonmilk",
+    "slug": "moonmilk",
+    "name": { "en": "Moonmilk", "id": "Susu Bulan", "ja": "ムーンミルク" },
+    "description": { "en": "Placeholder material. Replace with verified game data.", "id": "Contoh bahan. Ganti dengan data game yang terverifikasi.", "ja": "素材の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "material",
+    "uses": { "en": "Used in sample drinks and desserts.", "id": "Dipakai dalam contoh minuman dan pencuci mulut.", "ja": "サンプルの飲み物やデザートに使います。" },
+    "sources": [{ "en": "Sample garden plot", "id": "Kebun contoh", "ja": "サンプル菜園" }],
+    "usedIn": ["recipe-02", "recipe-05"]
+  },
+  {
+    "id": "item-cloudberry",
+    "slug": "cloudberry",
+    "name": { "en": "Cloudberry", "id": "Buah Awan", "ja": "クラウドベリー" },
+    "description": { "en": "Placeholder plant. Replace with verified game data.", "id": "Contoh tanaman. Ganti dengan data game yang terverifikasi.", "ja": "植物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "plant",
+    "uses": { "en": "Used in sample desserts and meals.", "id": "Dipakai dalam contoh hidangan dan pencuci mulut.", "ja": "サンプルの料理やデザートに使います。" },
+    "sources": [{ "en": "Sample meadow", "id": "Padang rumput contoh", "ja": "サンプル草原" }],
+    "usedIn": ["recipe-01", "recipe-04"]
+  },
+  {
+    "id": "item-lantern-leaf",
+    "slug": "lantern-leaf",
+    "name": { "en": "Lantern Leaf", "id": "Daun Lentera", "ja": "ランタンリーフ" },
+    "description": { "en": "Placeholder plant. Replace with verified game data.", "id": "Contoh tanaman. Ganti dengan data game yang terverifikasi.", "ja": "植物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "plant",
+    "uses": { "en": "Used in sample drinks and soups.", "id": "Dipakai dalam contoh minuman dan sup.", "ja": "サンプルの飲み物やスープに使います。" },
+    "sources": [{ "en": "Sample garden plot", "id": "Kebun contoh", "ja": "サンプル菜園" }],
+    "usedIn": ["recipe-02", "recipe-04"]
+  },
+  {
+    "id": "item-stardust",
+    "slug": "stardust",
+    "name": { "en": "Stardust", "id": "Debu Bintang", "ja": "星のかけら" },
+    "description": { "en": "Placeholder material. Replace with verified game data.", "id": "Contoh bahan. Ganti dengan data game yang terverifikasi.", "ja": "素材の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "material",
+    "uses": { "en": "Used in a sample special recipe.", "id": "Dipakai dalam contoh resep spesial.", "ja": "サンプルの特別なレシピに使います。" },
+    "sources": [{ "en": "Sample night market", "id": "Pasar malam contoh", "ja": "サンプル夜市" }],
+    "usedIn": ["recipe-03"]
+  }
+]

@@ -1,0 +1,4 @@
+Browser-rendered check at 1024x768:
+- The navigation, hero heading, and player search are visible and aligned.
+- The default Aster profile is rendered below the search area.
+- The five category links are present and navigate to their corresponding page sections.

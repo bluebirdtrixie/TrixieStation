@@ -1,0 +1,50 @@
+{
+  "contract": "docs/superpowers/specs/2026-12-19-stringify-inspired-analytics-design.md",
+  "targetViewports": ["1024x768", "390x844"],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Search input has a connected label, navigation uses links, result selection uses buttons, and keyboard focus on the search action has a visible 3px outline."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Rendered and checked at 1024x768 and 390x844; the mobile page content did not overflow horizontally."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "not-applicable",
+      "reason": "The page uses synchronous local sample data and has no loading request."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "Submitting a blank search shows a prompt to enter a player name and clears prior results."
+    },
+    "error": {
+      "status": "not-applicable",
+      "reason": "The page has no network or persistence operation that can fail."
+    },
+    "partial": {
+      "status": "not-applicable",
+      "reason": "The page displays a fixed local demo dataset and does not load partial remote data."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Searching for Northstar returns a result; selecting it updates the profile name, rank, win rate, and K/D."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "The demo has no accounts, private data, or permission-gated actions."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "1024x768",
+      "artifact": "1024x768.png",
+      "observation": "The desktop screenshot shows the navigation and centered search hero; the player summary starts below the initial viewport."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "browser-390x844.txt",
+      "observation": "The mobile browser view showed a wrapped heading, usable navigation, and a fitting search control."
+    }
+  ]
+}

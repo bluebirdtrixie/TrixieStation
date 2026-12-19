@@ -1,0 +1,62 @@
+[
+  {
+    "id": "recipe-01",
+    "slug": "cloudlet-cookies",
+    "name": { "en": "Cloudlet Cookies", "id": "Kue Awan", "ja": "クラウドクッキー" },
+    "description": { "en": "Placeholder recipe entry. Replace with verified game data.", "id": "Contoh resep. Ganti dengan data game yang terverifikasi.", "ja": "レシピの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "common",
+    "cuisine": "baked",
+    "ingredients": [{ "itemId": "item-flour", "qty": 2 }, { "itemId": "item-cloudberry", "qty": 1 }],
+    "kitchenware": "oven",
+    "likedBy": ["neighbor-01"]
+  },
+  {
+    "id": "recipe-02",
+    "slug": "moonmilk-tea",
+    "name": { "en": "Moonmilk Tea", "id": "Teh Susu Bulan", "ja": "ムーンミルクティー" },
+    "description": { "en": "Placeholder recipe entry. Replace with verified game data.", "id": "Contoh resep. Ganti dengan data game yang terverifikasi.", "ja": "レシピの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "uncommon",
+    "cuisine": "drink",
+    "ingredients": [{ "itemId": "item-moonmilk", "qty": 1 }, { "itemId": "item-lantern-leaf", "qty": 1 }],
+    "kitchenware": "kettle",
+    "likedBy": ["neighbor-02"]
+  },
+  {
+    "id": "recipe-03",
+    "slug": "starlight-tart",
+    "name": { "en": "Starlight Tart", "id": "Pai Cahaya Bintang", "ja": "星明かりのタルト" },
+    "description": { "en": "Placeholder recipe entry. Replace with verified game data.", "id": "Contoh resep. Ganti dengan data game yang terverifikasi.", "ja": "レシピの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "rare",
+    "cuisine": "dessert",
+    "ingredients": [{ "itemId": "item-flour", "qty": 1 }, { "itemId": "item-stardust", "qty": 2 }],
+    "kitchenware": "oven",
+    "likedBy": ["neighbor-03"]
+  },
+  {
+    "id": "recipe-04",
+    "slug": "sunset-garden-soup",
+    "name": { "en": "Sunset Garden Soup", "id": "Sup Kebun Senja", "ja": "夕暮れガーデンスープ" },
+    "description": { "en": "Placeholder recipe entry. Replace with verified game data.", "id": "Contoh resep. Ganti dengan data game yang terverifikasi.", "ja": "レシピの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "uncommon",
+    "cuisine": "soup",
+    "ingredients": [{ "itemId": "item-cloudberry", "qty": 1 }, { "itemId": "item-lantern-leaf", "qty": 2 }],
+    "kitchenware": "pot",
+    "likedBy": ["neighbor-04"]
+  },
+  {
+    "id": "recipe-05",
+    "slug": "pebble-pudding",
+    "name": { "en": "Pebble Pudding", "id": "Puding Kerikil", "ja": "こいしプリン" },
+    "description": { "en": "Placeholder recipe entry. Replace with verified game data.", "id": "Contoh resep. Ganti dengan data game yang terverifikasi.", "ja": "レシピの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "common",
+    "cuisine": "dessert",
+    "ingredients": [{ "itemId": "item-moonmilk", "qty": 1 }, { "itemId": "item-flour", "qty": 1 }],
+    "kitchenware": "stove",
+    "likedBy": ["neighbor-05"]
+  }
+]

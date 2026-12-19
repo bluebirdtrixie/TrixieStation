@@ -1,0 +1,4 @@
+Browser-rendered check at 390x844:
+- The navigation remains horizontally usable and the hero heading wraps within the mobile layout.
+- The search field and action remain visible without horizontal page overflow.
+- A keyboard focus check on the search action showed a visible 3px outline.
