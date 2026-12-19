@@ -1,0 +1,67 @@
+[
+  {
+    "id": "shore-01",
+    "slug": "pebble-crab",
+    "name": { "en": "Pebble Crab", "id": "Kepiting Kerikil", "ja": "こいしガニ" },
+    "description": { "en": "Placeholder shore-dweller entry. Replace with verified game data.", "id": "Contoh data hewan pantai. Ganti dengan data game yang terverifikasi.", "ja": "海辺の生き物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "shore-dweller",
+    "rarity": "common",
+    "habitat": ["quiet-shore"],
+    "timeOfDay": ["morning", "afternoon"],
+    "weather": ["sunny"],
+    "sellPrice": 11
+  },
+  {
+    "id": "shore-02",
+    "slug": "tidepool-snail",
+    "name": { "en": "Tidepool Snail", "id": "Siput Kolam Pasang", "ja": "潮だまりのカタツムリ" },
+    "description": { "en": "Placeholder shore-dweller entry. Replace with verified game data.", "id": "Contoh data hewan pantai. Ganti dengan data game yang terverifikasi.", "ja": "海辺の生き物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "shore-dweller",
+    "rarity": "uncommon",
+    "habitat": ["quiet-shore"],
+    "timeOfDay": ["morning"],
+    "weather": ["rainy"],
+    "sellPrice": 17
+  },
+  {
+    "id": "shore-03",
+    "slug": "star-sand-dollar",
+    "name": { "en": "Star Sand Dollar", "id": "Koin Pasir Bintang", "ja": "星砂カシパン" },
+    "description": { "en": "Placeholder shore-dweller entry. Replace with verified game data.", "id": "Contoh data hewan pantai. Ganti dengan data game yang terverifikasi.", "ja": "海辺の生き物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "shore-dweller",
+    "rarity": "rare",
+    "habitat": ["starlight-bay"],
+    "timeOfDay": ["night"],
+    "weather": ["clear"],
+    "sellPrice": 39
+  },
+  {
+    "id": "shore-04",
+    "slug": "driftwood-sprite",
+    "name": { "en": "Driftwood Sprite", "id": "Peri Kayu Apung", "ja": "流木のこびと" },
+    "description": { "en": "Placeholder shore-dweller entry. Replace with verified game data.", "id": "Contoh data hewan pantai. Ganti dengan data game yang terverifikasi.", "ja": "海辺の生き物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "shore-dweller",
+    "rarity": "common",
+    "habitat": ["driftwood-cove"],
+    "timeOfDay": ["afternoon"],
+    "weather": ["cloudy"],
+    "sellPrice": 7
+  },
+  {
+    "id": "shore-05",
+    "slug": "moon-shell",
+    "name": { "en": "Moon Shell", "id": "Cangkang Bulan", "ja": "月の貝がら" },
+    "description": { "en": "Placeholder shore-dweller entry. Replace with verified game data.", "id": "Contoh data hewan pantai. Ganti dengan data game yang terverifikasi.", "ja": "海辺の生き物の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "shore-dweller",
+    "rarity": "epic",
+    "habitat": ["driftwood-cove"],
+    "timeOfDay": ["night"],
+    "weather": ["cloudy"],
+    "sellPrice": 67
+  }
+]

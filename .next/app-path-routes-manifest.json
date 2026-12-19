@@ -1,0 +1,10 @@
+{
+  "/[locale]/[...path]/page": "/[locale]/[...path]",
+  "/[locale]/opengraph-image/route": "/[locale]/opengraph-image",
+  "/[locale]/page": "/[locale]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml"
+}

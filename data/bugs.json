@@ -1,0 +1,67 @@
+[
+  {
+    "id": "bug-01",
+    "slug": "lantern-moth",
+    "name": { "en": "Lantern Moth", "id": "Ngengat Lentera", "ja": "ランタンガ" },
+    "description": { "en": "Placeholder insect entry. Replace with verified game data.", "id": "Contoh data serangga. Ganti dengan data game yang terverifikasi.", "ja": "虫の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "bug",
+    "rarity": "common",
+    "habitat": ["glowgrove"],
+    "timeOfDay": ["night"],
+    "weather": ["clear"],
+    "sellPrice": 8
+  },
+  {
+    "id": "bug-02",
+    "slug": "comet-beetle",
+    "name": { "en": "Comet Beetle", "id": "Kumbang Komet", "ja": "彗星コガネムシ" },
+    "description": { "en": "Placeholder insect entry. Replace with verified game data.", "id": "Contoh data serangga. Ganti dengan data game yang terverifikasi.", "ja": "虫の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "bug",
+    "rarity": "uncommon",
+    "habitat": ["windy-bluff"],
+    "timeOfDay": ["afternoon"],
+    "weather": ["sunny"],
+    "sellPrice": 19
+  },
+  {
+    "id": "bug-03",
+    "slug": "dewwing",
+    "name": { "en": "Dewwing", "id": "Sayap Embun", "ja": "しずくばね" },
+    "description": { "en": "Placeholder insect entry. Replace with verified game data.", "id": "Contoh data serangga. Ganti dengan data game yang terverifikasi.", "ja": "虫の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "bug",
+    "rarity": "rare",
+    "habitat": ["cloud-meadow"],
+    "timeOfDay": ["morning"],
+    "weather": ["rainy"],
+    "sellPrice": 42
+  },
+  {
+    "id": "bug-04",
+    "slug": "tiny-starhopper",
+    "name": { "en": "Tiny Starhopper", "id": "Pelompat Bintang Mini", "ja": "ちいさな星とび" },
+    "description": { "en": "Placeholder insect entry. Replace with verified game data.", "id": "Contoh data serangga. Ganti dengan data game yang terverifikasi.", "ja": "虫の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "bug",
+    "rarity": "common",
+    "habitat": ["cloud-meadow"],
+    "timeOfDay": ["afternoon"],
+    "weather": ["cloudy"],
+    "sellPrice": 6
+  },
+  {
+    "id": "bug-05",
+    "slug": "prism-dragonfly",
+    "name": { "en": "Prism Dragonfly", "id": "Capung Prisma", "ja": "プリズムトンボ" },
+    "description": { "en": "Placeholder insect entry. Replace with verified game data.", "id": "Contoh data serangga. Ganti dengan data game yang terverifikasi.", "ja": "虫の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "bug",
+    "rarity": "epic",
+    "habitat": ["glowgrove"],
+    "timeOfDay": ["night"],
+    "weather": ["rainy"],
+    "sellPrice": 75
+  }
+]

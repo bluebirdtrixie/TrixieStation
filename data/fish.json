@@ -1,0 +1,67 @@
+[
+  {
+    "id": "fish-01",
+    "slug": "moonfish",
+    "name": { "en": "Moonfish", "id": "Ikan Bulan", "ja": "月魚" },
+    "description": { "en": "Placeholder fish entry. Replace with verified game data.", "id": "Contoh data ikan. Ganti dengan data game yang terverifikasi.", "ja": "魚の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "fish",
+    "rarity": "common",
+    "habitat": ["moonlit-lake"],
+    "timeOfDay": ["night"],
+    "weather": ["clear"],
+    "sellPrice": 12
+  },
+  {
+    "id": "fish-02",
+    "slug": "glassfin",
+    "name": { "en": "Glassfin", "id": "Sirip Kaca", "ja": "ガラスヒレウオ" },
+    "description": { "en": "Placeholder fish entry. Replace with verified game data.", "id": "Contoh data ikan. Ganti dengan data game yang terverifikasi.", "ja": "魚の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "fish",
+    "rarity": "uncommon",
+    "habitat": ["crystal-cove"],
+    "timeOfDay": ["morning", "afternoon"],
+    "weather": ["sunny"],
+    "sellPrice": 24
+  },
+  {
+    "id": "fish-03",
+    "slug": "comet-koi",
+    "name": { "en": "Comet Koi", "id": "Koi Komet", "ja": "彗星コイ" },
+    "description": { "en": "Placeholder fish entry. Replace with verified game data.", "id": "Contoh data ikan. Ganti dengan data game yang terverifikasi.", "ja": "魚の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "fish",
+    "rarity": "rare",
+    "habitat": ["moonlit-lake"],
+    "timeOfDay": ["afternoon"],
+    "weather": ["rainy"],
+    "sellPrice": 46
+  },
+  {
+    "id": "fish-04",
+    "slug": "prism-goby",
+    "name": { "en": "Prism Goby", "id": "Goby Prisma", "ja": "プリズムハゼ" },
+    "description": { "en": "Placeholder fish entry. Replace with verified game data.", "id": "Contoh data ikan. Ganti dengan data game yang terverifikasi.", "ja": "魚の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "fish",
+    "rarity": "common",
+    "habitat": ["crystal-cove"],
+    "timeOfDay": ["morning"],
+    "weather": ["cloudy"],
+    "sellPrice": 9
+  },
+  {
+    "id": "fish-05",
+    "slug": "orbit-ray",
+    "name": { "en": "Orbit Ray", "id": "Pari Orbit", "ja": "オービットエイ" },
+    "description": { "en": "Placeholder fish entry. Replace with verified game data.", "id": "Contoh data ikan. Ganti dengan data game yang terverifikasi.", "ja": "魚の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "type": "fish",
+    "rarity": "epic",
+    "habitat": ["starlight-bay"],
+    "timeOfDay": ["night"],
+    "weather": ["cloudy"],
+    "sellPrice": 88
+  }
+]

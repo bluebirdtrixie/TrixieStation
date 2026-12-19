@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://petit-planet-atlas.example/en</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/tools</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/tools" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/tools" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/tools" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/tools</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/tools" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/tools" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/tools" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/tools</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/tools" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/tools" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/tools" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/my-planet</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/my-planet" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/my-planet" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/my-planet" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/my-planet</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/my-planet" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/my-planet" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/my-planet" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/my-planet</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/my-planet" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/my-planet" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/my-planet" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes/cloudlet-cookies</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/cloudlet-cookies" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes/cloudlet-cookies</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/cloudlet-cookies" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes/cloudlet-cookies</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/cloudlet-cookies" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/cloudlet-cookies" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes/moonmilk-tea</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/moonmilk-tea" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes/moonmilk-tea</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/moonmilk-tea" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes/moonmilk-tea</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/moonmilk-tea" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/moonmilk-tea" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes/starlight-tart</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/starlight-tart" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes/starlight-tart</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/starlight-tart" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes/starlight-tart</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/starlight-tart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/starlight-tart" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes/sunset-garden-soup</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/sunset-garden-soup" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes/sunset-garden-soup</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/sunset-garden-soup" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes/sunset-garden-soup</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/sunset-garden-soup" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/sunset-garden-soup" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/recipes/pebble-pudding</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/pebble-pudding" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/recipes/pebble-pudding</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/pebble-pudding" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/recipes/pebble-pudding</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/recipes/pebble-pudding" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/recipes/pebble-pudding" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/moonfish</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moonfish" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/moonfish</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moonfish" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/moonfish</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moonfish" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moonfish" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/glassfin</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/glassfin" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/glassfin</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/glassfin" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/glassfin</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/glassfin" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/glassfin" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/comet-koi</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-koi" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/comet-koi</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-koi" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/comet-koi</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-koi" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-koi" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/prism-goby</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-goby" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/prism-goby</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-goby" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/prism-goby</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-goby" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-goby" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/orbit-ray</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/orbit-ray" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/orbit-ray</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/orbit-ray" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/orbit-ray</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/orbit-ray" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/orbit-ray" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/lantern-moth</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/lantern-moth" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/lantern-moth</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/lantern-moth" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/lantern-moth</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/lantern-moth" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/lantern-moth" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/comet-beetle</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-beetle" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/comet-beetle</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-beetle" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/comet-beetle</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/comet-beetle" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/comet-beetle" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/dewwing</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/dewwing" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/dewwing</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/dewwing" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/dewwing</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/dewwing" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/dewwing" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/tiny-starhopper</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tiny-starhopper" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/tiny-starhopper</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tiny-starhopper" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/tiny-starhopper</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tiny-starhopper" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tiny-starhopper" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/prism-dragonfly</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-dragonfly" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/prism-dragonfly</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-dragonfly" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/prism-dragonfly</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/prism-dragonfly" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/prism-dragonfly" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/pebble-crab</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/pebble-crab" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/pebble-crab</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/pebble-crab" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/pebble-crab</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/pebble-crab" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/pebble-crab" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/tidepool-snail</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tidepool-snail" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/tidepool-snail</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tidepool-snail" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/tidepool-snail</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/tidepool-snail" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/tidepool-snail" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/star-sand-dollar</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/star-sand-dollar" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/star-sand-dollar</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/star-sand-dollar" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/star-sand-dollar</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/star-sand-dollar" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/star-sand-dollar" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/driftwood-sprite</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/driftwood-sprite" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/driftwood-sprite</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/driftwood-sprite" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/driftwood-sprite</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/driftwood-sprite" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/driftwood-sprite" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/animals/moon-shell</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moon-shell" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/animals/moon-shell</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moon-shell" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/animals/moon-shell</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/animals/moon-shell" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/animals/moon-shell" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items/cloud-flour</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloud-flour" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items/cloud-flour</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloud-flour" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items/cloud-flour</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloud-flour" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloud-flour" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items/moonmilk</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/moonmilk" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items/moonmilk</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/moonmilk" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items/moonmilk</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/moonmilk" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/moonmilk" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items/cloudberry</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloudberry" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items/cloudberry</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloudberry" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items/cloudberry</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/cloudberry" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/cloudberry" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items/lantern-leaf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/lantern-leaf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items/lantern-leaf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/lantern-leaf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items/lantern-leaf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/lantern-leaf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/lantern-leaf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/items/stardust</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/stardust" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/stardust" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/stardust" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/items/stardust</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/stardust" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/stardust" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/stardust" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/items/stardust</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/items/stardust" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/items/stardust" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/items/stardust" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture/cloud-window-seat</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/cloud-window-seat" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture/cloud-window-seat</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/cloud-window-seat" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture/cloud-window-seat</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/cloud-window-seat" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/cloud-window-seat" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture/moon-phase-lamp</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/moon-phase-lamp" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture/moon-phase-lamp</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/moon-phase-lamp" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture/moon-phase-lamp</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/moon-phase-lamp" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/moon-phase-lamp" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture/orbit-bookshelf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/orbit-bookshelf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture/orbit-bookshelf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/orbit-bookshelf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture/orbit-bookshelf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/orbit-bookshelf" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/orbit-bookshelf" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture/stardust-rug</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/stardust-rug" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture/stardust-rug</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/stardust-rug" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture/stardust-rug</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/stardust-rug" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/stardust-rug" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/furniture/little-planet-globe</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/little-planet-globe" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/furniture/little-planet-globe</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/little-planet-globe" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/furniture/little-planet-globe</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/furniture/little-planet-globe" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/little-planet-globe" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/luma</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/luma</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/luma</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/mori</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/mori</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/mori</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/piko</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/piko</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/piko</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/sora</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/sora</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/sora</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/nini</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/nini</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/nini</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes/demo-reward-code</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/demo-reward-code" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes/demo-reward-code</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/demo-reward-code" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes/demo-reward-code</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/demo-reward-code" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/demo-reward-code" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes/sample-code-two</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-two" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes/sample-code-two</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-two" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes/sample-code-two</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-two" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-two" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes/sample-code-three</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-three" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes/sample-code-three</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-three" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes/sample-code-three</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-three" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-three" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes/sample-code-four</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-four" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes/sample-code-four</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-four" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes/sample-code-four</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-four" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-four" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/codes/sample-code-five</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-five" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/codes/sample-code-five</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-five" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/codes/sample-code-five</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/codes/sample-code-five" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/codes/sample-code-five" />
+</url>
+</urlset>

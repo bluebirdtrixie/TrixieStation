@@ -1,0 +1,57 @@
+[
+  {
+    "id": "furniture-01",
+    "slug": "cloud-window-seat",
+    "name": { "en": "Cloud Window Seat", "id": "Kursi Jendela Awan", "ja": "くも窓のベンチ" },
+    "description": { "en": "Placeholder furniture entry. Replace with verified game data.", "id": "Contoh furnitur. Ganti dengan data game yang terverifikasi.", "ja": "家具の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "common",
+    "style": "cozy",
+    "colors": ["cream", "blue"],
+    "source": { "en": "Sample home catalog", "id": "Katalog rumah contoh", "ja": "サンプル家具カタログ" }
+  },
+  {
+    "id": "furniture-02",
+    "slug": "moon-phase-lamp",
+    "name": { "en": "Moon Phase Lamp", "id": "Lampu Fase Bulan", "ja": "月相ランプ" },
+    "description": { "en": "Placeholder furniture entry. Replace with verified game data.", "id": "Contoh furnitur. Ganti dengan data game yang terverifikasi.", "ja": "家具の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "uncommon",
+    "style": "celestial",
+    "colors": ["violet", "silver"],
+    "source": { "en": "Sample traveling trader", "id": "Pedagang keliling contoh", "ja": "サンプル旅商人" }
+  },
+  {
+    "id": "furniture-03",
+    "slug": "orbit-bookshelf",
+    "name": { "en": "Orbit Bookshelf", "id": "Rak Buku Orbit", "ja": "オービット本棚" },
+    "description": { "en": "Placeholder furniture entry. Replace with verified game data.", "id": "Contoh furnitur. Ganti dengan data game yang terverifikasi.", "ja": "家具の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "rare",
+    "style": "modern",
+    "colors": ["wood", "violet"],
+    "source": { "en": "Sample crafting bench", "id": "Meja kerajinan contoh", "ja": "サンプル工作台" }
+  },
+  {
+    "id": "furniture-04",
+    "slug": "stardust-rug",
+    "name": { "en": "Stardust Rug", "id": "Karpet Debu Bintang", "ja": "星くずのラグ" },
+    "description": { "en": "Placeholder furniture entry. Replace with verified game data.", "id": "Contoh furnitur. Ganti dengan data game yang terverifikasi.", "ja": "家具の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "common",
+    "style": "cozy",
+    "colors": ["blue", "cream"],
+    "source": { "en": "Sample seasonal event", "id": "Acara musiman contoh", "ja": "サンプル季節イベント" }
+  },
+  {
+    "id": "furniture-05",
+    "slug": "little-planet-globe",
+    "name": { "en": "Little Planet Globe", "id": "Bola Planet Mini", "ja": "ちいさな惑星儀" },
+    "description": { "en": "Placeholder furniture entry. Replace with verified game data.", "id": "Contoh furnitur. Ganti dengan data game yang terverifikasi.", "ja": "家具の仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "rarity": "epic",
+    "style": "celestial",
+    "colors": ["violet", "blue"],
+    "source": { "en": "Sample milestone reward", "id": "Hadiah pencapaian contoh", "ja": "サンプル達成報酬" }
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "code-ptpl1204",
+    "slug": "ptpl1204",
+    "name": { "en": "PTPL1204", "id": "PTPL1204", "ja": "PTPL1204" },
+    "description": {
+      "en": "10 Curio Whistles (Limited Banner Currency)",
+      "id": "10 Curio Whistles (Mata Uang Banner Terbatas)",
+      "ja": "Curio Whistle ×10（限定バナー通貨）"
+    },
+    "code": "PTPL1204",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-cuptpl1204",
+    "slug": "cuptpl1204",
+    "name": { "en": "CUPTPL1204", "id": "CUPTPL1204", "ja": "CUPTPL1204" },
+    "description": {
+      "en": "1 Quartz, 10 Stone & 100 Dough",
+      "id": "1 Quartz, 10 Stone, dan 100 Dough",
+      "ja": "Quartz ×1、Stone ×10、Dough ×100"
+    },
+    "code": "CUPTPL1204",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-eb6bzw2fk4yv",
+    "slug": "eb6bzw2fk4yv",
+    "name": { "en": "EB6BZW2FK4YV", "id": "EB6BZW2FK4YV", "ja": "EB6BZW2FK4YV" },
+    "description": {
+      "en": "1 Sea Whistle (Standard Banner Currency) & 60 Lucasprout",
+      "id": "1 Sea Whistle (Mata Uang Banner Standar) dan 60 Lucasprout",
+      "ja": "Sea Whistle ×1（通常バナー通貨）とLucasprout ×60"
+    },
+    "code": "EB6BZW2FK4YV",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204cozy",
+    "slug": "ptpl1204cozy",
+    "name": { "en": "PTPL1204COZY", "id": "PTPL1204COZY", "ja": "PTPL1204COZY" },
+    "description": {
+      "en": "60 Lucasprout",
+      "id": "60 Lucasprout",
+      "ja": "Lucasprout ×60"
+    },
+    "code": "PTPL1204COZY",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204smurfs",
+    "slug": "ptpl1204smurfs",
+    "name": { "en": "PTPL1204SMURFS", "id": "PTPL1204SMURFS", "ja": "PTPL1204SMURFS" },
+    "description": {
+      "en": "100 Dough & 10 Flamewood",
+      "id": "100 Dough dan 10 Flamewood",
+      "ja": "Dough ×100、Flamewood ×10"
+    },
+    "code": "PTPL1204SMURFS",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204lifesim",
+    "slug": "ptpl1204lifesim",
+    "name": { "en": "PTPL1204LIFESIM", "id": "PTPL1204LIFESIM", "ja": "PTPL1204LIFESIM" },
+    "description": {
+      "en": "100 Dough, 10 Broken Wood & 8 Stone",
+      "id": "100 Dough, 10 Broken Wood, dan 8 Stone",
+      "ja": "Dough ×100、Broken Wood ×10、Stone ×8"
+    },
+    "code": "PTPL1204LIFESIM",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204chiitan",
+    "slug": "ptpl1204chiitan",
+    "name": { "en": "PTPL1204CHIITAN", "id": "PTPL1204CHIITAN", "ja": "PTPL1204CHIITAN" },
+    "description": {
+      "en": "2 Quartz & 100 Dough",
+      "id": "2 Quartz dan 100 Dough",
+      "ja": "Quartz ×2、Dough ×100"
+    },
+    "code": "PTPL1204CHIITAN",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204muffin",
+    "slug": "ptpl1204muffin",
+    "name": { "en": "PTPL1204MUFFIN", "id": "PTPL1204MUFFIN", "ja": "PTPL1204MUFFIN" },
+    "description": {
+      "en": "100 Dough & 10 Broken Wood",
+      "id": "100 Dough dan 10 Broken Wood",
+      "ja": "Dough ×100、Broken Wood ×10"
+    },
+    "code": "PTPL1204MUFFIN",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204winx",
+    "slug": "ptpl1204winx",
+    "name": { "en": "PTPL1204WINX", "id": "PTPL1204WINX", "ja": "PTPL1204WINX" },
+    "description": {
+      "en": "100 Dough & 10 Raw Timber",
+      "id": "100 Dough dan 10 Raw Timber",
+      "ja": "Dough ×100、Raw Timber ×10"
+    },
+    "code": "PTPL1204WINX",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204loopy",
+    "slug": "ptpl1204loopy",
+    "name": { "en": "PTPL1204LOOPY", "id": "PTPL1204LOOPY", "ja": "PTPL1204LOOPY" },
+    "description": {
+      "en": "100 Dough & 2 Iron Ore",
+      "id": "100 Dough dan 2 Iron Ore",
+      "ja": "Dough ×100、Iron Ore ×2"
+    },
+    "code": "PTPL1204LOOPY",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204mirala",
+    "slug": "ptpl1204mirala",
+    "name": { "en": "PTPL1204MIRALA", "id": "PTPL1204MIRALA", "ja": "PTPL1204MIRALA" },
+    "description": {
+      "en": "100 Dough & 10 Broken Wood",
+      "id": "100 Dough dan 10 Broken Wood",
+      "ja": "Dough ×100、Broken Wood ×10"
+    },
+    "code": "PTPL1204MIRALA",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204planet",
+    "slug": "ptpl1204planet",
+    "name": { "en": "PTPL1204PLANET", "id": "PTPL1204PLANET", "ja": "PTPL1204PLANET" },
+    "description": {
+      "en": "100 Dough & 10 Broken Seashell",
+      "id": "100 Dough dan 10 Broken Seashell",
+      "ja": "Dough ×100、Broken Seashell ×10"
+    },
+    "code": "PTPL1204PLANET",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204ga",
+    "slug": "ptpl1204ga",
+    "name": { "en": "PTPL1204GA", "id": "PTPL1204GA", "ja": "PTPL1204GA" },
+    "description": {
+      "en": "100 Dough, 10 Broken Wood & 8 Stone",
+      "id": "100 Dough, 10 Broken Wood, dan 8 Stone",
+      "ja": "Dough ×100、Broken Wood ×10、Stone ×8"
+    },
+    "code": "PTPL1204GA",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptpl1204life3",
+    "slug": "ptpl1204life3",
+    "name": { "en": "PTPL1204LIFE3", "id": "PTPL1204LIFE3", "ja": "PTPL1204LIFE3" },
+    "description": {
+      "en": "3 Quartz",
+      "id": "3 Quartz",
+      "ja": "Quartz ×3"
+    },
+    "code": "PTPL1204LIFE3",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-ptplcozygift",
+    "slug": "ptplcozygift",
+    "name": { "en": "PTPLCOZYGIFT", "id": "PTPLCOZYGIFT", "ja": "PTPLCOZYGIFT" },
+    "description": {
+      "en": "5 Curio Whistles (Limited Banner Currency)",
+      "id": "5 Curio Whistles (Mata Uang Banner Terbatas)",
+      "ja": "Curio Whistle ×5（限定バナー通貨）"
+    },
+    "code": "PTPLCOZYGIFT",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "code-9t7bhky6wlqd",
+    "slug": "9t7bhky6wlqd",
+    "name": { "en": "9T7BHKY6WLQD", "id": "9T7BHKY6WLQD", "ja": "9T7BHKY6WLQD" },
+    "description": {
+      "en": "50 Dough",
+      "id": "50 Dough",
+      "ja": "Dough ×50"
+    },
+    "code": "9T7BHKY6WLQD",
+    "status": "active",
+    "endsAt": null,
+    "isPlaceholder": false
+  }
+]

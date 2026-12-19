@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://petit-planet-atlas.example/sitemap.xml

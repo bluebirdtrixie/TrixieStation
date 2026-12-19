@@ -1,0 +1,52 @@
+[
+  {
+    "id": "neighbor-01",
+    "slug": "luma",
+    "name": { "en": "Luma", "id": "Luma", "ja": "ルマ" },
+    "description": { "en": "Placeholder neighbor profile. Replace with verified game data.", "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.", "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "role": { "en": "Garden dreamer", "id": "Pencinta kebun", "ja": "庭づくりが好き" },
+    "likedGifts": ["item-cloudberry", "item-lantern-leaf"],
+    "dislikedGifts": ["item-stardust"]
+  },
+  {
+    "id": "neighbor-02",
+    "slug": "mori",
+    "name": { "en": "Mori", "id": "Mori", "ja": "モリ" },
+    "description": { "en": "Placeholder neighbor profile. Replace with verified game data.", "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.", "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "role": { "en": "Tea enthusiast", "id": "Penggemar teh", "ja": "お茶好き" },
+    "likedGifts": ["item-moonmilk", "item-lantern-leaf"],
+    "dislikedGifts": ["item-flour"]
+  },
+  {
+    "id": "neighbor-03",
+    "slug": "piko",
+    "name": { "en": "Piko", "id": "Piko", "ja": "ピコ" },
+    "description": { "en": "Placeholder neighbor profile. Replace with verified game data.", "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.", "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "role": { "en": "Curious stargazer", "id": "Pengamat bintang", "ja": "星に興味津々" },
+    "likedGifts": ["item-stardust", "item-cloudberry"],
+    "dislikedGifts": ["item-moonmilk"]
+  },
+  {
+    "id": "neighbor-04",
+    "slug": "sora",
+    "name": { "en": "Sora", "id": "Sora", "ja": "ソラ" },
+    "description": { "en": "Placeholder neighbor profile. Replace with verified game data.", "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.", "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "role": { "en": "Quiet cook", "id": "Koki yang tenang", "ja": "おだやかな料理人" },
+    "likedGifts": ["item-cloudberry", "item-moonmilk"],
+    "dislikedGifts": ["item-lantern-leaf"]
+  },
+  {
+    "id": "neighbor-05",
+    "slug": "nini",
+    "name": { "en": "Nini", "id": "Nini", "ja": "ニニ" },
+    "description": { "en": "Placeholder neighbor profile. Replace with verified game data.", "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.", "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。" },
+    "image": "/images/placeholder.svg",
+    "role": { "en": "Collector of small things", "id": "Kolektor benda kecil", "ja": "小さなものを集める人" },
+    "likedGifts": ["item-flour", "item-stardust"],
+    "dislikedGifts": ["item-cloudberry"]
+  }
+]
