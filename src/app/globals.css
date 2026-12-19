@@ -1145,6 +1145,13 @@ a {
   overflow-wrap: anywhere;
 }
 
+.neighbor-role {
+  margin: -5px 0 0;
+  color: var(--neighbor-profile-muted);
+  font-size: 14px;
+  font-weight: 580;
+}
+
 .neighbor-gender-badge {
   width: 28px;
   height: 28px;
@@ -1248,6 +1255,16 @@ a {
   object-fit: contain;
 }
 
+.neighbor-favorite-name-preview {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--neighbor-profile-muted);
+  font-size: 10px;
+  line-height: 1.35;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
 .neighbor-stat-link {
   display: inline-flex;
   align-items: center;
@@ -1341,6 +1358,23 @@ a {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 9px;
+}
+
+.neighbor-gift-name {
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border: 1px solid var(--neighbor-profile-border);
+  border-radius: var(--neighbor-profile-radius-row);
+  background: var(--neighbor-profile-card);
+  color: var(--neighbor-profile-text);
+  font-size: 11px;
+  font-weight: 580;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 
 .neighbor-gift-item {

@@ -74,6 +74,7 @@ export type NeighborGender = "female" | "male";
 export interface NeighborBirthday {
   month: number;
   day: number;
+  status?: "confirmed" | "unverified";
 }
 
 export interface NeighborPreference {
@@ -105,12 +106,15 @@ export interface Neighbor extends SearchableCatalogEntry {
   dislikedGifts: string[];
   alsoKnownAs?: LocalizedText[];
   alias?: string;
+  galaxy?: string;
+  hasGifting?: boolean;
   gender?: NeighborGender;
   traits?: string[];
   birthday?: NeighborBirthday;
   portrait?: string;
   signatureRecipe?: NeighborSignatureRecipe;
   favoriteGifts?: string[];
+  favoriteGiftNames?: LocalizedText[];
   likes?: NeighborPreference[];
   dislikes?: NeighborPreference[];
   routine?: NeighborRoutineSlot[];

@@ -88,11 +88,13 @@ function PreferencePanel({
   groups,
   kind,
   neighborSlug,
+  hasGifting,
   locale,
 }: {
   groups: NeighborPreference[];
   kind: PreferenceKind;
   neighborSlug: string;
+  hasGifting?: boolean;
   locale: Locale;
 }) {
   const t = useTranslations("neighborProfile");
@@ -105,7 +107,11 @@ function PreferencePanel({
     <section className={`neighbor-gift-panel neighbor-gift-panel-${kind}`}>
       <h3>{title}</h3>
       {groups.length === 0 ? (
-        <p className="neighbor-data-empty">{t("noPreferenceData")}</p>
+        <p className="neighbor-data-empty">
+          {hasGifting === false
+            ? t("noGiftingSystem")
+            : t("noPreferenceData")}
+        </p>
       ) : (
         <div className="neighbor-preference-groups">
           {groups.map((group, index) => {
@@ -141,24 +147,28 @@ function PreferencePanel({
                   type="button"
                 >
                   <span className="neighbor-preference-tag">#{group.tag}</span>
-                  <span
-                    aria-hidden="true"
-                    className="neighbor-preference-preview"
-                  >
-                    {previewItems.map((item) => (
-                      <Image
-                        alt=""
-                        height={24}
-                        key={item.id}
-                        loading="lazy"
-                        src={item.image}
-                        width={24}
-                      />
-                    ))}
-                  </span>
-                  <span className="neighbor-preference-count">
-                    {t("itemCount", { count: group.items.length })}
-                  </span>
+                  {previewItems.length > 0 && (
+                    <span
+                      aria-hidden="true"
+                      className="neighbor-preference-preview"
+                    >
+                      {previewItems.map((item) => (
+                        <Image
+                          alt=""
+                          height={24}
+                          key={item.id}
+                          loading="lazy"
+                          src={item.image}
+                          width={24}
+                        />
+                      ))}
+                    </span>
+                  )}
+                  {group.items.length > 0 && (
+                    <span className="neighbor-preference-count">
+                      {t("itemCount", { count: group.items.length })}
+                    </span>
+                  )}
                   <ChevronDown
                     aria-hidden="true"
                     className="neighbor-preference-chevron"
@@ -282,9 +292,11 @@ export function NeighborProfile({
   const name = getLocalizedText(neighbor.name, locale);
   const portrait = neighbor.portrait ?? neighbor.image;
   const favoriteIds = neighbor.favoriteGifts ?? [];
+  const favoriteGiftNames = neighbor.favoriteGiftNames ?? [];
   const favoriteItems = favoriteIds.map((id) =>
     getReference(itemsById, id, "item", neighbor.slug),
   );
+  const favoriteCount = favoriteItems.length + favoriteGiftNames.length;
   const decorations = (neighbor.decorations ?? []).map((id) =>
     getReference(furnitureById, id, "decoration", neighbor.slug),
   );
@@ -294,8 +306,10 @@ export function NeighborProfile({
       ["morning", "afternoon", "evening", "night"].indexOf(left.time) -
       ["morning", "afternoon", "evening", "night"].indexOf(right.time),
   );
-  const countdown =
-    daysUntilBirthday === null
+  const birthdayUnverified = neighbor.birthday?.status === "unverified";
+  const countdown = birthdayUnverified
+    ? t("birthdayUnverified")
+    : daysUntilBirthday === null
       ? t("birthdayUnknown")
       : daysUntilBirthday === 0
         ? t("birthdayToday")
@@ -334,6 +348,15 @@ export function NeighborProfile({
                 </span>
               )}
             </div>
+            <p className="neighbor-role">
+              {getLocalizedText(neighbor.role, locale)}
+              {neighbor.galaxy && (
+                <>
+                  <span aria-hidden="true"> · </span>
+                  {neighbor.galaxy}
+                </>
+              )}
+            </p>
             {neighbor.alias && (
               <p className="neighbor-alias">
                 {t("alsoKnownAs", { alias: neighbor.alias })}
@@ -356,9 +379,10 @@ export function NeighborProfile({
                   {t("birthday")}
                 </span>
                 <strong>{birthdayDateShort ?? t("birthdayUnknown")}</strong>
-                {daysUntilBirthday !== null && (
-                  <span className="neighbor-stat-detail">{countdown}</span>
-                )}
+                {birthdayDateShort &&
+                  (daysUntilBirthday !== null || birthdayUnverified) && (
+                    <span className="neighbor-stat-detail">{countdown}</span>
+                  )}
               </div>
 
               <div className="neighbor-profile-stat">
@@ -381,12 +405,24 @@ export function NeighborProfile({
                       />
                     ))}
                   </span>
-                ) : (
-                  <strong>{t("noFavoriteData")}</strong>
+                ) : null}
+                {favoriteGiftNames.length > 0 && (
+                  <span className="neighbor-favorite-name-preview">
+                    {favoriteGiftNames
+                      .slice(0, 3)
+                      .map((gift) => getLocalizedText(gift, locale))
+                      .join(", ")}
+                  </span>
                 )}
-                {favoriteItems.length > 0 && (
+                {favoriteCount === 0 ? (
                   <strong>
-                    {t("favoriteCount", { count: favoriteItems.length })}
+                    {neighbor.hasGifting === false
+                      ? t("noGiftingSystem")
+                      : t("noFavoriteData")}
+                  </strong>
+                ) : (
+                  <strong>
+                    {t("favoriteCount", { count: favoriteCount })}
                   </strong>
                 )}
                 <a className="neighbor-stat-link" href="#gifts">
@@ -445,8 +481,12 @@ export function NeighborProfile({
           <div className="neighbor-gift-columns">
             <section className="neighbor-gift-panel neighbor-gift-panel-favorites">
               <h3>{t("favoriteGifts")}</h3>
-              {favoriteItems.length === 0 ? (
-                <p className="neighbor-data-empty">{t("noFavoriteData")}</p>
+              {favoriteCount === 0 ? (
+                <p className="neighbor-data-empty">
+                  {neighbor.hasGifting === false
+                    ? t("noGiftingSystem")
+                    : t("noFavoriteData")}
+                </p>
               ) : (
                 <div className="neighbor-favorite-grid">
                   {favoriteItems.map((item) => (
@@ -457,17 +497,30 @@ export function NeighborProfile({
                       size="large"
                     />
                   ))}
+                  {favoriteGiftNames.map((gift, index) => {
+                    const giftName = getLocalizedText(gift, locale);
+                    return (
+                      <div
+                        className="neighbor-gift-name"
+                        key={`${giftName}-${index}`}
+                      >
+                        {giftName}
+                      </div>
+                    );
+                  })}
                 </div>
               )}
             </section>
             <PreferencePanel
               groups={neighbor.likes ?? []}
+              hasGifting={neighbor.hasGifting}
               kind="likes"
               locale={locale}
               neighborSlug={neighbor.slug}
             />
             <PreferencePanel
               groups={neighbor.dislikes ?? []}
+              hasGifting={neighbor.hasGifting}
               kind="dislikes"
               locale={locale}
               neighborSlug={neighbor.slug}

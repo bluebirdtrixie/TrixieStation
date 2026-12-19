@@ -9,11 +9,26 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Dorjelang.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Hatmaker" },
+    "galaxy": "Hexia",
+    "birthday": { "month": 5, "day": 2, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Caterpillar Fungus Herbal Remedy" },
+      { "en": "Cloudherder's Hatmaking Chest" }
+    ],
+    "likes": [
+      { "tag": "Red", "items": [] },
+      { "tag": "Orange", "items": [] },
+      { "tag": "Natural Fiber", "items": [] },
+      { "tag": "Headwear", "items": [] },
+      { "tag": "Grilled", "items": [] },
+      { "tag": "Romantic", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Beetle", "items": [] },
+      { "tag": "Metal", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -27,11 +42,13 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Elsasani.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Starsea Racer" },
+    "birthday": { "month": 2, "day": 14, "status": "confirmed" },
+    "hasGifting": false,
+    "alias": "Sani",
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -45,11 +62,13 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Frostia.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Mystic Scholar" },
+    "galaxy": "Norvan",
+    "birthday": { "month": 9, "day": 9, "status": "unverified" },
+    "hasGifting": true,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -63,11 +82,12 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Glenn.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Shopkeeper" },
+    "birthday": { "month": 5, "day": 1, "status": "confirmed" },
+    "hasGifting": false,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -81,11 +101,26 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Harpeno.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Starsea Patrol Officer" },
+    "galaxy": "Taffeh",
+    "birthday": { "month": 12, "day": 7, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Harborlight Signal Mood Light" },
+      { "en": "Carapulcra Stew" },
+      { "en": "Harborlight Charging Bookcase" },
+      { "en": "EV Charging Station" }
+    ],
+    "likes": [
+      { "tag": "Stew", "items": [] },
+      { "tag": "Wood", "items": [] },
+      { "tag": "Glasses", "items": [] },
+      { "tag": "Multicolor", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Laptop", "items": [] },
+      { "tag": "Glass", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -99,11 +134,27 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Heyu.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Hot Spring Innkeeper" },
+    "galaxy": "Hexia",
+    "birthday": { "month": 2, "day": 15, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Crane of Longevity Calligraphy Set" },
+      { "en": "Di San Xian" },
+      { "en": "Leisurely Pause Tea Stove" },
+      { "en": "Welcoming Pine Seed" }
+    ],
+    "likes": [
+      { "tag": "White", "items": [] },
+      { "tag": "Black", "items": [] },
+      { "tag": "Dessert", "items": [] },
+      { "tag": "Bathtub", "items": [] },
+      { "tag": "Water Features", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Fish", "items": [] },
+      { "tag": "Contains Seafood", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -117,11 +168,27 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Isaki.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Battle Beetle Trainer" },
+    "galaxy": "Hexia",
+    "birthday": { "month": 7, "day": 22, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Kabuto Beetle" },
+      { "en": "Rustic Dog House" },
+      { "en": "Golden Daikabutomaru Statue" },
+      { "en": "Kabuto Rice Bun" }
+    ],
+    "likes": [
+      { "tag": "Beetle", "items": [] },
+      { "tag": "Yellow", "items": [] },
+      { "tag": "Wood", "items": [] },
+      { "tag": "Street Decor", "items": [] },
+      { "tag": "Sporty", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Aquatic Creatures", "items": [] },
+      { "tag": "Classic", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -135,11 +202,25 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Manna.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Action Actor" },
+    "galaxy": "Hexia",
+    "birthday": { "month": 2, "day": 22, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Peach Grove Master Wooden Dummy" },
+      { "en": "Peach Grove Master Plum Blossom Poles" },
+      { "en": "Professional Projector" }
+    ],
+    "likes": [
+      { "tag": "Black", "items": [] },
+      { "tag": "White", "items": [] },
+      { "tag": "Contains Fruit", "items": [] },
+      { "tag": "Slippers", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Recycling", "items": [] },
+      { "tag": "Contains Pepper", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -153,11 +234,30 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Medowlyn.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Plushie Designer" },
+    "galaxy": "Norvan",
+    "birthday": { "month": 7, "day": 5, "status": "confirmed" },
+    "hasGifting": true,
+    "alias": "Floofie",
+    "favoriteGiftNames": [
+      { "en": "Cloudlet Cookies" },
+      { "en": "Fluffy Clouds Plushie" },
+      { "en": "Sleepymoon Nightgown" },
+      { "en": "Wildgrass" }
+    ],
+    "likes": [
+      { "tag": "Plushie", "items": [] },
+      { "tag": "Blue", "items": [] },
+      { "tag": "Dress", "items": [] },
+      { "tag": "White", "items": [] },
+      { "tag": "Flower", "items": [] },
+      { "tag": "Contains Tomato", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Metal", "items": [] },
+      { "tag": "Shore-Dweller", "items": [] },
+      { "tag": "Contains Seafood", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -171,11 +271,12 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Mobai.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Life Coordinator" },
+    "birthday": { "month": 2, "day": 19, "status": "confirmed" },
+    "hasGifting": false,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -189,11 +290,12 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Mors.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Curator of the Omni-Gallery" },
+    "birthday": { "month": 12, "day": 8, "status": "confirmed" },
+    "hasGifting": false,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -207,11 +309,25 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Msafiri.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Adventure Guide" },
+    "galaxy": "Taffeh",
+    "birthday": { "month": 8, "day": 8, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Grainharvester's Haystacks" },
+      { "en": "Yellowbloom Potted Cactus" },
+      { "en": "Handmade Tabby Cat Plushie" }
+    ],
+    "likes": [
+      { "tag": "Brown", "items": [] },
+      { "tag": "Natural Fiber", "items": [] },
+      { "tag": "Grilled", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Field & Orchard Salad", "items": [] },
+      { "tag": "Bathtub", "items": [] },
+      { "tag": "Drinks", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -225,11 +341,13 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Nerina.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Composer" },
+    "galaxy": "Pashah",
+    "birthday": { "month": 6, "day": 8, "status": "unverified" },
+    "hasGifting": true,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -243,11 +361,26 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Rebella.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Gemsmith" },
+    "galaxy": "Norvan",
+    "birthday": { "month": 2, "day": 9, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Goldflux Ore" },
+      { "en": "BBQ Meatshrooms" }
+    ],
+    "likes": [
+      { "tag": "Green", "items": [] },
+      { "tag": "Teal", "items": [] },
+      { "tag": "Stone", "items": [] },
+      { "tag": "Meat Dish", "items": [] },
+      { "tag": "Fridge", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Veggies", "items": [] },
+      { "tag": "Plastic", "items": [] },
+      { "tag": "Classic", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -261,11 +394,21 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Tika.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Agriculture Student" },
+    "galaxy": "Taffeh",
+    "birthday": { "month": 8, "day": 16, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [{ "en": "Avocado" }],
+    "likes": [
+      { "tag": "Farm Decor", "items": [] },
+      { "tag": "Green", "items": [] },
+      { "tag": "Wood", "items": [] },
+      { "tag": "Contains Fruit", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Wildgrass", "items": [] },
+      { "tag": "Study Supplies", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -279,11 +422,12 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Trixie.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Intern Broadcaster" },
+    "birthday": { "month": 4, "day": 1, "status": "confirmed" },
+    "hasGifting": false,
+    "favoriteGiftNames": [],
+    "likes": [],
+    "dislikes": [],
     "likedGifts": [],
     "dislikedGifts": []
   },
@@ -297,11 +441,27 @@
       "ja": "住民プロフィールの詳細はまだ登録されていません。"
     },
     "image": "/images/neighbors/Yunguo.webp",
-    "role": {
-      "en": "Profile pending",
-      "id": "Profil belum dilengkapi",
-      "ja": "プロフィール情報未登録"
-    },
+    "role": { "en": "Cultivator" },
+    "galaxy": "Hexia",
+    "birthday": { "month": 9, "day": 19, "status": "confirmed" },
+    "hasGifting": true,
+    "favoriteGiftNames": [
+      { "en": "Apple" },
+      { "en": "Bamboo Log" },
+      { "en": "Bamboo Apple Slushie" },
+      { "en": "Granny's Veggie Fried Rice" }
+    ],
+    "likes": [
+      { "tag": "Farm Decor", "items": [] },
+      { "tag": "Green", "items": [] },
+      { "tag": "Red", "items": [] },
+      { "tag": "Bamboo", "items": [] },
+      { "tag": "Fertilizer", "items": [] }
+    ],
+    "dislikes": [
+      { "tag": "Black", "items": [] },
+      { "tag": "Plastic", "items": [] }
+    ],
     "likedGifts": [],
     "dislikedGifts": []
   }
