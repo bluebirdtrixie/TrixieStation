@@ -1,11 +1,11 @@
 {
   "/[locale]/[...path]/page": "app/[locale]/[...path]/page.js",
   "/[locale]/codes/page": "app/[locale]/codes/page.js",
+  "/[locale]/neighbors/page": "app/[locale]/neighbors/page.js",
   "/[locale]/opengraph-image/route": "app/[locale]/opengraph-image/route.js",
   "/[locale]/page": "app/[locale]/page.js",
   "/_global-error/page": "app/_global-error/page.js",
   "/_not-found/page": "app/_not-found/page.js",
-  "/favicon.ico/route": "app/favicon.ico/route.js",
   "/robots.txt/route": "app/robots.txt/route.js",
   "/sitemap.xml/route": "app/sitemap.xml/route.js"
 }

@@ -1441,139 +1441,344 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 
 module.exports = [
     {
-        "id": "neighbor-01",
-        "slug": "luma",
+        "id": "neighbor-dorjelang",
+        "slug": "dorjelang",
         "name": {
-            "en": "Luma",
-            "id": "Luma",
-            "ja": "ルマ"
+            "en": "Dorjelang"
         },
         "description": {
-            "en": "Placeholder neighbor profile. Replace with verified game data.",
-            "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.",
-            "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。"
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
         },
-        "image": "/images/placeholder.svg",
+        "image": "/images/neighbors/Dorjelang.webp",
         "role": {
-            "en": "Garden dreamer",
-            "id": "Pencinta kebun",
-            "ja": "庭づくりが好き"
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
         },
-        "likedGifts": [
-            "item-cloudberry",
-            "item-lantern-leaf"
-        ],
-        "dislikedGifts": [
-            "item-stardust"
-        ]
+        "likedGifts": [],
+        "dislikedGifts": []
     },
     {
-        "id": "neighbor-02",
-        "slug": "mori",
+        "id": "neighbor-elsasani",
+        "slug": "elsasani",
         "name": {
-            "en": "Mori",
-            "id": "Mori",
-            "ja": "モリ"
+            "en": "Elsasani"
         },
         "description": {
-            "en": "Placeholder neighbor profile. Replace with verified game data.",
-            "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.",
-            "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。"
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
         },
-        "image": "/images/placeholder.svg",
+        "image": "/images/neighbors/Elsasani.webp",
         "role": {
-            "en": "Tea enthusiast",
-            "id": "Penggemar teh",
-            "ja": "お茶好き"
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
         },
-        "likedGifts": [
-            "item-moonmilk",
-            "item-lantern-leaf"
-        ],
-        "dislikedGifts": [
-            "item-flour"
-        ]
+        "likedGifts": [],
+        "dislikedGifts": []
     },
     {
-        "id": "neighbor-03",
-        "slug": "piko",
+        "id": "neighbor-frostia",
+        "slug": "frostia",
         "name": {
-            "en": "Piko",
-            "id": "Piko",
-            "ja": "ピコ"
+            "en": "Frostia"
         },
         "description": {
-            "en": "Placeholder neighbor profile. Replace with verified game data.",
-            "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.",
-            "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。"
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
         },
-        "image": "/images/placeholder.svg",
+        "image": "/images/neighbors/Frostia.webp",
         "role": {
-            "en": "Curious stargazer",
-            "id": "Pengamat bintang",
-            "ja": "星に興味津々"
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
         },
-        "likedGifts": [
-            "item-stardust",
-            "item-cloudberry"
-        ],
-        "dislikedGifts": [
-            "item-moonmilk"
-        ]
+        "likedGifts": [],
+        "dislikedGifts": []
     },
     {
-        "id": "neighbor-04",
-        "slug": "sora",
+        "id": "neighbor-glenn",
+        "slug": "glenn",
         "name": {
-            "en": "Sora",
-            "id": "Sora",
-            "ja": "ソラ"
+            "en": "Glenn"
         },
         "description": {
-            "en": "Placeholder neighbor profile. Replace with verified game data.",
-            "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.",
-            "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。"
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
         },
-        "image": "/images/placeholder.svg",
+        "image": "/images/neighbors/Glenn.webp",
         "role": {
-            "en": "Quiet cook",
-            "id": "Koki yang tenang",
-            "ja": "おだやかな料理人"
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
         },
-        "likedGifts": [
-            "item-cloudberry",
-            "item-moonmilk"
-        ],
-        "dislikedGifts": [
-            "item-lantern-leaf"
-        ]
+        "likedGifts": [],
+        "dislikedGifts": []
     },
     {
-        "id": "neighbor-05",
-        "slug": "nini",
+        "id": "neighbor-harpeno",
+        "slug": "harpeno",
         "name": {
-            "en": "Nini",
-            "id": "Nini",
-            "ja": "ニニ"
+            "en": "Harpeno"
         },
         "description": {
-            "en": "Placeholder neighbor profile. Replace with verified game data.",
-            "id": "Contoh profil tetangga. Ganti dengan data game yang terverifikasi.",
-            "ja": "住民プロフィールの仮データです。確認済みのゲーム情報に置き換えてください。"
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
         },
-        "image": "/images/placeholder.svg",
+        "image": "/images/neighbors/Harpeno.webp",
         "role": {
-            "en": "Collector of small things",
-            "id": "Kolektor benda kecil",
-            "ja": "小さなものを集める人"
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
         },
-        "likedGifts": [
-            "item-flour",
-            "item-stardust"
-        ],
-        "dislikedGifts": [
-            "item-cloudberry"
-        ]
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-heyu",
+        "slug": "heyu",
+        "name": {
+            "en": "Heyu"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Heyu.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-isaki",
+        "slug": "isaki",
+        "name": {
+            "en": "Isaki"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Isaki.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-manna",
+        "slug": "manna",
+        "name": {
+            "en": "Manna"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Manna.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-medowlyn",
+        "slug": "medowlyn",
+        "name": {
+            "en": "Medowlyn"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Medowlyn.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-mobai",
+        "slug": "mobai",
+        "name": {
+            "en": "Mobai"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Mobai.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-mors",
+        "slug": "mors",
+        "name": {
+            "en": "Mors"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Mors.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-msafiri",
+        "slug": "msafiri",
+        "name": {
+            "en": "Msafiri"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Msafiri.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-nerina",
+        "slug": "nerina",
+        "name": {
+            "en": "Nerina"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Nerina.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-rebella",
+        "slug": "rebella",
+        "name": {
+            "en": "Rebella"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Rebella.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-tika",
+        "slug": "tika",
+        "name": {
+            "en": "Tika"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Tika.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-trixie",
+        "slug": "trixie",
+        "name": {
+            "en": "Trixie"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Trixie.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
+    },
+    {
+        "id": "neighbor-yunguo",
+        "slug": "yunguo",
+        "name": {
+            "en": "Yunguo"
+        },
+        "description": {
+            "en": "Neighbor profile details have not been added yet.",
+            "id": "Detail profil tetangga belum ditambahkan.",
+            "ja": "住民プロフィールの詳細はまだ登録されていません。"
+        },
+        "image": "/images/neighbors/Yunguo.webp",
+        "role": {
+            "en": "Profile pending",
+            "id": "Profil belum dilengkapi",
+            "ja": "プロフィール情報未登録"
+        },
+        "likedGifts": [],
+        "dislikedGifts": []
     }
 ];
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {

@@ -1,5 +1,7 @@
 {
   "/[locale]/[...path]/page": "app/[locale]/[...path]/page.js",
   "/[locale]/codes/page": "app/[locale]/codes/page.js",
+  "/[locale]/neighbors/[slug]/page": "app/[locale]/neighbors/[slug]/page.js",
+  "/[locale]/neighbors/page": "app/[locale]/neighbors/page.js",
   "/[locale]/page": "app/[locale]/page.js"
 }

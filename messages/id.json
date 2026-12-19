@@ -6,6 +6,7 @@
   },
   "navigation": {
     "brand": "TrixieStation",
+    "developmentStatus": "(Development)",
     "home": "Beranda",
     "recipes": "Resep",
     "animals": "Hewan",
@@ -18,7 +19,8 @@
     "menuLabel": "Navigasi utama",
     "languageLabel": "Pilih bahasa",
     "themeLabel": "Ganti ke tema terang",
-    "themeLabelLight": "Ganti ke tema gelap"
+    "themeLabelLight": "Ganti ke tema gelap",
+    "clearSearch": "Hapus pencarian"
   },
   "home": {
     "eyebrow": "Panduan komunitas",
@@ -57,7 +59,7 @@
       "neighbors": {
         "title": "Tetangga",
         "description": "Kenali semua penghuni planetmu.",
-        "count": "5 contoh entri"
+        "count": "17 tetangga"
       }
     },
     "codesTitle": "Kode reward",
@@ -75,6 +77,56 @@
     "comingSoonTitle": "Bagian ini sedang disiapkan.",
     "comingSoonDescription": "Panduan ini sedang dirapikan dengan entri contoh yang ditandai jelas. Kunjungi lagi setelah pembaruan berikutnya.",
     "backHome": "Kembali ke atlas"
+  },
+  "neighborsPage": {
+    "searchLabel": "Cari tetangga",
+    "searchPlaceholder": "Cari tetangga...",
+    "resultCount": "{count} tetangga",
+    "noResults": "Tidak ada tetangga yang cocok dengan “{query}”."
+  },
+  "neighborProfile": {
+    "breadcrumbLabel": "Profil tetangga",
+    "alsoKnownAs": "Dikenal juga sebagai {alias}",
+    "traits": "Ciri-ciri",
+    "gender": {
+      "female": "Perempuan",
+      "male": "Laki-laki"
+    },
+    "birthday": "Ulang tahun",
+    "birthdayUnknown": "Ulang tahun belum dicatat",
+    "birthdayToday": "Ulang tahun hari ini",
+    "birthdayInDays": "Ulang tahun dalam {count} hari",
+    "favorites": "Favorit",
+    "favoriteCount": "{count} favorit",
+    "noFavoriteData": "Hadiah favorit belum dicatat.",
+    "giftGuide": "Panduan hadiah",
+    "signatureRecipe": "Resep khas",
+    "noSignatureRecipeData": "Resep khas belum dicatat.",
+    "openSignatureRecipe": "Buka resep khas: {name}",
+    "giftPreferences": "Preferensi hadiah",
+    "favoriteGifts": "Hadiah favorit",
+    "likes": "Disukai",
+    "dislikes": "Tidak disukai",
+    "noPreferenceData": "Data preferensi belum tersedia.",
+    "noItemsForTag": "Belum ada item yang dicatat untuk tag ini.",
+    "itemCount": "{count} item",
+    "showMore": "Tampilkan lebih banyak",
+    "preferenceNote": "Item dengan tag yang sama memiliki preferensi hadiah yang sama. Buka tag untuk melihat itemnya.",
+    "birthdayRoutine": "Ulang tahun & rutinitas",
+    "routine": "Rutinitas",
+    "noRoutineData": "Data rutinitas belum tersedia.",
+    "times": {
+      "morning": "Pagi",
+      "afternoon": "Siang",
+      "evening": "Sore",
+      "night": "Malam"
+    },
+    "planetDecorations": "Dekorasi planet",
+    "noDecorationData": "Data dekorasi belum tersedia.",
+    "metadataTitle": "{name}: Hadiah & Ulang Tahun",
+    "metadataDescriptionEmpty": "Profil tetangga {name} sedang dilengkapi.",
+    "metadataBirthdaySummary": "Ulang tahun: {date}.",
+    "metadataFavoritesSummary": "Hadiah favorit: {favorites}."
   },
   "codesPage": {
     "title": "Kode reward",

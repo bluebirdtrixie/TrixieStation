@@ -6,6 +6,7 @@
   },
   "navigation": {
     "brand": "TrixieStation",
+    "developmentStatus": "(Development)",
     "home": "Home",
     "recipes": "Recipes",
     "animals": "Animals",
@@ -18,7 +19,8 @@
     "menuLabel": "Main navigation",
     "languageLabel": "Choose language",
     "themeLabel": "Switch to light theme",
-    "themeLabelLight": "Switch to dark theme"
+    "themeLabelLight": "Switch to dark theme",
+    "clearSearch": "Clear search"
   },
   "home": {
     "eyebrow": "A community-made field guide",
@@ -57,7 +59,7 @@
       "neighbors": {
         "title": "Neighbors",
         "description": "Get to know everyone around your planet.",
-        "count": "5 sample entries"
+        "count": "17 neighbors"
       }
     },
     "codesTitle": "Reward codes",
@@ -75,6 +77,56 @@
     "comingSoonTitle": "This corner is still taking shape.",
     "comingSoonDescription": "We're preparing this guide with clearly marked sample entries. Check back after the next update.",
     "backHome": "Back to the atlas"
+  },
+  "neighborsPage": {
+    "searchLabel": "Search neighbors",
+    "searchPlaceholder": "Search neighbors...",
+    "resultCount": "{count, plural, one {# neighbor} other {# neighbors}}",
+    "noResults": "No neighbors match “{query}”."
+  },
+  "neighborProfile": {
+    "breadcrumbLabel": "Neighbor profile",
+    "alsoKnownAs": "Also known as {alias}",
+    "traits": "Traits",
+    "gender": {
+      "female": "Female",
+      "male": "Male"
+    },
+    "birthday": "Birthday",
+    "birthdayUnknown": "Birthday not recorded",
+    "birthdayToday": "Birthday today",
+    "birthdayInDays": "Birthday in {count, plural, one {# day} other {# days}}",
+    "favorites": "Favorites",
+    "favoriteCount": "{count, plural, one {# favorite} other {# favorites}}",
+    "noFavoriteData": "No favorite gifts recorded yet.",
+    "giftGuide": "Gift guide",
+    "signatureRecipe": "Signature recipe",
+    "noSignatureRecipeData": "No signature recipe recorded yet.",
+    "openSignatureRecipe": "Open signature recipe: {name}",
+    "giftPreferences": "Gift preferences",
+    "favoriteGifts": "Favorite gifts",
+    "likes": "Likes",
+    "dislikes": "Dislikes",
+    "noPreferenceData": "No preference data yet.",
+    "noItemsForTag": "No items recorded for this tag.",
+    "itemCount": "{count, plural, one {# item} other {# items}}",
+    "showMore": "Show more",
+    "preferenceNote": "Items with a matching tag share that gift preference. Expand a tag to see its items.",
+    "birthdayRoutine": "Birthday & routine",
+    "routine": "Routine",
+    "noRoutineData": "Routine data is not available yet.",
+    "times": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "night": "Night"
+    },
+    "planetDecorations": "Planet decorations",
+    "noDecorationData": "No decoration data yet.",
+    "metadataTitle": "{name}: Gifts & Birthday",
+    "metadataDescriptionEmpty": "{name}'s neighbor profile is being filled in.",
+    "metadataBirthdaySummary": "Birthday: {date}.",
+    "metadataFavoritesSummary": "Favorite gifts: {favorites}."
   },
   "codesPage": {
     "title": "Reward codes",

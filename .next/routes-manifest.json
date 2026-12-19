@@ -39,6 +39,14 @@
       "namedRegex": "^/(?<nxtPlocale>[^/]+?)/codes(?:/)?$"
     },
     {
+      "page": "/[locale]/neighbors",
+      "regex": "^/([^/]+?)/neighbors(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/neighbors(?:/)?$"
+    },
+    {
       "page": "/[locale]/opengraph-image",
       "regex": "^/([^/]+?)/opengraph\\-image(?:/)?$",
       "routeKeys": {
@@ -68,12 +76,6 @@
       "regex": "^/_not\\-found(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/_not\\-found(?:/)?$"
-    },
-    {
-      "page": "/favicon.ico",
-      "regex": "^/favicon\\.ico(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/favicon\\.ico(?:/)?$"
     },
     {
       "page": "/robots.txt",

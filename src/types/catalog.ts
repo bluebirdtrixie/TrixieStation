@@ -69,11 +69,52 @@ export interface Furniture extends SearchableCatalogEntry {
   source: LocalizedText;
 }
 
+export type NeighborGender = "female" | "male";
+
+export interface NeighborBirthday {
+  month: number;
+  day: number;
+}
+
+export interface NeighborPreference {
+  tag: string;
+  items: string[];
+}
+
+export type NeighborRoutineTime =
+  | "morning"
+  | "afternoon"
+  | "evening"
+  | "night";
+
+export interface NeighborRoutineSlot {
+  time: NeighborRoutineTime;
+  location: LocalizedText;
+}
+
+export interface NeighborSignatureRecipe {
+  slug: string;
+  name: LocalizedText;
+  icon: string;
+}
+
 export interface Neighbor extends SearchableCatalogEntry {
   category: "neighbors";
   role: LocalizedText;
   likedGifts: string[];
   dislikedGifts: string[];
+  alsoKnownAs?: LocalizedText[];
+  alias?: string;
+  gender?: NeighborGender;
+  traits?: string[];
+  birthday?: NeighborBirthday;
+  portrait?: string;
+  signatureRecipe?: NeighborSignatureRecipe;
+  favoriteGifts?: string[];
+  likes?: NeighborPreference[];
+  dislikes?: NeighborPreference[];
+  routine?: NeighborRoutineSlot[];
+  decorations?: string[];
 }
 
 export interface RewardCode {

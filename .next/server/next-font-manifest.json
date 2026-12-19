@@ -2,6 +2,7 @@
   "app": {
     "[project]/src/app/[locale]/[...path]/page": [],
     "[project]/src/app/[locale]/codes/page": [],
+    "[project]/src/app/[locale]/neighbors/page": [],
     "[project]/src/app/[locale]/page": []
   },
   "appUsingSizeAdjust": true,

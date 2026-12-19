@@ -703,93 +703,309 @@
 <xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/furniture/little-planet-globe" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/en/neighbors/luma</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+<loc>https://petit-planet-atlas.example/en/neighbors/dorjelang</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/dorjelang" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/id/neighbors/luma</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+<loc>https://petit-planet-atlas.example/id/neighbors/dorjelang</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/dorjelang" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/ja/neighbors/luma</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/luma" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/luma" />
+<loc>https://petit-planet-atlas.example/ja/neighbors/dorjelang</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/dorjelang" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/dorjelang" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/en/neighbors/mori</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+<loc>https://petit-planet-atlas.example/en/neighbors/elsasani</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/elsasani" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/id/neighbors/mori</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+<loc>https://petit-planet-atlas.example/id/neighbors/elsasani</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/elsasani" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/ja/neighbors/mori</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mori" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mori" />
+<loc>https://petit-planet-atlas.example/ja/neighbors/elsasani</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/elsasani" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/elsasani" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/en/neighbors/piko</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+<loc>https://petit-planet-atlas.example/en/neighbors/frostia</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/frostia" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/id/neighbors/piko</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+<loc>https://petit-planet-atlas.example/id/neighbors/frostia</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/frostia" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/ja/neighbors/piko</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/piko" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/piko" />
+<loc>https://petit-planet-atlas.example/ja/neighbors/frostia</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/frostia" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/frostia" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/en/neighbors/sora</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+<loc>https://petit-planet-atlas.example/en/neighbors/glenn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/glenn" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/id/neighbors/sora</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+<loc>https://petit-planet-atlas.example/id/neighbors/glenn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/glenn" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/ja/neighbors/sora</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/sora" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/sora" />
+<loc>https://petit-planet-atlas.example/ja/neighbors/glenn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/glenn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/glenn" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/en/neighbors/nini</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+<loc>https://petit-planet-atlas.example/en/neighbors/harpeno</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/harpeno" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/id/neighbors/nini</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+<loc>https://petit-planet-atlas.example/id/neighbors/harpeno</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/harpeno" />
 </url>
 <url>
-<loc>https://petit-planet-atlas.example/ja/neighbors/nini</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nini" />
-<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nini" />
+<loc>https://petit-planet-atlas.example/ja/neighbors/harpeno</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/harpeno" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/harpeno" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/heyu</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/heyu" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/heyu</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/heyu" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/heyu</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/heyu" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/heyu" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/isaki</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/isaki" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/isaki</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/isaki" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/isaki</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/isaki" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/isaki" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/manna</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/manna" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/manna</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/manna" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/manna</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/manna" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/manna" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/medowlyn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/medowlyn" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/medowlyn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/medowlyn" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/medowlyn</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/medowlyn" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/medowlyn" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/mobai</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mobai" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/mobai</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mobai" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/mobai</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mobai" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mobai" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/mors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/mors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/mors</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/mors" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/mors" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/msafiri</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/msafiri" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/msafiri</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/msafiri" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/msafiri</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/msafiri" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/msafiri" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/nerina</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nerina" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/nerina</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nerina" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/nerina</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/nerina" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/nerina" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/rebella</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/rebella" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/rebella</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/rebella" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/rebella</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/rebella" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/rebella" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/tika</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/tika" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/tika</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/tika" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/tika</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/tika" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/tika" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/trixie</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/trixie" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/trixie</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/trixie" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/trixie</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/trixie" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/trixie" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/en/neighbors/yunguo</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/yunguo" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/id/neighbors/yunguo</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/yunguo" />
+</url>
+<url>
+<loc>https://petit-planet-atlas.example/ja/neighbors/yunguo</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://petit-planet-atlas.example/en/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="id" href="https://petit-planet-atlas.example/id/neighbors/yunguo" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://petit-planet-atlas.example/ja/neighbors/yunguo" />
 </url>
 </urlset>
