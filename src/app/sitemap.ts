@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import bugs from "../../data/bugs.json";
-import codes from "../../data/codes.json";
 import fish from "../../data/fish.json";
 import furniture from "../../data/furniture.json";
 import items from "../../data/items.json";
