@@ -1,0 +1,113 @@
+id,slug,name_en,name_id,name_ja,tier,unlock_level,appliance,quality,cuisine,dish_type,food_category,strength,sell_price,effect,loved_by,ingredients,unlock_method_en,verified
+AromaticMelonAndFruitTea,aromatic-melon-and-fruit-tea,Aromatic Melon and Fruit Tea,,,,,,,,,,,,,,,,false
+BakedRicePudding,baked-rice-pudding,Baked Rice Pudding,,,simple,4,oven,common,norvan,dessert,,35,10,Mighty Strike I (chance),,item:rice:1|item:milk:1,,false
+BambooAppleSlushie,bamboo-apple-slushie,Bamboo Apple Slushie,,,secret,,cooking-pot,rare,hexian,dessert,,60,20,Mighty Strike I (chance),yunguo,item:bamboo-shoot:1|category:fruit:1:premium,Neighbor: Yunguo,false
+BbqMeatshrooms,bbq-meatshrooms,BBQ Meatshrooms,,,secret,,cooking-pot,rare,,fried-food,mixed,90,20,Mighty Strike II,rebella,category:mushroom:1|category:seafood:1:premium,Neighbor: Rebella,false
+BerryRiceDelight,berry-rice-delight,Berry Rice Delight,,,simple,3,blender,common,hexian,drink,,35,10,,,category:fruit:1|category:grain:1,,false
+BlissfulFloralAndFruitTea,blissful-floral-and-fruit-tea,Blissful Floral and Fruit Tea,,,simple,1,cooking-pot,common,hexian,drink,,30,10,,,category:fruit:1|category:flower:1,,false
+BlueberryPeachBun,blueberry-peach-bun,Blueberry Peach Bun,,,secret,,cooking-pot,rare,hexian,dessert,,80,20,Power Spread I (chance),,item:wheat:1:premium|category:blue-fruit:1,Neighbor: Manna,false
+CampfireGrilledFish,campfire-grilled-fish,Campfire Grilled Fish,,,secret,,oven,rare,taffean,grilled-dish,meat,90,20,Angler's Strength II (chance),,category:fish:1:premium|category:fish:1,Neighbor: Msafiri,false
+CarapulcraStew,carapulcra-stew,Carapulcra Stew,,,secret,,cooking-pot,rare,taffean,stew,meat,90,20,Quick Tilling II (chance),harpeno,item:meat:1:premium|category:grain:1,Neighbor: Harpeno,false
+CarrotAndMeatStew,carrot-and-meat-stew,Carrot and Meat Stew,,,simple,4,cooking-pot,rare,,stew,mixed,50,20,Mighty Strike I (chance),,item:carrot:1:plump|item:meat:1,,false
+CatchOfTheDaySoup,catch-of-the-day-soup,Catch of the Day Soup,,,simple,1,cooking-pot,common,,soup,meat,40,10,,,category:fish:2,,false
+CaterpillarFungusHerbalRemedy,caterpillar-fungus-herbal-remedy,Caterpillar Fungus Herbal Remedy,,,secret,,cooking-pot,rare,hexian,stew,veggie,80,20,Power Spread I (chance),dorjelang,category:mushroom:1|item:bamboo-shoot:1|category:vegetable:1:premium,Neighbor: Dorjelang,false
+ChakalakaClamChowder,chakalaka-clam-chowder,Chakalaka Clam Chowder,,,signature,5,cooking-pot,rare,,,,80,20,Quick Tilling I (chance),,category:pepper:1|category:vegetable:1|category:shellfish:1:purple,,false
+ChilledFruitNoodles,chilled-fruit-noodles,Chilled Fruit Noodles,,,simple,4,cooking-pot,rare,,main-dish,veggie,60,20,Power Spread I (chance),,category:fruit:1|item:wheat:1:plump,,false
+CitrusPeachBun,citrus-peach-bun,Citrus Peach Bun,,,secret,,cooking-pot,rare,hexian,dessert,,80,20,Power Spread I (chance),,item:wheat:1:premium|category:yellow-fruit:1,Neighbor: Manna,false
+CloudFrothWheatMilk,cloud-froth-wheat-milk,Cloud Froth Wheat Milk,,,simple,4,blender,rare,,drink,,50,20,Quick Tilling I (chance),,category:grain:1:rare|item:milk:1,,false
+CloudletCookies,cloudlet-cookies,Cloudlet Cookies,,,secret,,oven,rare,,dessert,,70,20,,medowlyn,item:wheat:1:premium|item:milk:1,Neighbor: Medowlyn,false
+CornMushroomAndVegetableStirFry,corn-mushroom-and-vegetable-stir-fry,Corn Mushroom and Vegetable Stir Fry,,,signature,6,cooking-pot,rare,,stir-fry,veggie,70,20,Quick Tilling I (chance),,category:mushroom:1|item:corn:1:rare|category:vegetable:1,,false
+CountryStyleCongee,country-style-congee,Country Style Congee,,,simple,3,cooking-pot,common,,main-dish,veggie,40,10,,,category:vegetable:1|category:grain:1,,false
+CreamCheeseGarlicBun,cream-cheese-garlic-bun,Cream Cheese Garlic Bun,,,signature,7,oven,rare,,dessert,,50,20,Quick Tilling I (chance),,item:garlic:1:strange-or-plump|category:grain:1|item:milk:1,,false
+CrimsonTasselPeachBun,crimson-tassel-peach-bun,Crimson Tassel Peach Bun,,,secret,,oven,rare,hexian,dessert,,80,20,Power Spread I (chance),,item:wheat:1:premium|category:red-fruit:1,Neighbor: Manna,false
+CrystalGlazedFishWithRice,crystal-glazed-fish-with-rice,Crystal Glazed Fish with Rice,,,signature,5,cooking-pot,rare,,main-dish,mixed,90,20,Angler's Strength II (chance),,category:freshwater-fish:1:rare|category:rice:1|category:vegetable:1,,false
+DiSanXian,di-san-xian,Di San Xian,,,secret,,cooking-pot,rare,hexian,stir-fry,veggie,80,20,Power Spread I,heyu,item:potato:1|item:eggplant:1:premium|category:pepper:1,Neighbor: Heyu,false
+DreamyGardensBountyFeast,dreamy-gardens-bounty-feast,Dreamy Gardens Bounty Feast,,,signature,7,cooking-pot,common,,stir-fry,veggie,140,50,Quick Tilling II,,item:bamboo-shoot:1|category:vegetable:1|category:flower:1,,false
+DreamyStargazyBlueberryPie,dreamy-stargazy-blueberry-pie,Dreamy Stargazy Blueberry Pie,,,banquet,9,oven,stellar,,dessert,,170,50,Mighty Strike III,,category:fish:1|item:wheat:1|category:shellfish:1|item:blueberry:1:prime,,false
+FieldAndOrchardSalad,field-and-orchard-salad,Field and Orchard Salad,,,signature,7,cooking-pot,common,,main-dish,veggie,60,10,,,category:fruit:1|category:carrot:1|category:cucumber:1,,false
+FishBakedClayPotRice,fish-baked-clay-pot-rice,Fish Baked Clay Pot Rice,,,simple,4,oven,common,,main-dish,mixed,45,10,,,category:fish:1|category:grain:1,,false
+FishSoupWithBambooShoots,fish-soup-with-bamboo-shoots,Fish Soup with Bamboo Shoots,,,signature,6,cooking-pot,rare,hexian,soup,mixed,80,20,Angler's Strength I (chance),,category:fish:1:rare|category:vegetable:1|item:bamboo-shoot:1,,false
+FloralFruitClaypotMilk,floral-fruit-claypot-milk,Floral Fruit Claypot Milk,,,simple,4,blender,common,,,,35,10,,,item:milk:1|category:fruit-or-flower:1,,false
+FloralMelonTea,floral-melon-tea,Floral Melon Tea,,,signature,6,blender,rare,hexian,drink,,70,20,Power Spread I (chance),,category:melon:2|item:flower:1:rare,,false
+ForagersSalad,foragers-salad,Forager's Salad,,,simple,1,cooking-pot,common,,,,35,10,,,category:fruit-or-flower:1|category:mushroom:1,,false
+FourSeasonsSoup,four-seasons-soup,Four Seasons Soup,,,simple,4,cooking-pot,rare,,soup,veggie,50,20,Quick Tilling I (chance),,category:fruit:1:rare|category:vegetable:1,,false
+FriedFishAndTomatoPizza,fried-fish-and-tomato-pizza,Fried Fish and Tomato Pizza,,,signature,5,oven,common,,main-dish,mixed,60,10,Angler's Strength I (chance),,item:tomato:1|category:fish:1|item:wheat:1,,false
+FruitFiestaDonut,fruit-fiesta-donut,Fruit Fiesta Donut,,,secret,,oven,rare,,dessert,,80,20,Spreading Joy II (chance),tika,item:wheat:1|category:fruit:1:premium,Neighbor: Tika,false
+FruitInfusedFishStew,fruit-infused-fish-stew,Fruit Infused Fish Stew,,,simple,3,cooking-pot,rare,,stew,mixed,70,20,Angler's Strength I (chance),,category:fruit:1|category:fish:1:rare,,false
+FruitRiceBowl,fruit-rice-bowl,Fruit Rice Bowl,,,banquet,8,cooking-pot,rare,,main-dish,veggie,110,20,Spreading Joy II (chance),,category:yellow-fruit:1|category:green-fruit:1|category:red-fruit:1|category:grain:1:rare,,false
+FruityCrabAndSeaUrchinPlatter,fruity-crab-and-sea-urchin-platter,Fruity Crab and Sea Urchin Platter,,,,,,,,,,,,,,,,false
+FruityGrilledRiverFish,fruity-grilled-river-fish,Fruity Grilled River Fish,,,,,,,,,,,,,,,,false
+FruityPopcorn,fruity-popcorn,Fruity Popcorn,,,signature,5,oven,common,,,,50,10,,,item:corn:1|category:red-fruit:1|category:yellow-fruit:1,,false
+FruitySeafoodLaksa,fruity-seafood-laksa,Fruity Seafood Laksa,,,simple,2,cooking-pot,common,,,,45,10,,,category:fruit:1|category:seafood-shore-dwellers:1,,false
+FruityWheatMilk,fruity-wheat-milk,Fruity Wheat Milk,,,signature,5,blender,rare,,drink,,60,20,Spreading Joy I (chance),,category:fruit:1:rare|item:wheat:1|item:milk:1,,false
+GlisteningFruitPie,glistening-fruit-pie,Glistening Fruit Pie,,,secret,,oven,,,,,,,,,item:wheat:1|category:fruit:1:premium|item:milk:1,Unconfirmed source,false
+GoldenCrabAndBambooShootSoup,golden-crab-and-bamboo-shoot-soup,Golden Crab and Bamboo Shoot Soup,,,signature,6,cooking-pot,rare,hexian,soup,mixed,80,20,Mighty Strike I (chance),,category:crab:1:rare|item:bamboo-shoot:2,,false
+GoldenFishAndMushroomFry,golden-fish-and-mushroom-fry,Golden Fish and Mushroom Fry,,,,,,,,,,,,,,,,false
+GoldenJadeSalad,golden-jade-salad,Golden Jade Salad,,,signature,6,cooking-pot,rare,,,,80,20,Power Spread I (chance),,category:tomato:1|item:cucumber:1:rare|category:cabbage:1,,false
+GrainAndVeggieRefresher,grain-and-veggie-refresher,Grain and Veggie Refresher,,,,,,,,,,,,,,,,false
+GrainPorridge,grain-porridge,Grain Porridge,,,simple,2,cooking-pot,common,,main-dish,veggie,40,10,Mighty Strike I (chance),,category:grain:2,,false
+GrannysVeggieFriedRice,grannys-veggie-fried-rice,Granny's Veggie Fried Rice,,,banquet,8,cooking-pot,rare,hexian,main-dish,veggie,110,20,Quick Tilling II (chance),yunguo,item:carrot:1|item:tomato:1|item:cabbage:1|category:grain:1:strange-or-plump,,false
+GrilledFishAndVeggies,grilled-fish-and-veggies,Grilled Fish and Veggies,,,simple,4,oven,common,taffean,grilled-dish,mixed,45,10,,,category:freshwater-fish:1|category:vegetable:1,,false
+GrilledSeaFishWithShrimpAndShellfish,grilled-sea-fish-with-shrimp-and-shellfish,Grilled Sea Fish with Shrimp and Shellfish,,,,,,,,,,,,,,,,false
+GrilledShrimpAndLobsterFruitPlatter,grilled-shrimp-and-lobster-fruit-platter,Grilled Shrimp and Lobster Fruit Platter,,,,,,,,,,,,,,,,false
+GrilledShrimpAndShellfishWithColorfulVegetables,grilled-shrimp-and-shellfish-with-colorful-vegetables,Grilled Shrimp and Shellfish with Colorful Vegetables,,,,,,,,,,,,,,,,false
+HeartyFishAndVeggieRamen,hearty-fish-and-veggie-ramen,Hearty Fish and Veggie Ramen,,,signature,5,cooking-pot,rare,hexian,main-dish,mixed,90,20,Quick Tilling II (chance),,category:fish:1|category:vegetable:1|item:wheat:1:plump,,false
+HexianJiuniang,hexian-jiuniang,Hexian Jiuniang,,,,,,,,,,,,,,,,false
+HomestyleAssortedClaypotStew,homestyle-assorted-claypot-stew,Homestyle Assorted Claypot Stew,,,free,,cooking-pot,common,,stew,mixed,30,10,,,,,false
+HomestyleAssortedSkewers,homestyle-assorted-skewers,Homestyle Assorted Skewers,,,free,,oven,common,,grilled-dish,mixed,30,10,,,,,false
+HomestyleBlend,homestyle-blend,Homestyle Blend,,,free,,blender,common,,drink,,30,10,,,,,false
+KabutoRiceBun,kabuto-rice-bun,Kabuto Rice Bun,,,secret,,cooking-pot,rare,hexian,dessert,,80,20,Mighty Strike I (chance),isaki,item:rice:1:premium|category:fruit:1,Neighbor: Isaki,false
+MelonBlossomPie,melon-blossom-pie,Melon Blossom Pie,,,signature,6,oven,rare,norvan,dessert,,70,20,Power Spread I (chance),,item:melon:1:rare|category:wheat:1|category:flower:1,,false
+MiracleAssortedClaypotStew,miracle-assorted-claypot-stew,Miracle Assorted Claypot Stew,,,free,,cooking-pot,stellar,,stew,mixed,110,50,Lightfoot II,,,,false
+MiracleAssortedSkewers,miracle-assorted-skewers,Miracle Assorted Skewers,,,free,,oven,stellar,,grilled-dish,mixed,110,50,Quick Tilling II,,,,false
+MiracleBlend,miracle-blend,Miracle Blend,,,free,,blender,stellar,,drink,,110,50,Power Spread II,,,,false
+MoritakeSushiPlatter,moritake-sushi-platter,Moritake Sushi Platter,,,,,,,,,,,,,,,,false
+MountVeggieMash,mount-veggie-mash,Mount Veggie Mash,,,simple,4,cooking-pot,rare,,,,60,20,,,item:potato:1:plump|category:vegetable:1,,false
+MushroomAndFishBroth,mushroom-and-fish-broth,Mushroom and Fish Broth,,,simple,2,cooking-pot,common,,soup,mixed,40,10,,,category:mushroom:1|category:fish:1,,false
+MushroomFruitAndVeggieSkewers,mushroom-fruit-and-veggie-skewers,Mushroom Fruit and Veggie Skewers,,,signature,5,oven,common,taffean,grilled-dish,veggie,40,10,,,category:mushroom:1|category:vegetable:1|category:fruit:1,,false
+MushroomSoup,mushroom-soup,Mushroom Soup,,,simple,1,cooking-pot,common,,soup,veggie,30,10,,,category:mushroom:2,,false
+OrchardParty,orchard-party,Orchard Party,,,banquet,8,blender,common,,,,60,10,,,item:mango:1|item:plum:1|item:avocado:1|item:apple:1,,false
+PandanPeachBun,pandan-peach-bun,Pandan Peach Bun,,,secret,,cooking-pot,rare,hexian,dessert,,80,20,Quick Tilling I (chance),,item:wheat:1:premium|category:green-fruit:1,Neighbor: Manna,false
+PineappleGrilledFishSkewers,pineapple-grilled-fish-skewers,Pineapple Grilled Fish Skewers,,,simple,4,oven,common,taffean,grilled-dish,mixed,45,10,,,category:fish:1|item:pineapple:1,,false
+PineappleRisotto,pineapple-risotto,Pineapple Risotto,,,simple,4,cooking-pot,rare,,,,60,20,Quick Tilling I (chance),,category:grain:1|item:pineapple:1:plump,,false
+PineappleSeafoodPizza,pineapple-seafood-pizza,Pineapple Seafood Pizza,,,,,,,,,,,,,,,,false
+PinecarrotBlaze,pinecarrot-blaze,Pinecarrot Blaze,,,simple,4,blender,common,,,,35,10,,,item:pineapple:1|item:carrot:1,,false
+PrancingRainbowShrimpAndFishTempura,prancing-rainbow-shrimp-and-fish-tempura,Prancing Rainbow Shrimp and Fish Tempura,,,signature,5,cooking-pot,rare,hexian,fried-food,meat,80,20,Angler's Strength I (chance),,category:fish:1|category:grain:1|category:shrimp:1:rare,,false
+PremiumSeafoodAndMushroomStew,premium-seafood-and-mushroom-stew,Premium Seafood and Mushroom Stew,,,,,,,,,,,,,,,,false
+RainbowVegetablesAndSeaFishStew,rainbow-vegetables-and-sea-fish-stew,Rainbow Vegetables and Sea Fish Stew,,,,,,,,,,,,,,,,false
+RareAssortedClaypotStew,rare-assorted-claypot-stew,Rare Assorted Claypot Stew,,,free,,cooking-pot,rare,,stew,mixed,50,20,Angler's Strength I (chance),,,,false
+RareAssortedSkewers,rare-assorted-skewers,Rare Assorted Skewers,,,free,,oven,rare,,grilled-dish,mixed,50,20,Angler's Strength I,,,,false
+RareBlend,rare-blend,Rare Blend,,,free,,blender,rare,,drink,,50,20,Mighty Strike I,,,,false
+RiceCakeNoodlesWithVeggiesAndMushrooms,rice-cake-noodles-with-veggies-and-mushrooms,Rice Cake Noodles with Veggies and Mushrooms,,,banquet,8,cooking-pot,common,hexian,main-dish,veggie,80,10,Mighty Strike I (chance),,item:wheat:1|item:rice:1|category:mushroom:1|category:vegetable:1,,false
+RoastedSeasonalVeggies,roasted-seasonal-veggies,Roasted Seasonal Veggies,,,,,,,,,,,,,,,,false
+SalmonTemaki,salmon-temaki,Salmon Temaki,,,signature,5,cooking-pot,rare,hexian,main-dish,mixed,90,20,Quick Tilling II (chance),,category:saltwater-fish:1|category:vegetable:1|item:rice:1:rare,,false
+SeaFishAndShrimpSoup,sea-fish-and-shrimp-soup,Sea Fish and Shrimp Soup,,,simple,2,cooking-pot,common,hexian,soup,meat,40,10,,,category:saltwater-fish:1|category:shrimp:1,,false
+SeaUrchinLobsterBisque,sea-urchin-lobster-bisque,Sea Urchin Lobster Bisque,,,simple,2,cooking-pot,common,,soup,meat,40,10,,,category:sea-urchin:1|category:lobster:1,,false
+SeafoodClayPotRice,seafood-clay-pot-rice,Seafood Clay Pot Rice,,,simple,4,oven,rare,,main-dish,mixed,70,20,Lightfoot I (chance),,category:seafood-shore-dwellers:1:rare|category:grain:1,,false
+SeafoodComboNoodleSoup,seafood-combo-noodle-soup,Seafood Combo Noodle Soup,,,simple,3,cooking-pot,rare,,main-dish,mixed,70,20,Lightfoot I (chance),,category:seafood-shore-dwellers:1:rare|item:wheat:1,,false
+SeafoodCongee,seafood-congee,Seafood Congee,,,simple,2,cooking-pot,common,,main-dish,mixed,45,10,,,category:seafood-shore-dwellers:1|category:grain:1,,false
+SeasideSkewers,seaside-skewers,Seaside Skewers,,,signature,5,oven,rare,taffean,grilled-dish,mixed,70,20,Lightfoot I (chance),,category:seafood-shore-dwellers:1:rare|category:fruit:1|item:meat:1,,false
+ShellfishCongee,shellfish-congee,Shellfish Congee,,,simple,3,cooking-pot,common,,main-dish,mixed,45,10,,,category:shellfish:1|category:grain:1,,false
+SizzlingMixedFruitSkewers,sizzling-mixed-fruit-skewers,Sizzling Mixed Fruit Skewers,,,simple,4,oven,common,taffean,grilled-dish,veggie,30,10,,,category:fruit:2,,false
+SpicyLobsterSoup,spicy-lobster-soup,Spicy Lobster Soup,,,signature,6,cooking-pot,rare,taffean,stew,mixed,90,20,Lightfoot II (chance),,category:fruit:1|category:pepper:1|category:lobster:1:rare,,false
+SpicySalsaWrap,spicy-salsa-wrap,Spicy Salsa Wrap,,,signature,5,cooking-pot,rare,,,,70,20,Power Spread I (chance),,category:pepper:1:rare|item:meat:1|category:grain:1,,false
+SpicyVeggiePizza,spicy-veggie-pizza,Spicy Veggie Pizza,,,,,,,,,,,,,,,,false
+SpringNoodleSoup,spring-noodle-soup,Spring Noodle Soup,,,simple,3,cooking-pot,common,hexian,main-dish,veggie,40,10,,,category:wheat:2,,false
+SteamedClamsAndCrab,steamed-clams-and-crab,Steamed Clams and Crab,,,,,,,,,,,,,,,,false
+SteamedEggsWithMeatPatty,steamed-eggs-with-meat-patty,Steamed Eggs with Meat Patty,,,simple,4,cooking-pot,common,,,,35,10,,,item:meat:1|item:egg:1,,false
+SteamedRiceCake,steamed-rice-cake,Steamed Rice Cake,,,signature,5,oven,common,hexian,dessert,,50,10,Spreading Joy I (chance),,category:grain:1|item:rice:1|item:milk:1,,false
+SteamedSeafood,steamed-seafood,Steamed Seafood,,,simple,2,cooking-pot,common,,stew,meat,45,10,,,category:seafood-shore-dwellers:2,,false
+StrawberryShortcake,strawberry-shortcake,Strawberry Shortcake,,,signature,6,oven,common,,dessert,,50,10,Spreading Joy I (chance),,category:strawberry:1|category:wheat:1|item:milk:1,,false
+TaffeanFruitBlend,taffean-fruit-blend,Taffean Fruit Blend,,,signature,6,blender,common,taffean,drink,,40,10,,,item:cactus-fruit:1|item:avocado:1|item:mango:1,,false
+TaffeanSpecialtyJuice,taffean-specialty-juice,Taffean Specialty Juice,,,,,,,,,,,,,,,,false
+TheCaptainsGoldenScallopSeafoodBoil,the-captains-golden-scallop-seafood-boil,The Captain's Golden Scallop Seafood Boil,,,,,,,,,,,,,,,,false
+TidalWaveYogurt,tidal-wave-yogurt,Tidal Wave Yogurt,,,secret,,blender,,,,,,,,,category:fruit:1:premium|category:shellfish:1,Neighbor: Nerina,false
+TomatoAndBambooShootStew,tomato-and-bamboo-shoot-stew,Tomato and Bamboo Shoot Stew,,,signature,7,cooking-pot,rare,hexian,stew,veggie,70,20,Quick Tilling I (chance),,item:tomato:1:plump|item:bamboo-shoot:1|category:potato:1,,false
+TomatoAndGreensJuice,tomato-and-greens-juice,Tomato and Greens Juice,,,,,,,,,,,,,,,,false
+TomatoBraisedFish,tomato-braised-fish,Tomato Braised Fish,,,simple,2,cooking-pot,common,,stir-fry,mixed,45,10,,,item:tomato:1|category:freshwater-fish:1,,false
+TomatoPotatoCakes,tomato-potato-cakes,Tomato Potato Cakes,,,simple,4,oven,common,,,,35,10,,,item:potato:1|item:tomato:1,,false
+TomatoShrimpBisque,tomato-shrimp-bisque,Tomato Shrimp Bisque,,,simple,3,cooking-pot,common,hexian,soup,mixed,40,10,Power Spread I (chance),,item:tomato:1|category:lobster:1,,false
+TricolorFruitAndVeggieCake,tricolor-fruit-and-veggie-cake,Tricolor Fruit and Veggie Cake,,,,,,,,,,,,,,,,false
+VeggieFishAndShrimpPlatter,veggie-fish-and-shrimp-platter,Veggie Fish and Shrimp Platter,,,,,,,,,,,,,,,,false
+VeggieSoba,veggie-soba,Veggie Soba,,,simple,3,cooking-pot,common,,main-dish,veggie,40,10,,,category:wheat:1|category:vegetable:1,,false
+WheatGrainRiceDrink,wheat-grain-rice-drink,Wheat Grain Rice Drink,,,,,,,,,,,,,,,,false

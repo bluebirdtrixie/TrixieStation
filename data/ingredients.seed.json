@@ -1,0 +1,585 @@
+[
+  {
+    "id": "apple",
+    "kind": "item",
+    "name": {
+      "en": "Apple",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/apple.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "avocado",
+    "kind": "item",
+    "name": {
+      "en": "Avocado",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/avocado.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "bamboo-shoot",
+    "kind": "item",
+    "name": {
+      "en": "Bamboo Shoot",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/bamboo-shoot.webp",
+    "usedBy": 6
+  },
+  {
+    "id": "blueberry",
+    "kind": "item",
+    "name": {
+      "en": "Blueberry",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/blueberry.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "cabbage",
+    "kind": "item",
+    "name": {
+      "en": "Cabbage",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/cabbage.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "cactus-fruit",
+    "kind": "item",
+    "name": {
+      "en": "Cactus Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/cactus-fruit.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "carrot",
+    "kind": "item",
+    "name": {
+      "en": "Carrot",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/carrot.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "corn",
+    "kind": "item",
+    "name": {
+      "en": "Corn",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/corn.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "cucumber",
+    "kind": "item",
+    "name": {
+      "en": "Cucumber",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/cucumber.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "egg",
+    "kind": "item",
+    "name": {
+      "en": "Egg",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/egg.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "eggplant",
+    "kind": "item",
+    "name": {
+      "en": "Eggplant",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/eggplant.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "flower",
+    "kind": "item",
+    "name": {
+      "en": "Flower",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/flower.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "garlic",
+    "kind": "item",
+    "name": {
+      "en": "Garlic",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/garlic.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "mango",
+    "kind": "item",
+    "name": {
+      "en": "Mango",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/mango.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "meat",
+    "kind": "item",
+    "name": {
+      "en": "Meat",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/meat.webp",
+    "usedBy": 5
+  },
+  {
+    "id": "melon",
+    "kind": "item",
+    "name": {
+      "en": "Melon",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/melon.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "milk",
+    "kind": "item",
+    "name": {
+      "en": "Milk",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/milk.webp",
+    "usedBy": 9
+  },
+  {
+    "id": "pineapple",
+    "kind": "item",
+    "name": {
+      "en": "Pineapple",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/pineapple.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "plum",
+    "kind": "item",
+    "name": {
+      "en": "Plum",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/plum.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "potato",
+    "kind": "item",
+    "name": {
+      "en": "Potato",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/potato.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "rice",
+    "kind": "item",
+    "name": {
+      "en": "Rice",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/rice.webp",
+    "usedBy": 5
+  },
+  {
+    "id": "tomato",
+    "kind": "item",
+    "name": {
+      "en": "Tomato",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/tomato.webp",
+    "usedBy": 6
+  },
+  {
+    "id": "wheat",
+    "kind": "item",
+    "name": {
+      "en": "Wheat",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/items/wheat.webp",
+    "usedBy": 14
+  },
+  {
+    "id": "blue-fruit",
+    "kind": "category",
+    "name": {
+      "en": "Any Blue Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/blue-fruit.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "cabbage",
+    "kind": "category",
+    "name": {
+      "en": "Any Cabbage",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/cabbage.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "carrot",
+    "kind": "category",
+    "name": {
+      "en": "Any Carrot",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/carrot.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "crab",
+    "kind": "category",
+    "name": {
+      "en": "Any Crab",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/crab.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "cucumber",
+    "kind": "category",
+    "name": {
+      "en": "Any Cucumber",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/cucumber.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "fish",
+    "kind": "category",
+    "name": {
+      "en": "Any Fish",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/fish.webp",
+    "usedBy": 12
+  },
+  {
+    "id": "flower",
+    "kind": "category",
+    "name": {
+      "en": "Any Flower",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/flower.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "freshwater-fish",
+    "kind": "category",
+    "name": {
+      "en": "Any Freshwater Fish",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/freshwater-fish.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "fruit",
+    "kind": "category",
+    "name": {
+      "en": "Any Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/fruit.webp",
+    "usedBy": 17
+  },
+  {
+    "id": "fruit-or-flower",
+    "kind": "category",
+    "name": {
+      "en": "Any Fruit Or Flower",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/fruit-or-flower.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "grain",
+    "kind": "category",
+    "name": {
+      "en": "Any Grain",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/grain.webp",
+    "usedBy": 16
+  },
+  {
+    "id": "green-fruit",
+    "kind": "category",
+    "name": {
+      "en": "Any Green Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/green-fruit.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "lobster",
+    "kind": "category",
+    "name": {
+      "en": "Any Lobster",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/lobster.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "melon",
+    "kind": "category",
+    "name": {
+      "en": "Any Melon",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/melon.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "mushroom",
+    "kind": "category",
+    "name": {
+      "en": "Any Mushroom",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/mushroom.webp",
+    "usedBy": 8
+  },
+  {
+    "id": "pepper",
+    "kind": "category",
+    "name": {
+      "en": "Any Pepper",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/pepper.webp",
+    "usedBy": 4
+  },
+  {
+    "id": "potato",
+    "kind": "category",
+    "name": {
+      "en": "Any Potato",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/potato.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "red-fruit",
+    "kind": "category",
+    "name": {
+      "en": "Any Red Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/red-fruit.webp",
+    "usedBy": 3
+  },
+  {
+    "id": "rice",
+    "kind": "category",
+    "name": {
+      "en": "Any Rice",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/rice.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "saltwater-fish",
+    "kind": "category",
+    "name": {
+      "en": "Any Saltwater Fish",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/saltwater-fish.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "sea-urchin",
+    "kind": "category",
+    "name": {
+      "en": "Any Sea Urchin",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/sea-urchin.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "seafood",
+    "kind": "category",
+    "name": {
+      "en": "Any Seafood",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/seafood.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "seafood-shore-dwellers",
+    "kind": "category",
+    "name": {
+      "en": "Any Seafood Shore Dwellers",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/seafood-shore-dwellers.webp",
+    "usedBy": 6
+  },
+  {
+    "id": "shellfish",
+    "kind": "category",
+    "name": {
+      "en": "Any Shellfish",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/shellfish.webp",
+    "usedBy": 4
+  },
+  {
+    "id": "shrimp",
+    "kind": "category",
+    "name": {
+      "en": "Any Shrimp",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/shrimp.webp",
+    "usedBy": 2
+  },
+  {
+    "id": "strawberry",
+    "kind": "category",
+    "name": {
+      "en": "Any Strawberry",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/strawberry.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "tomato",
+    "kind": "category",
+    "name": {
+      "en": "Any Tomato",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/tomato.webp",
+    "usedBy": 1
+  },
+  {
+    "id": "vegetable",
+    "kind": "category",
+    "name": {
+      "en": "Any Vegetable",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/vegetable.webp",
+    "usedBy": 15
+  },
+  {
+    "id": "wheat",
+    "kind": "category",
+    "name": {
+      "en": "Any Wheat",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/wheat.webp",
+    "usedBy": 4
+  },
+  {
+    "id": "yellow-fruit",
+    "kind": "category",
+    "name": {
+      "en": "Any Yellow Fruit",
+      "id": null,
+      "ja": null
+    },
+    "icon": "/images/categories/yellow-fruit.webp",
+    "usedBy": 3
+  }
+]

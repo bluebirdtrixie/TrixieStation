@@ -42,6 +42,23 @@ test("global search returns no results for whitespace", () => {
   assert.deepEqual(searchCatalog?.(entries, "   "), []);
 });
 
+test("global search ignores unavailable localized names and keywords", () => {
+  const partiallyLocalizedEntry = {
+    ...entries[0],
+    name: { en: "Cloudlet Cookies", id: undefined, ja: undefined },
+    keywords: [{ en: "Cloud Flour", id: undefined, ja: undefined }],
+  };
+
+  assert.deepEqual(
+    searchCatalog?.([partiallyLocalizedEntry], "cookies").map((entry) => entry.id),
+    ["recipe-01"],
+  );
+  assert.deepEqual(
+    searchCatalog?.([partiallyLocalizedEntry], "cloud flour").map((entry) => entry.id),
+    ["recipe-01"],
+  );
+});
+
 test("global search matches localized recipe ingredient names", () => {
   assert.deepEqual(searchCatalog?.(entries, "くものこな").map((entry) => entry.id), ["recipe-01"]);
 });

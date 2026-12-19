@@ -18,8 +18,10 @@ export function searchCatalog<T extends SearchableCatalogEntry>(
       ...Object.values(entry.name),
       ...(entry.keywords ?? []).flatMap((keywords) => Object.values(keywords)),
     ];
-    return searchableText.some((value) =>
-      value.toLocaleLowerCase().includes(normalizedQuery.toLocaleLowerCase()),
+    return searchableText.some(
+      (value) =>
+        typeof value === "string" &&
+        value.toLocaleLowerCase().includes(normalizedQuery.toLocaleLowerCase()),
     );
   });
 

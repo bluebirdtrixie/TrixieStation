@@ -1,0 +1,34 @@
+{
+  "items": {
+    "apple": "/images/crops/apple.webp",
+    "avocado": "/images/crops/avocado.webp",
+    "bamboo-shoot": "/images/crops/bamboo-shoot.webp",
+    "cabbage": "/images/crops/cabbage.webp",
+    "cactus-fruit": "/images/crops/cactus-fruit.webp",
+    "carrot": "/images/crops/carrot.webp",
+    "corn": "/images/crops/corn.webp",
+    "cucumber": "/images/crops/cucumber.webp",
+    "eggplant": "/images/crops/eggplant.webp",
+    "mango": "/images/crops/mango.webp",
+    "melon": "/images/crops/melon.webp",
+    "pineapple": "/images/crops/pineapple.webp",
+    "plum": "/images/crops/plum.webp",
+    "potato": "/images/crops/potato.webp",
+    "rice": "/images/crops/rice.webp",
+    "tomato": "/images/crops/tomato.webp",
+    "wheat": "/images/crops/wheat.webp",
+    "egg": "/images/materials/Egg.webp",
+    "meat": "/images/materials/Meat.webp",
+    "milk": "/images/materials/Milk.webp"
+  },
+  "categories": {
+    "cabbage": "/images/crops/cabbage.webp",
+    "carrot": "/images/crops/carrot.webp",
+    "cucumber": "/images/crops/cucumber.webp",
+    "melon": "/images/crops/melon.webp",
+    "potato": "/images/crops/potato.webp",
+    "rice": "/images/crops/rice.webp",
+    "tomato": "/images/crops/tomato.webp",
+    "wheat": "/images/crops/wheat.webp"
+  }
+}

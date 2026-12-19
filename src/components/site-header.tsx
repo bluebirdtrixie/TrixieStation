@@ -3,15 +3,17 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
-import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { LanguageSwitcher } from "@/components/language-switcher";
 
 const navigationItems = [
   "recipes",
   "animals",
   "items",
+  "materials",
   "furniture",
   "neighbors",
+  "market",
   "tools",
   "codes",
 ] as const;
@@ -48,8 +50,8 @@ export function SiteHeader() {
         })}
       </nav>
       <div className="header-actions">
-        <LanguageSwitcher />
         <ThemeToggle />
+        <LanguageSwitcher />
       </div>
     </header>
   );

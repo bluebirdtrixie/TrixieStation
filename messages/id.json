@@ -11,16 +11,29 @@
     "recipes": "Resep",
     "animals": "Hewan",
     "items": "Item",
+    "materials": "Material",
     "furniture": "Furnitur",
     "neighbors": "Tetangga",
+    "market": "Pasar",
     "tools": "Alat",
     "codes": "Kode",
     "myPlanet": "Planet Saya",
     "menuLabel": "Navigasi utama",
-    "languageLabel": "Pilih bahasa",
+    "languageLabel": "Bahasa",
+    "languageOptions": {
+      "en": "Inggris",
+      "id": "Bahasa Indonesia",
+      "ja": "Jepang"
+    },
     "themeLabel": "Ganti ke tema terang",
     "themeLabelLight": "Ganti ke tema gelap",
     "clearSearch": "Hapus pencarian"
+  },
+  "marketPage": {
+    "title": "Pasar",
+    "description": "Pasar komunitas untuk pemain Petit Planet.",
+    "comingSoon": "Segera hadir",
+    "comingSoonDescription": "Pasar masih dalam pengembangan. Listing dan jual beli belum tersedia."
   },
   "home": {
     "eyebrow": "Panduan komunitas",
@@ -39,7 +52,7 @@
       "recipes": {
         "title": "Resep",
         "description": "Apa yang bisa dibuat dari isi tas?",
-        "count": "5 contoh entri"
+        "count": "112 resep"
       },
       "animals": {
         "title": "Koleksi hewan",
@@ -125,11 +138,196 @@
     },
     "planetDecorations": "Dekorasi planet",
     "noDecorationData": "Data dekorasi belum tersedia.",
+    "lovedRecipes": "Resep yang disukai tetangga ini",
+    "noLovedRecipes": "Belum ada resep yang tercatat disukai tetangga ini.",
     "metadataTitle": "{name}: Hadiah & Ulang Tahun",
     "metadataDescriptionEmpty": "Profil tetangga {name} sedang dilengkapi.",
     "metadataBirthdaySummary": "Ulang tahun: {date}.",
     "metadataBirthdayUnverifiedSummary": "Ulang tahun (belum terverifikasi): {date}.",
     "metadataFavoritesSummary": "Hadiah favorit: {favorites}."
+  },
+  "recipesPage": {
+    "title": "Resep",
+    "description": "Jelajahi buku resep, cari hidangan dari nama atau bahan, dan tandai yang sudah kamu masak.",
+    "totalRecipes": "{count} resep",
+    "cookedProgress": "Sudah dimasak {cooked} dari {total}",
+    "searchLabel": "Cari resep",
+    "searchPlaceholder": "Cari nama atau bahan...",
+    "clearSearch": "Hapus pencarian",
+    "loading": "Memuat resep...",
+    "controls": {
+      "filters": "Filter",
+      "sortLabel": "Urutkan resep",
+      "viewLabel": "Tampilkan resep sebagai",
+      "grid": "Kartu",
+      "table": "Tabel",
+      "resetFilters": "Atur ulang filter",
+      "tier": "Jenis resep",
+      "appliance": "Alat masak",
+      "quality": "Kualitas",
+      "cuisine": "Masakan",
+      "dishType": "Jenis hidangan",
+      "effect": "Efek masakan",
+      "ingredient": "Bahan",
+      "status": "Status memasak",
+      "completeness": "Status data",
+      "all": "Semua",
+      "cooked": "Sudah dimasak",
+      "uncooked": "Belum dimasak",
+      "verified": "Terverifikasi",
+      "needsVerification": "Perlu verifikasi"
+    },
+    "sort": {
+      "name": "Nama (A–Z)",
+      "quality": "Kualitas",
+      "strength": "Kekuatan",
+      "sellPrice": "Harga jual",
+      "unlockLevel": "Level membuka"
+    },
+    "values": {
+      "tiers": {
+        "simple": "Simple",
+        "signature": "Signature",
+        "banquet": "Banquet",
+        "secret": "Secret",
+        "freeCooking": "Free Cooking"
+      },
+      "appliances": {
+        "cookingPot": "Panci masak",
+        "blender": "Blender",
+        "oven": "Oven"
+      },
+      "qualities": {
+        "common": "Common",
+        "rare": "Rare",
+        "stellar": "Stellar"
+      },
+      "cuisines": {
+        "hexian": "Hexian",
+        "norvan": "Norvan",
+        "taffean": "Taffean"
+      },
+      "dishTypes": {
+        "dessert": "Hidangan penutup",
+        "drink": "Minuman",
+        "soup": "Sup",
+        "stew": "Semur",
+        "mainDish": "Hidangan utama",
+        "stirFry": "Tumis",
+        "friedFood": "Gorengan",
+        "grilledDish": "Hidangan panggang"
+      },
+      "ingredientCategories": {
+        "fruit": "Buah apa saja",
+        "vegetable": "Sayuran apa saja",
+        "mushroom": "Jamur apa saja",
+        "grain": "Biji-bijian apa saja",
+        "meat": "Daging apa saja",
+        "fish": "Ikan apa saja"
+      }
+    },
+    "resultCount": "{count} resep",
+    "noResults": "Tidak ada resep yang cocok dengan filter ini.",
+    "noResultsHint": "Coba nama lain atau hapus salah satu filter.",
+    "previousPage": "Halaman sebelumnya",
+    "nextPage": "Halaman berikutnya",
+    "pageLabel": "Halaman {page} dari {total}",
+    "card": {
+      "noIngredients": "Data bahan belum tersedia",
+      "ingredientCount": "{count} bahan",
+      "openDetails": "Buka {name}",
+      "strength": "Kekuatan {strength}",
+      "missingValue": "—"
+    },
+    "table": {
+      "name": "Resep",
+      "tier": "Jenis",
+      "quality": "Kualitas",
+      "appliance": "Alat masak",
+      "ingredients": "Bahan",
+      "strength": "Kekuatan",
+      "sellPrice": "Harga jual",
+      "actions": "Aksi"
+    },
+    "detail": {
+      "breadcrumbRecipes": "Resep",
+      "metadataTitle": "Resep {name}",
+      "intro": "Catatan resep dan detail memasak dari katalog komunitas.",
+      "ingredientsHeading": "Cara membuat",
+      "cookingMethod": "Cara memasak",
+      "dataNotAvailable": "Informasi ini belum ditambahkan.",
+      "genericExplain": "Pilih bahan apa saja dari kategori ini.",
+      "genericNoItems": "Data item yang cocok belum tersedia.",
+      "statistics": "Detail resep",
+      "strength": "Kekuatan",
+      "sellPrice": "Harga jual",
+      "dough": "Dough",
+      "cuisine": "Masakan",
+      "dishType": "Jenis hidangan",
+      "effect": "Efek masakan",
+      "effectChanceTooltip": "Efek ini memiliki peluang untuk aktif saat memasak.",
+      "unlockLevel": "Level membuka",
+      "recipeSource": "Cara mendapatkan",
+      "secretUnavailable": "Cara menemukan resep rahasia ini belum dicatat.",
+      "likedBy": "Disukai tetangga",
+      "lovedBy": "Sangat disukai tetangga",
+      "noNeighbors": "Belum ada preferensi tetangga untuk resep ini.",
+      "share": "Salin tautan",
+      "copied": "Tautan disalin",
+      "copyError": "Tautan tidak dapat disalin. Salin dari bilah alamat browser.",
+      "previous": "Resep sebelumnya",
+      "next": "Resep berikutnya"
+    },
+    "planner": {
+      "open": "Buka Batch Cooking",
+      "close": "Tutup rencana",
+      "title": "Batch Cooking",
+      "description": "Atur porsi dan lihat bahan yang masih dibutuhkan.",
+      "empty": "Rencana memasakmu masih kosong.",
+      "addOne": "Tambahkan resep untuk mulai merencanakan.",
+      "remove": "Hapus {name}",
+      "portions": "Porsi",
+      "recipeWarning": "Data resep atau bahan belum lengkap; hanya bahan yang diketahui yang dihitung.",
+      "ingredientTotals": "Total bahan",
+      "selectIngredientWarning": "Pilih item yang akan digunakan untuk bahan generik.",
+      "stockLabel": "Stok yang kamu punya",
+      "stockPlaceholder": "Jumlah",
+      "shortage": "Kurang {count}",
+      "applianceNotListed": "Alat masak belum dicatat",
+      "copy": "Salin sebagai teks",
+      "copySuccess": "Rencana disalin.",
+      "copyError": "Rencana tidak dapat disalin.",
+      "export": "Ekspor JSON",
+      "clear": "Hapus rencana",
+      "applianceGroup": "Masak dengan {appliance}",
+      "itemCount": "{count} resep direncanakan"
+    },
+    "finder": {
+      "title": "Pencari Resep",
+      "description": "Pilih bahan yang kamu punya untuk melihat resep yang bisa dimasak.",
+      "ingredientSearchLabel": "Cari bahan",
+      "ingredientSearchPlaceholder": "Cari bahan...",
+      "applianceLabel": "Alat masak yang kamu punya",
+      "cookingLevelLabel": "Level memasak saya",
+      "cookingLevelHelp": "Hanya untuk menampilkan resep dengan level buka yang lebih tinggi.",
+      "selectedIngredients": "Bahan pilihan",
+      "clearSelection": "Hapus pilihan bahan",
+      "nowCookable": "Bisa dimasak sekarang",
+      "missingOne": "Kurang satu bahan",
+      "tierUnlocks": "Resep level berikutnya",
+      "skipped": "{count} resep dilewati karena data bahan belum lengkap.",
+      "nothingFound": "Belum ada resep yang cocok.",
+      "noIngredientMatches": "Tidak ada bahan yang cocok dengan pencarian itu.",
+      "addAllToBatch": "Tambahkan semua resep siap masak"
+    },
+    "tools": {
+      "title": "Alat resep",
+      "description": "Rencanakan sesi memasak atau cari resep dari bahan yang kamu punya.",
+      "batchTitle": "Perencana Batch Cooking",
+      "batchDescription": "Gabungkan bahan dari beberapa resep dan cek kekurangannya.",
+      "finderTitle": "Pencari Resep",
+      "finderDescription": "Cocokkan bahanmu dengan resep yang bisa dimasak."
+    }
   },
   "codesPage": {
     "title": "Kode reward",

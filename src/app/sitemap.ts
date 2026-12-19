@@ -4,9 +4,9 @@ import fish from "../../data/fish.json";
 import furniture from "../../data/furniture.json";
 import items from "../../data/items.json";
 import neighbors from "../../data/neighbors.json";
-import recipes from "../../data/recipes.json";
 import shoreDwellers from "../../data/shore-dwellers.json";
 import { routing } from "@/i18n/routing";
+import { recipes } from "@/lib/recipes";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://petit-planet-atlas.example";
 const localizedSections = [
@@ -14,9 +14,13 @@ const localizedSections = [
   "recipes",
   "animals",
   "items",
+  "materials",
   "furniture",
   "neighbors",
+  "market",
   "tools",
+  "tools/batch-cooking",
+  "tools/recipe-finder",
   "codes",
   "my-planet",
 ];

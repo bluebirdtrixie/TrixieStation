@@ -4,9 +4,9 @@ import fish from "../../data/fish.json";
 import furniture from "../../data/furniture.json";
 import items from "../../data/items.json";
 import neighbors from "../../data/neighbors.json";
-import recipes from "../../data/recipes.json";
 import shoreDwellers from "../../data/shore-dwellers.json";
 import type { LocalizedText, SearchableCatalogEntry } from "@/types/catalog";
+import { recipes } from "@/lib/recipes";
 
 const image = "/images/placeholder.svg";
 const itemNames = new Map(items.map((entry) => [entry.id, entry.name]));
@@ -15,8 +15,14 @@ export const searchEntries: SearchableCatalogEntry[] = [
   ...recipes.map((entry) => ({
     ...entry,
     category: "recipes" as const,
-    keywords: entry.ingredients.flatMap(({ itemId }) => {
-      const itemName = itemNames.get(itemId);
+    name: {
+      en: entry.name.en,
+      id: entry.name.id ?? undefined,
+      ja: entry.name.ja ?? undefined,
+    },
+    keywords: entry.ingredients.flatMap((ingredient) => {
+      if (ingredient.type !== "item") return [];
+      const itemName = itemNames.get(ingredient.itemId);
       return itemName ? [itemName] : [];
     }),
   })),

@@ -11,16 +11,29 @@
     "recipes": "Recipes",
     "animals": "Animals",
     "items": "Items",
+    "materials": "Materials",
     "furniture": "Furniture",
     "neighbors": "Neighbors",
+    "market": "Market",
     "tools": "Tools",
     "codes": "Codes",
     "myPlanet": "My Planet",
     "menuLabel": "Main navigation",
-    "languageLabel": "Choose language",
+    "languageLabel": "Language",
+    "languageOptions": {
+      "en": "English",
+      "id": "Bahasa Indonesia",
+      "ja": "Japanese"
+    },
     "themeLabel": "Switch to light theme",
     "themeLabelLight": "Switch to dark theme",
     "clearSearch": "Clear search"
+  },
+  "marketPage": {
+    "title": "Market",
+    "description": "A community market for Petit Planet players.",
+    "comingSoon": "Coming soon",
+    "comingSoonDescription": "The market is still in development. Listings and trading are not available yet."
   },
   "home": {
     "eyebrow": "A community-made field guide",
@@ -39,7 +52,7 @@
       "recipes": {
         "title": "Recipes",
         "description": "What can I make with what's in my bag?",
-        "count": "5 sample entries"
+        "count": "112 recipes"
       },
       "animals": {
         "title": "Creature collection",
@@ -125,11 +138,196 @@
     },
     "planetDecorations": "Planet decorations",
     "noDecorationData": "No decoration data yet.",
+    "lovedRecipes": "Recipes this neighbor loves",
+    "noLovedRecipes": "No loved recipes have been recorded for this neighbor.",
     "metadataTitle": "{name}: Gifts & Birthday",
     "metadataDescriptionEmpty": "{name}'s neighbor profile is being filled in.",
     "metadataBirthdaySummary": "Birthday: {date}.",
     "metadataBirthdayUnverifiedSummary": "Birthday (unverified): {date}.",
     "metadataFavoritesSummary": "Favorite gifts: {favorites}."
+  },
+  "recipesPage": {
+    "title": "Recipes",
+    "description": "Browse the recipe book, find a dish by name or ingredient, and keep track of what you've cooked.",
+    "totalRecipes": "{count, plural, one {# recipe} other {# recipes}}",
+    "cookedProgress": "Cooked {cooked} of {total}",
+    "searchLabel": "Search recipes",
+    "searchPlaceholder": "Search names and ingredients...",
+    "clearSearch": "Clear search",
+    "loading": "Loading recipes...",
+    "controls": {
+      "filters": "Filters",
+      "sortLabel": "Sort recipes",
+      "viewLabel": "View recipes as",
+      "grid": "Grid",
+      "table": "Table",
+      "resetFilters": "Reset filters",
+      "tier": "Tier",
+      "appliance": "Appliance",
+      "quality": "Quality",
+      "cuisine": "Cuisine",
+      "dishType": "Dish type",
+      "effect": "Cooking effect",
+      "ingredient": "Ingredient",
+      "status": "Cooking status",
+      "completeness": "Data status",
+      "all": "All",
+      "cooked": "Cooked",
+      "uncooked": "Not cooked",
+      "verified": "Verified",
+      "needsVerification": "Needs verification"
+    },
+    "sort": {
+      "name": "Name (A–Z)",
+      "quality": "Quality",
+      "strength": "Strength",
+      "sellPrice": "Sell price",
+      "unlockLevel": "Unlock level"
+    },
+    "values": {
+      "tiers": {
+        "simple": "Simple",
+        "signature": "Signature",
+        "banquet": "Banquet",
+        "secret": "Secret",
+        "freeCooking": "Free Cooking"
+      },
+      "appliances": {
+        "cookingPot": "Cooking Pot",
+        "blender": "Blender",
+        "oven": "Oven"
+      },
+      "qualities": {
+        "common": "Common",
+        "rare": "Rare",
+        "stellar": "Stellar"
+      },
+      "cuisines": {
+        "hexian": "Hexian",
+        "norvan": "Norvan",
+        "taffean": "Taffean"
+      },
+      "dishTypes": {
+        "dessert": "Dessert",
+        "drink": "Drink",
+        "soup": "Soup",
+        "stew": "Stew",
+        "mainDish": "Main dish",
+        "stirFry": "Stir-fry",
+        "friedFood": "Fried food",
+        "grilledDish": "Grilled dish"
+      },
+      "ingredientCategories": {
+        "fruit": "Any fruit",
+        "vegetable": "Any vegetable",
+        "mushroom": "Any mushroom",
+        "grain": "Any grain",
+        "meat": "Any meat",
+        "fish": "Any fish"
+      }
+    },
+    "resultCount": "{count, plural, one {# recipe} other {# recipes}}",
+    "noResults": "No recipes match these filters.",
+    "noResultsHint": "Try a different name or clear a filter.",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "pageLabel": "Page {page} of {total}",
+    "card": {
+      "noIngredients": "Ingredient data not available",
+      "ingredientCount": "{count, plural, one {# ingredient} other {# ingredients}}",
+      "openDetails": "Open {name}",
+      "strength": "Strength {strength}",
+      "missingValue": "—"
+    },
+    "table": {
+      "name": "Recipe",
+      "tier": "Tier",
+      "quality": "Quality",
+      "appliance": "Appliance",
+      "ingredients": "Ingredients",
+      "strength": "Strength",
+      "sellPrice": "Sell price",
+      "actions": "Actions"
+    },
+    "detail": {
+      "breadcrumbRecipes": "Recipes",
+      "metadataTitle": "{name} recipe",
+      "intro": "Recipe notes and cooking details from the community catalog.",
+      "ingredientsHeading": "How to make it",
+      "cookingMethod": "Cooking method",
+      "dataNotAvailable": "This information hasn't been added yet.",
+      "genericExplain": "Choose any ingredient in this category.",
+      "genericNoItems": "No matching item data is available yet.",
+      "statistics": "Recipe details",
+      "strength": "Strength",
+      "sellPrice": "Sell price",
+      "dough": "Dough",
+      "cuisine": "Cuisine",
+      "dishType": "Dish type",
+      "effect": "Cooking effect",
+      "effectChanceTooltip": "This effect has a chance to activate during cooking.",
+      "unlockLevel": "Unlock level",
+      "recipeSource": "How to obtain",
+      "secretUnavailable": "The discovery method for this secret recipe hasn't been recorded.",
+      "likedBy": "Neighbors who like this",
+      "lovedBy": "Neighbors who love this",
+      "noNeighbors": "No neighbor preferences are recorded for this recipe.",
+      "share": "Copy link",
+      "copied": "Link copied",
+      "copyError": "Couldn't copy the link. Copy it from your browser address bar.",
+      "previous": "Previous recipe",
+      "next": "Next recipe"
+    },
+    "planner": {
+      "open": "Open Batch Cooking",
+      "close": "Close planner",
+      "title": "Batch Cooking",
+      "description": "Plan portions and see the ingredients you still need.",
+      "empty": "Your batch is empty.",
+      "addOne": "Add a recipe to start planning.",
+      "remove": "Remove {name}",
+      "portions": "Portions",
+      "recipeWarning": "Ingredient or recipe details are incomplete; only known ingredients are counted.",
+      "ingredientTotals": "Ingredient totals",
+      "selectIngredientWarning": "Choose which items you'll use for generic ingredients.",
+      "stockLabel": "Stock you have",
+      "stockPlaceholder": "Amount",
+      "shortage": "Need {count} more",
+      "applianceNotListed": "Appliance not listed",
+      "copy": "Copy as text",
+      "copySuccess": "Batch copied.",
+      "copyError": "Couldn't copy the batch.",
+      "export": "Export JSON",
+      "clear": "Clear batch",
+      "applianceGroup": "Cook with {appliance}",
+      "itemCount": "{count, plural, one {# planned recipe} other {# planned recipes}}"
+    },
+    "finder": {
+      "title": "Recipe Finder",
+      "description": "Select ingredients you have to see what you can cook.",
+      "ingredientSearchLabel": "Find ingredients",
+      "ingredientSearchPlaceholder": "Search ingredients...",
+      "applianceLabel": "Appliances you have",
+      "cookingLevelLabel": "My cooking level",
+      "cookingLevelHelp": "Used only to show recipes with a higher unlock level.",
+      "selectedIngredients": "Selected ingredients",
+      "clearSelection": "Clear ingredients",
+      "nowCookable": "Can cook now",
+      "missingOne": "Missing one ingredient",
+      "tierUnlocks": "Higher-level recipes",
+      "skipped": "{count, plural, one {# recipe skipped} other {# recipes skipped}} because ingredient data is incomplete.",
+      "nothingFound": "No matching recipes yet.",
+      "noIngredientMatches": "No ingredients match that search.",
+      "addAllToBatch": "Add ready recipes to batch"
+    },
+    "tools": {
+      "title": "Recipe tools",
+      "description": "Plan a cooking session or find a recipe from what you have.",
+      "batchTitle": "Batch Cooking Planner",
+      "batchDescription": "Combine ingredients across recipes and check what is missing.",
+      "finderTitle": "Recipe Finder",
+      "finderDescription": "Match your ingredients to recipes you can cook."
+    }
   },
   "codesPage": {
     "title": "Reward codes",

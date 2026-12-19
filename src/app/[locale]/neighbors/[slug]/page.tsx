@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { NeighborProfile } from "@/components/neighbor-profile";
 import { getDaysUntilBirthday } from "@/lib/neighbor-profile";
 import { getLocalizedText } from "@/lib/catalog";
+import { getRecipesLovedByNeighbor } from "@/lib/recipe-domain";
+import { recipes } from "@/lib/recipes";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import type { Locale, LocalizedText, Neighbor } from "@/types/catalog";
@@ -157,6 +159,7 @@ export default async function NeighborDetailPage({
       ? null
       : getDaysUntilBirthday(birthday.month, birthday.day)
     : null;
+  const lovedRecipes = getRecipesLovedByNeighbor(recipes, neighbor.id);
   const t = await getTranslations({ locale, namespace: "neighborProfile" });
   const tNavigation = await getTranslations({ locale, namespace: "navigation" });
 
@@ -177,6 +180,7 @@ export default async function NeighborDetailPage({
           birthdayDateLong={birthdayDateLong}
           birthdayDateShort={birthdayDateShort}
           daysUntilBirthday={daysUntilBirthday}
+          lovedRecipes={lovedRecipes}
           locale={locale}
           neighbor={neighbor}
         />

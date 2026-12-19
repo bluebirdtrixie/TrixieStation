@@ -6,6 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { RecipeStateHydrator } from "@/components/recipes/recipe-state-hydrator";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -24,10 +25,15 @@ export async function generateMetadata({
   const locale = requestedLocale;
   const t = await getTranslations({ locale, namespace: "metadata" });
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://petit-planet-atlas.example";
+  const brandTitle = t("title");
 
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: t("title"), template: `%s | ${t("title")}` },
+    title: {
+      default: brandTitle,
+      // Intentionally omit `%s` to keep child-route browser titles brand-only.
+      template: brandTitle,
+    },
     description: t("description"),
     icons: {
       icon: "/web-icon.png",
@@ -67,6 +73,7 @@ export default async function LocaleLayout({
     <html className="dark" lang={locale}>
       <body>
         <NextIntlClientProvider messages={messages}>
+          <RecipeStateHydrator />
           <SiteHeader />
           {children}
           <SiteFooter />

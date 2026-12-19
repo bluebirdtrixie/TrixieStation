@@ -10,6 +10,7 @@ const sections = [
   "recipes",
   "animals",
   "items",
+  "materials",
   "furniture",
   "neighbors",
   "tools",
@@ -22,6 +23,7 @@ type SectionLabel =
   | "recipes"
   | "animals"
   | "items"
+  | "materials"
   | "furniture"
   | "neighbors"
   | "tools"
@@ -32,6 +34,7 @@ const sectionLabels: Record<Section, SectionLabel> = {
   recipes: "recipes",
   animals: "animals",
   items: "items",
+  materials: "materials",
   furniture: "furniture",
   neighbors: "neighbors",
   tools: "tools",

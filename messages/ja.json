@@ -11,16 +11,29 @@
     "recipes": "レシピ",
     "animals": "生きもの",
     "items": "アイテム",
+    "materials": "素材",
     "furniture": "家具",
     "neighbors": "ご近所さん",
+    "market": "マーケット",
     "tools": "ツール",
     "codes": "コード",
     "myPlanet": "マイプラネット",
     "menuLabel": "メインナビゲーション",
-    "languageLabel": "言語を選択",
+    "languageLabel": "表示言語",
+    "languageOptions": {
+      "en": "英語",
+      "id": "インドネシア語",
+      "ja": "日本語"
+    },
     "themeLabel": "ライトテーマに切り替え",
     "themeLabelLight": "ダークテーマに切り替え",
     "clearSearch": "検索をクリア"
+  },
+  "marketPage": {
+    "title": "マーケット",
+    "description": "プチプラネットのプレイヤー向けコミュニティマーケット。",
+    "comingSoon": "近日公開",
+    "comingSoonDescription": "マーケットは開発中です。出品や取引はまだ利用できません。"
   },
   "home": {
     "eyebrow": "ファンが作るフィールドガイド",
@@ -39,7 +52,7 @@
       "recipes": {
         "title": "レシピ",
         "description": "バッグの中身で何が作れる？",
-        "count": "サンプル 5 件"
+        "count": "112 件のレシピ"
       },
       "animals": {
         "title": "生きもの図鑑",
@@ -125,11 +138,196 @@
     },
     "planetDecorations": "惑星のデコレーション",
     "noDecorationData": "デコレーションの情報はまだありません。",
+    "lovedRecipes": "この住民が大好きなレシピ",
+    "noLovedRecipes": "この住民が大好きなレシピはまだ登録されていません。",
     "metadataTitle": "{name}：ギフトと誕生日",
     "metadataDescriptionEmpty": "{name}の住民プロフィールを準備中です。",
     "metadataBirthdaySummary": "誕生日：{date}。",
     "metadataBirthdayUnverifiedSummary": "誕生日（未確認）：{date}。",
     "metadataFavoritesSummary": "お気に入りギフト：{favorites}。"
+  },
+  "recipesPage": {
+    "title": "レシピ",
+    "description": "レシピを探したり、名前や材料で検索したり、作った料理を記録したりできます。",
+    "totalRecipes": "{count} 件のレシピ",
+    "cookedProgress": "{total} 件中 {cooked} 件を調理済み",
+    "searchLabel": "レシピを検索",
+    "searchPlaceholder": "名前や材料で検索...",
+    "clearSearch": "検索をクリア",
+    "loading": "レシピを読み込み中...",
+    "controls": {
+      "filters": "絞り込み",
+      "sortLabel": "並び替え",
+      "viewLabel": "表示形式",
+      "grid": "カード",
+      "table": "表",
+      "resetFilters": "条件をリセット",
+      "tier": "レシピの種類",
+      "appliance": "調理器具",
+      "quality": "品質",
+      "cuisine": "料理ジャンル",
+      "dishType": "料理タイプ",
+      "effect": "料理効果",
+      "ingredient": "材料",
+      "status": "調理状況",
+      "completeness": "データ状況",
+      "all": "すべて",
+      "cooked": "調理済み",
+      "uncooked": "未調理",
+      "verified": "確認済み",
+      "needsVerification": "要確認"
+    },
+    "sort": {
+      "name": "名前 (A–Z)",
+      "quality": "品質",
+      "strength": "強さ",
+      "sellPrice": "売値",
+      "unlockLevel": "解放レベル"
+    },
+    "values": {
+      "tiers": {
+        "simple": "Simple",
+        "signature": "Signature",
+        "banquet": "Banquet",
+        "secret": "Secret",
+        "freeCooking": "Free Cooking"
+      },
+      "appliances": {
+        "cookingPot": "調理鍋",
+        "blender": "ブレンダー",
+        "oven": "オーブン"
+      },
+      "qualities": {
+        "common": "Common",
+        "rare": "Rare",
+        "stellar": "Stellar"
+      },
+      "cuisines": {
+        "hexian": "Hexian",
+        "norvan": "Norvan",
+        "taffean": "Taffean"
+      },
+      "dishTypes": {
+        "dessert": "デザート",
+        "drink": "飲み物",
+        "soup": "スープ",
+        "stew": "シチュー",
+        "mainDish": "メイン料理",
+        "stirFry": "炒め物",
+        "friedFood": "揚げ物",
+        "grilledDish": "焼き料理"
+      },
+      "ingredientCategories": {
+        "fruit": "果物なら何でも",
+        "vegetable": "野菜なら何でも",
+        "mushroom": "キノコなら何でも",
+        "grain": "穀物なら何でも",
+        "meat": "肉なら何でも",
+        "fish": "魚なら何でも"
+      }
+    },
+    "resultCount": "{count} 件のレシピ",
+    "noResults": "条件に一致するレシピはありません。",
+    "noResultsHint": "別の名前を試すか、絞り込みを解除してください。",
+    "previousPage": "前のページ",
+    "nextPage": "次のページ",
+    "pageLabel": "{total} ページ中 {page} ページ",
+    "card": {
+      "noIngredients": "材料データはまだありません",
+      "ingredientCount": "材料 {count} 個",
+      "openDetails": "{name} を開く",
+      "strength": "強さ {strength}",
+      "missingValue": "—"
+    },
+    "table": {
+      "name": "レシピ",
+      "tier": "種類",
+      "quality": "品質",
+      "appliance": "調理器具",
+      "ingredients": "材料",
+      "strength": "強さ",
+      "sellPrice": "売値",
+      "actions": "操作"
+    },
+    "detail": {
+      "breadcrumbRecipes": "レシピ",
+      "metadataTitle": "{name}のレシピ",
+      "intro": "コミュニティカタログのレシピと調理情報です。",
+      "ingredientsHeading": "作り方",
+      "cookingMethod": "調理方法",
+      "dataNotAvailable": "この情報はまだ登録されていません。",
+      "genericExplain": "このカテゴリの材料を自由に選べます。",
+      "genericNoItems": "一致するアイテム情報はまだありません。",
+      "statistics": "レシピ情報",
+      "strength": "強さ",
+      "sellPrice": "売値",
+      "dough": "Dough",
+      "cuisine": "料理ジャンル",
+      "dishType": "料理タイプ",
+      "effect": "料理効果",
+      "effectChanceTooltip": "調理中にこの効果が発動する可能性があります。",
+      "unlockLevel": "解放レベル",
+      "recipeSource": "入手方法",
+      "secretUnavailable": "このシークレットレシピの発見方法は未登録です。",
+      "likedBy": "この料理が好きな住民",
+      "lovedBy": "この料理が大好きな住民",
+      "noNeighbors": "このレシピに関する住民の好みは未登録です。",
+      "share": "リンクをコピー",
+      "copied": "リンクをコピーしました",
+      "copyError": "コピーできません。ブラウザーのアドレスバーからコピーしてください。",
+      "previous": "前のレシピ",
+      "next": "次のレシピ"
+    },
+    "planner": {
+      "open": "まとめ調理を開く",
+      "close": "プランナーを閉じる",
+      "title": "まとめ調理",
+      "description": "分量を決めて、必要な材料を確認しましょう。",
+      "empty": "調理プランは空です。",
+      "addOne": "レシピを追加して計画を始めましょう。",
+      "remove": "{name} を削除",
+      "portions": "分量",
+      "recipeWarning": "レシピまたは材料データが不完全なため、判明している材料のみ計算しています。",
+      "ingredientTotals": "材料の合計",
+      "selectIngredientWarning": "汎用材料に使うアイテムを選んでください。",
+      "stockLabel": "所持数",
+      "stockPlaceholder": "数量",
+      "shortage": "あと {count} 個必要",
+      "applianceNotListed": "調理器具は未登録です",
+      "copy": "テキストをコピー",
+      "copySuccess": "調理プランをコピーしました。",
+      "copyError": "調理プランをコピーできませんでした。",
+      "export": "JSON をエクスポート",
+      "clear": "プランをクリア",
+      "applianceGroup": "{appliance} を使う",
+      "itemCount": "計画中のレシピ {count} 件"
+    },
+    "finder": {
+      "title": "レシピ検索",
+      "description": "持っている材料を選ぶと、作れる料理を探せます。",
+      "ingredientSearchLabel": "材料を探す",
+      "ingredientSearchPlaceholder": "材料を検索...",
+      "applianceLabel": "所持している調理器具",
+      "cookingLevelLabel": "料理レベル",
+      "cookingLevelHelp": "現在より高い解放レベルのレシピを表示します。",
+      "selectedIngredients": "選択した材料",
+      "clearSelection": "材料をクリア",
+      "nowCookable": "今すぐ作れる",
+      "missingOne": "材料があと1つ必要",
+      "tierUnlocks": "次のレベルで解放",
+      "skipped": "材料データが不完全なため、{count} 件を除外しました。",
+      "nothingFound": "一致するレシピはまだありません。",
+      "noIngredientMatches": "検索に一致する材料はありません。",
+      "addAllToBatch": "作れるレシピをまとめ調理に追加"
+    },
+    "tools": {
+      "title": "レシピツール",
+      "description": "まとめ調理を計画したり、所持材料からレシピを探したりできます。",
+      "batchTitle": "まとめ調理プランナー",
+      "batchDescription": "複数のレシピの材料を合算し、不足分を確認します。",
+      "finderTitle": "レシピ検索",
+      "finderDescription": "持っている材料から作れるレシピを探します。"
+    }
   },
   "codesPage": {
     "title": "交換コード",

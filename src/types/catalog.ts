@@ -21,23 +21,84 @@ export interface SearchableCatalogEntry {
   slug: string;
   category: CatalogCategory;
   name: LocalizedText;
-  description: LocalizedText;
+  description?: LocalizedText;
   image: string;
   keywords?: LocalizedText[];
 }
 
-export interface RecipeIngredient {
-  itemId: string;
-  qty: number;
+export type RecipeIngredient =
+  | {
+      type: "item";
+      itemId: string;
+      qty: number;
+      raw?: string;
+      quality?: string;
+    }
+  | {
+      type: "category";
+      category: string;
+      qty: number;
+      raw?: string;
+      quality?: string;
+    };
+
+export type RecipeTier = "simple" | "signature" | "banquet" | "secret" | "free";
+export type RecipeAppliance = "cooking-pot" | "blender" | "oven";
+export type RecipeQuality = "common" | "rare" | "stellar";
+export type RecipeCuisine = "hexian" | "norvan" | "taffean";
+export type RecipeDishType =
+  | "dessert"
+  | "drink"
+  | "soup"
+  | "stew"
+  | "main-dish"
+  | "stir-fry"
+  | "fried-food"
+  | "grilled-dish";
+export type RecipeFoodCategory = "meat" | "veggie" | "mixed";
+export type RecipeEffectLevel = "I" | "II" | "III";
+
+export interface RecipeEffect {
+  name: string;
+  level: RecipeEffectLevel;
+  chance: boolean;
 }
 
-export interface Recipe extends SearchableCatalogEntry {
-  category: "recipes";
-  rarity: "common" | "uncommon" | "rare" | "epic" | "legendary";
-  cuisine: "baked" | "drink" | "dessert" | "soup" | "meal";
+export interface RecipeInstructions {
+  en: string[];
+  id: string[];
+  ja: string[];
+}
+
+export interface Recipe {
+  id: string;
+  slug: string;
+  name: {
+    en: string;
+    id: string | null;
+    ja: string | null;
+  };
+  image: string;
+  tier: RecipeTier | null;
+  unlockLevel: number | null;
+  appliance: RecipeAppliance | null;
+  quality: RecipeQuality | null;
+  cuisine: RecipeCuisine | null;
+  dishType: RecipeDishType | null;
+  strength: number | null;
+  sellPrice: number | null;
   ingredients: RecipeIngredient[];
-  kitchenware: string;
   likedBy: string[];
+  lovedBy: string[];
+  verified: boolean;
+  unlockMethod: LocalizedText | null;
+  notes: string | null;
+  dataSource: string | null;
+  howToMake: RecipeInstructions;
+  foodCategory: RecipeFoodCategory | null;
+  effects: RecipeEffect[] | null;
+  recipeFrom: string | null;
+  detailSource: string | null;
 }
 
 export type TimeOfDay = "morning" | "afternoon" | "night";
@@ -59,6 +120,15 @@ export interface Item extends SearchableCatalogEntry {
   uses: LocalizedText;
   sources: LocalizedText[];
   usedIn: string[];
+}
+
+export type RecipeItem = Pick<Item, "id" | "slug" | "name" | "image"> & {
+  categories?: string[];
+};
+
+export interface RecipeIconMap {
+  items: Record<string, string>;
+  categories: Record<string, string>;
 }
 
 export interface Furniture extends SearchableCatalogEntry {

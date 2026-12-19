@@ -20,7 +20,7 @@ export async function generateMetadata({
 
   const t = await getTranslations({ locale, namespace: "codesPage" });
   return {
-    title: { absolute: t("title") },
+    title: t("title"),
     description: t("description"),
     alternates: {
       canonical: `/${locale}/codes`,

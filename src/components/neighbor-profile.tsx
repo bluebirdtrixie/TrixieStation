@@ -20,13 +20,16 @@ import {
   useReducedMotion,
 } from "motion/react";
 import { useState } from "react";
+import { RecipeImage } from "@/components/recipes/recipe-components";
 import { Link } from "@/i18n/navigation";
 import { getLocalizedText } from "@/lib/catalog";
+import { getRecipeImagePath, getRecipeName } from "@/lib/recipe-format";
 import type {
   Locale,
   LocalizedText,
   Neighbor,
   NeighborPreference,
+  Recipe,
 } from "@/types/catalog";
 import itemData from "../../data/items.json";
 import furnitureData from "../../data/furniture.json";
@@ -280,12 +283,14 @@ export function NeighborProfile({
   birthdayDateShort,
   birthdayDateLong,
   daysUntilBirthday,
+  lovedRecipes,
 }: {
   neighbor: NeighborRecord;
   locale: Locale;
   birthdayDateShort: string | null;
   birthdayDateLong: string | null;
   daysUntilBirthday: number | null;
+  lovedRecipes: Recipe[];
 }) {
   const t = useTranslations("neighborProfile");
   const prefersReducedMotion = useReducedMotion() === true;
@@ -529,10 +534,42 @@ export function NeighborProfile({
           <p className="neighbor-preference-note">{t("preferenceNote")}</p>
         </motion.section>
 
+        <motion.section
+          className="neighbor-profile-card neighbor-loved-recipes-section"
+          {...getSectionReveal(2, prefersReducedMotion)}
+          whileHover={motionHover}
+        >
+          <h2 className="neighbor-profile-section-title">
+            <BookOpen aria-hidden="true" size={19} />
+            {t("lovedRecipes")}
+          </h2>
+          {lovedRecipes.length ? (
+            <div className="neighbor-loved-recipes-grid">
+              {lovedRecipes.map((recipe) => (
+                <Link
+                  className="neighbor-loved-recipe"
+                  href={`/recipes/${recipe.slug}`}
+                  key={recipe.id}
+                >
+                  <span className="neighbor-loved-recipe-image">
+                    <RecipeImage
+                      alt=""
+                      src={getRecipeImagePath(recipe)}
+                    />
+                  </span>
+                  <span>{getRecipeName(recipe, locale)}</span>
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <p className="neighbor-data-empty">{t("noLovedRecipes")}</p>
+          )}
+        </motion.section>
+
         <div className="neighbor-profile-lower-grid">
           <motion.section
             className="neighbor-profile-card neighbor-routine-section"
-            {...getSectionReveal(2, prefersReducedMotion)}
+            {...getSectionReveal(3, prefersReducedMotion)}
             whileHover={motionHover}
           >
             <h2 className="neighbor-profile-section-title">
@@ -572,7 +609,7 @@ export function NeighborProfile({
 
           <motion.section
             className="neighbor-profile-card neighbor-decorations-section"
-            {...getSectionReveal(3, prefersReducedMotion)}
+            {...getSectionReveal(4, prefersReducedMotion)}
             whileHover={motionHover}
           >
             <h2 className="neighbor-profile-section-title">
