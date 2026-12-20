@@ -10,11 +10,27 @@ import {
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
+<<<<<<< Updated upstream
 import { Link } from "@/i18n/navigation";
 import { RecipeImage } from "@/components/recipes/recipe-components";
 import { getLocalizedText } from "@/lib/catalog";
 import { aggregateBatchIngredients, isRecipeComplete } from "@/lib/recipe-domain";
 import { getRecipeImagePath, getRecipeName } from "@/lib/recipe-format";
+=======
+import { BatchRecipeList } from "@/components/recipes/batch-recipe-list";
+import { BatchCookingMode } from "@/components/recipes/batch-cooking-mode";
+import { BatchIngredientsPanel } from "@/components/recipes/batch-ingredients-panel";
+import { BatchSummaryPanel } from "@/components/recipes/batch-summary";
+import { BatchRecipeSelector } from "@/components/recipes/batch-recipe-selector";
+import { getLocalizedText } from "@/lib/catalog";
+import {
+  calculateBatchIngredients,
+  calculateBatchShortages,
+  isBatchPortionLimitReached,
+  summarizeBatch,
+} from "@/lib/batch-cooking";
+import { getRecipeName } from "@/lib/recipe-format";
+>>>>>>> Stashed changes
 import { useRecipeStore } from "@/store/recipe-store";
 import type { Locale, Recipe, RecipeItem } from "@/types/catalog";
 
@@ -55,6 +71,12 @@ function BatchPlannerPanel({
   const setPortions = useRecipeStore((state) => state.setPortions);
   const removeBatchRecipe = useRecipeStore((state) => state.removeBatchRecipe);
   const setInventory = useRecipeStore((state) => state.setInventory);
+<<<<<<< Updated upstream
+=======
+  const setGenericAllocation = useRecipeStore((state) => state.setGenericAllocation);
+  const setCookingLevel = useRecipeStore((state) => state.setCookingLevel);
+  const setIncludeReserve = useRecipeStore((state) => state.setIncludeReserve);
+>>>>>>> Stashed changes
   const clearBatch = useRecipeStore((state) => state.clearBatch);
   const [notice, setNotice] = useState("");
 
@@ -62,6 +84,7 @@ function BatchPlannerPanel({
     const recipe = recipes.find(({ id }) => id === item.recipeId);
     return recipe ? [{ recipe, portions: item.portions }] : [];
   });
+<<<<<<< Updated upstream
   const totals = aggregateBatchIngredients(entries);
   const itemById = new Map(items.map((item) => [item.id, item]));
   const applianceOrder = ["cooking-pot", "blender", "oven"];
@@ -71,6 +94,27 @@ function BatchPlannerPanel({
   }));
   const unassigned = entries.filter((entry) => !entry.recipe.appliance);
   const progressLabel = t("planner.itemCount", { count: entries.length });
+=======
+  const totals = calculateBatchIngredients(entries, includeReserve);
+  const shortages = calculateBatchShortages(totals, inventory, genericAllocations);
+  const summary = summarizeBatch(entries, totals, shortages);
+  const itemById = new Map(items.map((item) => [item.id, item]));
+  const totalPortions = entries.reduce((sum, entry) => sum + entry.portions, 0);
+  const Heading = showSelector ? "h1" : "h2";
+  const plannedPortions = Object.fromEntries(
+    batchItems.map(({ recipeId, portions }) => [recipeId, portions]),
+  );
+
+  function reorderRecipe(sourceId: string, targetId: string) {
+    const sourceIndex = entries.findIndex(({ recipe }) => recipe.id === sourceId);
+    const targetIndex = entries.findIndex(({ recipe }) => recipe.id === targetId);
+    if (sourceIndex < 0 || targetIndex < 0 || sourceIndex === targetIndex) return;
+    const direction = targetIndex > sourceIndex ? 1 : -1;
+    for (let index = sourceIndex; index !== targetIndex; index += direction) {
+      moveBatchRecipe(sourceId, direction);
+    }
+  }
+>>>>>>> Stashed changes
 
   function getIngredientName(entry: (typeof totals)[number]): string {
     if (entry.type === "category") {
@@ -149,6 +193,7 @@ function BatchPlannerPanel({
         </div>
       ) : (
         <>
+<<<<<<< Updated upstream
           <div className="batch-planner-recipes">
             {entries.map(({ recipe, portions }) => {
               const name = getRecipeName(recipe, locale);
@@ -258,6 +303,68 @@ function BatchPlannerPanel({
               <p className="recipe-missing-copy">{t("detail.dataNotAvailable")}</p>
             )}
           </section>
+=======
+          <BatchSummaryPanel
+            cookingLevel={cookingLevel}
+            includeReserve={includeReserve}
+            onCookingLevelChange={setCookingLevel}
+            onReserveChange={setIncludeReserve}
+            summary={summary}
+          />
+          <div className={`batch-planner-layout${showSelector ? " has-selector" : ""}`}>
+            {showSelector ? (
+              <BatchRecipeSelector
+                cookedRecipeIds={cookedRecipeIds}
+                items={items}
+                locale={locale}
+                onAdd={addRecipe}
+                plannedPortions={plannedPortions}
+                recipes={recipes}
+              />
+            ) : null}
+            <div className="batch-planner-plan-area">
+              {entries.length ? (
+                <>
+                  <BatchRecipeList
+                    cookedRecipeCounts={cookedRecipeCounts}
+                    cookingLevel={cookingLevel}
+                    entries={entries}
+                    items={items}
+                    locale={locale}
+                    onCookOne={recordCookedPortion}
+                    onDuplicate={duplicateBatchRecipe}
+                    onMove={moveBatchRecipe}
+                    onPortions={setPortions}
+                    onRemove={removeBatchRecipe}
+                    onReorder={reorderRecipe}
+                  />
+                  <BatchCookingMode
+                    entries={entries}
+                    locale={locale}
+                    onComplete={() =>
+                      entries.forEach(({ recipe }) => recordCookedPortion(recipe.id))
+                    }
+                  />
+                  <BatchIngredientsPanel
+                    allocations={genericAllocations}
+                    items={items}
+                    locale={locale}
+                    onAllocationChange={setGenericAllocation}
+                    onInventoryChange={setInventory}
+                    shortages={shortages}
+                    totals={totals}
+                  />
+                </>
+              ) : (
+                <div className="batch-planner-empty">
+                  <CookingPot aria-hidden="true" size={24} />
+                  <p>{t("planner.empty")}</p>
+                  <span>{t("planner.addOne")}</span>
+                </div>
+              )}
+            </div>
+          </div>
+>>>>>>> Stashed changes
         </>
       )}
 
