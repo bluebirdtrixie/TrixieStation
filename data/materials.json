@@ -1,0 +1,568 @@
+[
+  {
+    "id": "broken-wood",
+    "slug": "broken-wood",
+    "name": {
+      "en": "Broken Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/broken-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "All trees"
+    ],
+    "regions": [
+      "any"
+    ],
+    "locations": [],
+    "howToGet": {
+      "en": "Drops from every type of tree. You usually get at least one from any tree you chop.",
+      "id": "Jatuh dari semua jenis pohon. Biasanya minimal satu didapat dari tiap pohon yang ditebang.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "DIY Bench",
+        "qty": 5
+      },
+      {
+        "type": "furniture",
+        "name": "Pink Toolbox",
+        "qty": 5
+      },
+      {
+        "type": "furniture",
+        "name": "Simple Wooden Bridge",
+        "qty": 10
+      },
+      {
+        "type": "furniture",
+        "name": "Repaired Book Crate",
+        "qty": 10
+      },
+      {
+        "type": "furniture",
+        "name": "10-in-1 Tool Rack",
+        "qty": 10
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "fir-wood",
+    "slug": "fir-wood",
+    "name": {
+      "en": "Fir Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/fir-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Fir Tree"
+    ],
+    "regions": [
+      "hexia"
+    ],
+    "locations": [],
+    "howToGet": {
+      "en": "Drops from Fir Trees, found in Hexia. Outside Hexia, visit Hexian planets in the Starsea or another player's Hexian island to find the trees or buy seeds.",
+      "id": "Jatuh dari Fir Tree di Hexia. Jika bukan region awal Anda, kunjungi planet Hexia di Starsea atau pulau pemain lain untuk menemukan pohon atau membeli bibitnya.",
+      "ja": null
+    },
+    "uses": [],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "raw-timber",
+    "slug": "raw-timber",
+    "name": {
+      "en": "Raw Timber",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/raw-timber.webp",
+    "tool": "mattock",
+    "trees": [
+      "Apple Tree",
+      "Plum Tree",
+      "Hexian Flower Tree"
+    ],
+    "regions": [
+      "hexia"
+    ],
+    "locations": [],
+    "howToGet": {
+      "en": "Drops from Apple, Plum and Hexian Flower Trees. If Hexia is not your region, visit Hexian islands in the Starsea.",
+      "id": "Jatuh dari pohon Apple, Plum, dan Hexian Flower. Jika Hexia bukan region Anda, kunjungi pulau Hexia di Starsea.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Nelumbra Floor Lamp",
+        "qty": 3
+      },
+      {
+        "type": "furniture",
+        "name": "Bath Towel Rack",
+        "qty": 8
+      }
+    ],
+    "notes": "Given to Glenn in Hexia Galaxy for a note goal.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "ginkgo-wood",
+    "slug": "ginkgo-wood",
+    "name": {
+      "en": "Ginkgo Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/ginkgo-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Ginkgo Tree"
+    ],
+    "regions": [
+      "starsea"
+    ],
+    "locations": [
+      "Autumnbreeze Islet (Hexia Zone H83)"
+    ],
+    "howToGet": {
+      "en": "Harvested from Ginkgo Trees on Starsea Islets, such as Autumnbreeze Islet in Hexia Zone H83. Seeds can also appear in reward chests.",
+      "id": "Dipanen dari Ginkgo Tree di Islet Starsea, misalnya Autumnbreeze Islet di Hexia Zone H83. Bibit juga bisa muncul di peti hadiah.",
+      "ja": null
+    },
+    "uses": [],
+    "notes": "Seeds may also appear in Starsea reward chests.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "frostpine-wood",
+    "slug": "frostpine-wood",
+    "name": {
+      "en": "Frostpine Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/frostpine-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Welcoming Pine"
+    ],
+    "regions": [
+      "starsea",
+      "event"
+    ],
+    "locations": [
+      "Snowspring Islet",
+      "Pinespring Islet"
+    ],
+    "howToGet": {
+      "en": "Chop Welcoming Pine Trees on islets such as Snowspring Islet and Pinespring Islet (Season of Snowfall event). Seeds may appear in islet chests.",
+      "id": "Tebang Welcoming Pine di islet seperti Snowspring Islet dan Pinespring Islet (event Season of Snowfall). Bibit bisa muncul di peti islet.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Heyu's Winter Plum furniture (each piece)",
+        "qty": 10
+      }
+    ],
+    "notes": "Event availability may change.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "flamewood",
+    "slug": "flamewood",
+    "name": {
+      "en": "Flamewood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/flamewood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Mango Tree",
+      "Avocado Tree",
+      "Taffean Flower Tree"
+    ],
+    "regions": [
+      "taffeh"
+    ],
+    "locations": [],
+    "howToGet": {
+      "en": "Drops from Mango, Avocado and Taffean Flower Trees. If Taffeh is not your region, visit Taffeh Islets or another player's Taffeh island.",
+      "id": "Jatuh dari pohon Mango, Avocado, dan Taffean Flower. Jika Taffeh bukan region Anda, kunjungi Islet Taffeh atau pulau pemain lain.",
+      "ja": null
+    },
+    "uses": [],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "baobab-wood",
+    "slug": "baobab-wood",
+    "name": {
+      "en": "Baobab Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/baobab-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Baobab Tree"
+    ],
+    "regions": [
+      "taffeh"
+    ],
+    "locations": [],
+    "howToGet": {
+      "en": "Obtained from Baobab Trees in Taffeh. Find them on Taffeh Starsea Islets, or visit players with a Taffeh planet to buy seeds.",
+      "id": "Didapat dari Baobab Tree di Taffeh. Cari di Islet Starsea Taffeh, atau kunjungi pemain dengan planet Taffeh untuk membeli bibit.",
+      "ja": null
+    },
+    "uses": [],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "dracaena-wood",
+    "slug": "dracaena-wood",
+    "name": {
+      "en": "Dracaena Wood",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/dracaena-wood.webp",
+    "tool": "mattock",
+    "trees": [
+      "Dragon Blood Tree"
+    ],
+    "regions": [
+      "starsea",
+      "taffeh"
+    ],
+    "locations": [
+      "Nightshore Islet (Taffeh Sector T31)"
+    ],
+    "howToGet": {
+      "en": "One of the rarest woods. Harvested from Dragon Blood Trees on certain Starsea Islets, including Nightshore Islet in Taffeh Sector T31. Some chests give seeds.",
+      "id": "Salah satu kayu paling langka. Dipanen dari Dragon Blood Tree di Islet tertentu, termasuk Nightshore Islet di Taffeh Sector T31. Beberapa peti memberi bibit.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "house",
+        "name": "Harpeno's Starhaven House",
+        "qty": 15
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "bamboo-log",
+    "slug": "bamboo-log",
+    "name": {
+      "en": "Bamboo Log",
+      "id": null,
+      "ja": null
+    },
+    "category": "wood",
+    "icon": "/images/materials/bamboo-log.webp",
+    "tool": "mattock",
+    "trees": [
+      "Bamboo Tree"
+    ],
+    "regions": [
+      "starsea",
+      "hexia"
+    ],
+    "locations": [
+      "Night Bamboo Islet (Hexia Zone H83)"
+    ],
+    "howToGet": {
+      "en": "Drops when you chop Bamboo Trees on Starsea Islets, such as Night Bamboo Islet in Hexia Zone H83. Seeds sometimes appear in chests.",
+      "id": "Jatuh saat menebang Bamboo Tree di Islet Starsea, misalnya Night Bamboo Islet di Hexia Zone H83. Bibit kadang muncul di peti.",
+      "ja": null
+    },
+    "uses": [],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "cactus-fiber",
+    "slug": "cactus-fiber",
+    "name": {
+      "en": "Cactus Fiber",
+      "id": null,
+      "ja": null
+    },
+    "category": "fiber",
+    "icon": "/images/materials/cactus-fiber.webp",
+    "tool": "mattock",
+    "trees": [
+      "Cactus"
+    ],
+    "regions": [
+      "taffeh"
+    ],
+    "locations": [
+      "Cactus Islet (Taffeh Sector T31)"
+    ],
+    "howToGet": {
+      "en": "Acquired by chopping Cacti, found on Cactus Islet in Taffeh Sector T31. Some chests contain Cactus seeds.",
+      "id": "Didapat dengan menebang Cactus di Cactus Islet, Taffeh Sector T31. Beberapa peti berisi bibit Cactus.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "house",
+        "name": "Harpeno's Starhaven House",
+        "qty": 10
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "tree-sap",
+    "slug": "tree-sap",
+    "name": {
+      "en": "Tree Sap",
+      "id": null,
+      "ja": null
+    },
+    "category": "other",
+    "icon": "/images/materials/tree-sap.webp",
+    "tool": null,
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": null,
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Avocuddle Lounge Chair",
+        "qty": 3
+      },
+      {
+        "type": "house",
+        "name": "Harpeno's Starhaven House",
+        "qty": 10
+      }
+    ],
+    "notes": "Source not confirmed yet.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "stone",
+    "slug": "stone",
+    "name": {
+      "en": "Stone",
+      "id": null,
+      "ja": null
+    },
+    "category": "stone",
+    "icon": "/images/materials/stone.webp",
+    "tool": "mattock",
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": {
+      "en": "Mined from rocks with the Mattock.",
+      "id": "Ditambang dari batu dengan Mattock.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Simple Wooden Bridge",
+        "qty": 5
+      },
+      {
+        "type": "furniture",
+        "name": "Ginkgo Leaf Bench",
+        "qty": 5
+      },
+      {
+        "type": "furniture",
+        "name": "Harvestsong Window",
+        "qty": 5
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "iron-ore",
+    "slug": "iron-ore",
+    "name": {
+      "en": "Iron Ore",
+      "id": null,
+      "ja": null
+    },
+    "category": "ore",
+    "icon": "/images/materials/iron-ore.webp",
+    "tool": "mattock",
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": {
+      "en": "Mined from ore with the Mattock.",
+      "id": "Ditambang dari bijih dengan Mattock.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "10-in-1 Tool Rack",
+        "qty": 5
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "quartz",
+    "slug": "quartz",
+    "name": {
+      "en": "Quartz",
+      "id": null,
+      "ja": null
+    },
+    "category": "ore",
+    "icon": "/images/materials/quartz.webp",
+    "tool": null,
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": {
+      "en": "Only found off-planet, on Starsea Voyages.",
+      "id": "Hanya ditemukan di luar planet, lewat Starsea Voyage.",
+      "ja": null
+    },
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Crane Incense Burner",
+        "qty": 5
+      }
+    ],
+    "notes": null,
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "wildgrass",
+    "slug": "wildgrass",
+    "name": {
+      "en": "Wildgrass",
+      "id": null,
+      "ja": null
+    },
+    "category": "fiber",
+    "icon": "/images/materials/wildgrass.webp",
+    "tool": null,
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": null,
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Nelumbra Sofa",
+        "qty": 10
+      },
+      {
+        "type": "furniture",
+        "name": "Reading Room Desk",
+        "qty": 20
+      }
+    ],
+    "notes": "Source not confirmed yet.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "meteorite-ore",
+    "slug": "meteorite-ore",
+    "name": {
+      "en": "Meteorite Ore",
+      "id": null,
+      "ja": null
+    },
+    "category": "ore",
+    "icon": "/images/materials/meteorite-ore.webp",
+    "tool": null,
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": null,
+    "uses": [],
+    "notes": "Exists in game; details not collected yet.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  },
+  {
+    "id": "bamboo",
+    "slug": "bamboo",
+    "name": {
+      "en": "Bamboo",
+      "id": null,
+      "ja": null
+    },
+    "category": "fiber",
+    "icon": "/images/materials/bamboo.webp",
+    "tool": null,
+    "trees": [],
+    "regions": [],
+    "locations": [],
+    "howToGet": null,
+    "uses": [
+      {
+        "type": "furniture",
+        "name": "Harvestsong Green Bamboo Wall",
+        "qty": 10
+      },
+      {
+        "type": "furniture",
+        "name": "Harvestsong Grow Bed",
+        "qty": 10
+      }
+    ],
+    "notes": "Source not confirmed yet.",
+    "verified": false,
+    "dataSource": "community guides (Dec 2026)"
+  }
+]

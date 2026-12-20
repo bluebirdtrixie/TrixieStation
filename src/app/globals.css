@@ -3790,6 +3790,138 @@ a {
   border-top: 1px solid var(--border);
 }
 
+.batch-ingredient-groups {
+  display: grid;
+  gap: 12px;
+}
+
+.batch-ingredient-group {
+  display: grid;
+  gap: 7px;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface-soft);
+}
+
+.batch-ingredient-group h4,
+.batch-ingredient-group h5 {
+  margin: 0;
+  color: var(--text-subtle);
+}
+
+.batch-ingredient-group h4 {
+  font-size: 12px;
+}
+
+.batch-ingredient-group h5 {
+  font-size: 10px;
+}
+
+.batch-ingredient-group ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.batch-ingredient-group > ul > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.batch-ingredient-group > ul > li.is-satisfied {
+  opacity: 0.72;
+}
+
+.batch-ingredient-group > ul > li:has(.generic-ingredient-picker) {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.batch-generic-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.batch-stock-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.batch-stock-control .recipe-icon-button {
+  width: 28px;
+  height: 28px;
+}
+
+.batch-stock-control input,
+.generic-allocation-quantity input {
+  width: 64px;
+  min-height: 32px;
+  padding: 5px 7px;
+}
+
+.batch-stock-satisfied {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--success, #75cba2);
+  font-size: 10px;
+}
+
+.generic-ingredient-picker {
+  display: grid;
+  gap: 7px;
+  padding: 9px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.generic-allocation-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.generic-allocation-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 90px auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.generic-allocation-form label {
+  display: grid;
+  gap: 4px;
+  color: var(--text-subtle);
+  font-size: 10px;
+}
+
+.generic-allocation-form input,
+.generic-allocation-form select {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 6px 8px;
+}
+
+.generic-allocation-remaining,
+.batch-ingredients-empty {
+  margin: 0;
+  color: var(--text-subtle);
+  font-size: 10px;
+}
+
 .batch-section-heading {
   display: flex;
   align-items: baseline;
@@ -3849,6 +3981,12 @@ a {
   font-size: 10px;
 }
 
+.batch-ingredients .batch-section-heading .recipe-button {
+  min-height: 32px;
+  padding: 6px 9px;
+  font-size: 10px;
+}
+
 .batch-planner-actions {
   display: flex;
   flex-wrap: wrap;
@@ -3888,6 +4026,329 @@ a {
 
 .batch-planner-dialog .batch-planner-panel {
   min-height: 100%;
+}
+
+.batch-planner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.batch-planner-layout.has-selector {
+  grid-template-columns: minmax(270px, 0.9fr) minmax(0, 1.1fr);
+}
+
+.batch-planner-plan-area {
+  display: grid;
+  min-width: 0;
+  gap: 16px;
+}
+
+.batch-planner-skeleton {
+  display: grid;
+  gap: 10px;
+  padding: 14px 0;
+}
+
+.batch-planner-skeleton span {
+  height: 54px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface-soft);
+}
+
+.batch-planner-skeleton span:first-child {
+  height: 84px;
+}
+
+.batch-planned-portions {
+  display: inline-block;
+  margin-top: 9px;
+  color: var(--text-subtle);
+  font-size: 11px;
+}
+
+.batch-recipe-selector {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface-soft);
+}
+
+.batch-recipe-selector > section > h4 {
+  margin: 0 0 8px;
+  font-size: 12px;
+}
+
+.batch-recipe-search {
+  display: grid;
+  gap: 6px;
+  color: var(--text-subtle);
+  font-size: 11px;
+}
+
+.batch-recipe-search > span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--input);
+  border-radius: 9px;
+  background: var(--background);
+}
+
+.batch-recipe-search svg {
+  flex: 0 0 auto;
+  color: var(--text-subtle);
+}
+
+.batch-recipe-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+.batch-recipe-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.batch-recipe-filters label {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  color: var(--text-subtle);
+  font-size: 10px;
+}
+
+.batch-recipe-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 5px 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--foreground);
+  font: inherit;
+}
+
+.batch-recipe-search input:focus-visible,
+.batch-recipe-filters select:focus-visible,
+.batch-complete-filter input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.batch-complete-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-subtle);
+  font-size: 11px;
+}
+
+.batch-recipe-results-label {
+  color: var(--text-subtle);
+  font-size: 10px;
+}
+
+.batch-recipe-choices {
+  display: grid;
+  gap: 7px;
+}
+
+.batch-recommendation > span {
+  display: block;
+  margin: 0 0 5px;
+  color: var(--text-subtle);
+  font-size: 10px;
+}
+
+.batch-recommendation + .batch-recommendation {
+  margin-top: 8px;
+}
+
+.batch-recipe-choice {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+}
+
+.batch-recipe-choice-image {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--surface-soft);
+}
+
+.batch-recipe-choice-image img {
+  object-fit: contain;
+  padding: 4px;
+}
+
+.batch-recipe-choice-main {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.batch-recipe-choice-main > strong {
+  overflow: hidden;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.batch-recipe-choice-meta,
+.batch-recipe-row-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  color: var(--text-subtle);
+  font-size: 9px;
+}
+
+.batch-planned-recipes {
+  min-width: 0;
+}
+
+.batch-recipe-row[draggable="true"] {
+  cursor: grab;
+}
+
+.batch-recipe-row[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+.batch-recipe-row-badges .recipe-badge {
+  padding: 3px 6px;
+  font-size: 9px;
+}
+
+.batch-recipe-effects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.batch-recipe-effects li {
+  padding: 4px 7px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-subtle);
+  font-size: 9px;
+}
+
+.batch-recipe-ingredient-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.batch-recipe-row-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.batch-recipe-row-controls .recipe-button {
+  min-height: 32px;
+  padding: 5px 8px;
+  font-size: 10px;
+}
+
+.batch-recipe-row-actions {
+  display: grid;
+  gap: 4px;
+}
+
+.batch-recipe-row-actions .recipe-icon-button,
+.batch-portions-control .recipe-icon-button {
+  width: 30px;
+  height: 30px;
+}
+
+.batch-portions-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.batch-portions-control input {
+  width: 52px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.batch-cooked-count {
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--text-subtle);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.batch-empty-inline {
+  margin: 0;
+  padding: 15px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  color: var(--text-subtle);
+  font-size: 12px;
+}
+
+.batch-add-toast {
+  position: fixed;
+  z-index: 110;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(440px, calc(100vw - 32px));
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 12px 34px rgb(0 0 0 / 24%);
+  font-size: 12px;
+}
+
+.batch-add-toast a {
+  color: var(--primary);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.batch-add-toast .recipe-icon-button {
+  width: 28px;
+  height: 28px;
 }
 
 .recipe-finder-layout {
@@ -4176,6 +4637,44 @@ a {
 
   .batch-planner-panel {
     padding: 14px;
+  }
+
+  .batch-planner-layout.has-selector {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .batch-recipe-selector {
+    padding: 12px;
+  }
+
+  .batch-recipe-row {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .batch-recipe-image {
+    width: 42px;
+    height: 42px;
+  }
+
+  .batch-recipe-row-actions {
+    grid-column: 2;
+    display: flex;
+  }
+
+  .batch-recipe-choice {
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+  }
+
+  .batch-recipe-choice-image {
+    width: 38px;
+    height: 38px;
+  }
+
+  .batch-add-toast {
+    left: max(12px, env(safe-area-inset-left));
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
   }
 
   .batch-appliance-groups {

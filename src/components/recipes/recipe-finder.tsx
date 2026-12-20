@@ -7,6 +7,7 @@ import { useTranslations } from "next-intl";
 import { BatchPlannerDrawer } from "@/components/recipes/batch-planner";
 import { ApplianceBadge, RecipeImage, TierBadge } from "@/components/recipes/recipe-components";
 import { Link } from "@/i18n/navigation";
+import { isBatchPortionLimitReached } from "@/lib/batch-cooking";
 import { findRecipes } from "@/lib/recipe-domain";
 import { getRecipeImagePath, getRecipeName } from "@/lib/recipe-format";
 import { useRecipeStore } from "@/store/recipe-store";
@@ -70,11 +71,14 @@ export function RecipeFinder({
 }) {
   const t = useTranslations("recipesPage");
   const addBatchRecipe = useRecipeStore((state) => state.addBatchRecipe);
+  const batchItems = useRecipeStore((state) => state.batchItems);
   const [query, setQuery] = useState("");
   const [selectedItemIds, setSelectedItemIds] = useState<string[]>([]);
   const [selectedAppliances, setSelectedAppliances] = useState<RecipeAppliance[]>([]);
-  const [cookingLevel, setCookingLevel] = useState(1);
+  const cookingLevel = useRecipeStore((state) => state.cookingLevel);
+  const setCookingLevel = useRecipeStore((state) => state.setCookingLevel);
   const [plannerOpen, setPlannerOpen] = useState(false);
+  const [batchNotice, setBatchNotice] = useState<{ added: number; skipped: number } | null>(null);
 
   const visibleItems = useMemo(() => {
     const search = query.trim();
@@ -102,6 +106,11 @@ export function RecipeFinder({
       ),
     [recipes, selectedItemIds, itemCategories, selectedAppliances, cookingLevel],
   );
+  const addableRecipes = results.ready.filter((recipe) => {
+    const portions =
+      batchItems.find((item) => item.recipeId === recipe.id)?.portions ?? 0;
+    return !isBatchPortionLimitReached(portions);
+  });
 
   const toggleItem = (id: string, checked: boolean) =>
     setSelectedItemIds((current) =>
@@ -116,8 +125,13 @@ export function RecipeFinder({
         : current.filter((entry) => entry !== appliance),
     );
   const addReadyRecipes = () => {
-    results.ready.forEach(({ id }) => addBatchRecipe(id));
-    setPlannerOpen(true);
+    if (!results.ready.length) return;
+    addableRecipes.forEach(({ id }) => addBatchRecipe(id));
+    setBatchNotice({
+      added: addableRecipes.length,
+      skipped: results.ready.length - addableRecipes.length,
+    });
+    if (addableRecipes.length) setPlannerOpen(true);
   };
 
   return (
@@ -200,7 +214,8 @@ export function RecipeFinder({
             <span>{t("finder.cookingLevelLabel")}</span>
             <input
               min={1}
-              onChange={(event) => setCookingLevel(Math.max(1, Number(event.currentTarget.value) || 1))}
+              max={10}
+              onChange={(event) => setCookingLevel(Number(event.currentTarget.value) || 1)}
               type="number"
               value={cookingLevel}
             />
@@ -224,6 +239,14 @@ export function RecipeFinder({
             <Plus aria-hidden="true" size={15} />
             {t("finder.addAllToBatch")}
           </button>
+          {batchNotice ? (
+            <p aria-live="polite" className="recipe-status-message" role="status">
+              {t("finder.batchAddSummary", batchNotice)}{" "}
+              {batchNotice.added ? (
+                <Link href="/tools/batch-cooking">{t("planner.openBatchCooking")}</Link>
+              ) : null}
+            </p>
+          ) : null}
           <BatchPlannerDrawer
             items={items}
             locale={locale}

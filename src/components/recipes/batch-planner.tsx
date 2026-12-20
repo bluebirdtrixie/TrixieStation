@@ -5,16 +5,20 @@ import {
   Clipboard,
   CookingPot,
   Plus,
-  Trash2,
   X,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
-import { Link } from "@/i18n/navigation";
-import { RecipeImage } from "@/components/recipes/recipe-components";
+import { BatchRecipeList } from "@/components/recipes/batch-recipe-list";
+import { BatchIngredientsPanel } from "@/components/recipes/batch-ingredients-panel";
+import { BatchRecipeSelector } from "@/components/recipes/batch-recipe-selector";
 import { getLocalizedText } from "@/lib/catalog";
-import { aggregateBatchIngredients, isRecipeComplete } from "@/lib/recipe-domain";
-import { getRecipeImagePath, getRecipeName } from "@/lib/recipe-format";
+import {
+  calculateBatchIngredients,
+  calculateBatchShortages,
+  isBatchPortionLimitReached,
+} from "@/lib/batch-cooking";
+import { getRecipeName } from "@/lib/recipe-format";
 import { useRecipeStore } from "@/store/recipe-store";
 import type { Locale, Recipe, RecipeItem } from "@/types/catalog";
 
@@ -41,20 +45,32 @@ function BatchPlannerPanel({
   locale,
   onClose,
   closeRef,
+  showSelector = false,
 }: {
   recipes: Recipe[];
   items: RecipeItem[];
   locale: Locale;
   onClose?: () => void;
   closeRef?: RefObject<HTMLButtonElement | null>;
+  showSelector?: boolean;
 }) {
   const t = useTranslations("recipesPage");
   const hasHydrated = useRecipeStore((state) => state.hasHydrated);
   const batchItems = useRecipeStore((state) => state.batchItems);
   const inventory = useRecipeStore((state) => state.inventory);
+  const genericAllocations = useRecipeStore((state) => state.genericAllocations);
+  const includeReserve = useRecipeStore((state) => state.includeReserve);
+  const cookedRecipeCounts = useRecipeStore((state) => state.cookedRecipeCounts);
+  const cookedRecipeIds = useRecipeStore((state) => state.cookedRecipeIds);
+  const cookingLevel = useRecipeStore((state) => state.cookingLevel);
+  const addBatchRecipe = useRecipeStore((state) => state.addBatchRecipe);
   const setPortions = useRecipeStore((state) => state.setPortions);
+  const duplicateBatchRecipe = useRecipeStore((state) => state.duplicateBatchRecipe);
+  const recordCookedPortion = useRecipeStore((state) => state.recordCookedPortion);
+  const moveBatchRecipe = useRecipeStore((state) => state.moveBatchRecipe);
   const removeBatchRecipe = useRecipeStore((state) => state.removeBatchRecipe);
   const setInventory = useRecipeStore((state) => state.setInventory);
+  const setGenericAllocation = useRecipeStore((state) => state.setGenericAllocation);
   const clearBatch = useRecipeStore((state) => state.clearBatch);
   const [notice, setNotice] = useState("");
 
@@ -62,7 +78,8 @@ function BatchPlannerPanel({
     const recipe = recipes.find(({ id }) => id === item.recipeId);
     return recipe ? [{ recipe, portions: item.portions }] : [];
   });
-  const totals = aggregateBatchIngredients(entries);
+  const totals = calculateBatchIngredients(entries, includeReserve);
+  const shortages = calculateBatchShortages(totals, inventory, genericAllocations);
   const itemById = new Map(items.map((item) => [item.id, item]));
   const applianceOrder = ["cooking-pot", "blender", "oven"];
   const groupedRecipes = applianceOrder.map((appliance) => ({
@@ -70,7 +87,21 @@ function BatchPlannerPanel({
     recipes: entries.filter((entry) => entry.recipe.appliance === appliance),
   }));
   const unassigned = entries.filter((entry) => !entry.recipe.appliance);
-  const progressLabel = t("planner.itemCount", { count: entries.length });
+  const totalPortions = entries.reduce((sum, entry) => sum + entry.portions, 0);
+  const Heading = showSelector ? "h1" : "h2";
+  const plannedPortions = Object.fromEntries(
+    batchItems.map(({ recipeId, portions }) => [recipeId, portions]),
+  );
+
+  function reorderRecipe(sourceId: string, targetId: string) {
+    const sourceIndex = entries.findIndex(({ recipe }) => recipe.id === sourceId);
+    const targetIndex = entries.findIndex(({ recipe }) => recipe.id === targetId);
+    if (sourceIndex < 0 || targetIndex < 0 || sourceIndex === targetIndex) return;
+    const direction = targetIndex > sourceIndex ? 1 : -1;
+    for (let index = sourceIndex; index !== targetIndex; index += direction) {
+      moveBatchRecipe(sourceId, direction);
+    }
+  }
 
   function getIngredientName(entry: (typeof totals)[number]): string {
     if (entry.type === "category") {
@@ -120,13 +151,27 @@ function BatchPlannerPanel({
     URL.revokeObjectURL(url);
   }
 
+  function addRecipe(recipeId: string) {
+    if (isBatchPortionLimitReached(plannedPortions[recipeId] ?? 0)) {
+      setNotice(t("planner.portionLimitReached"));
+      return;
+    }
+    addBatchRecipe(recipeId);
+    setNotice(t("planner.addedToBatch"));
+  }
+
   return (
     <section aria-labelledby="batch-planner-title" className="batch-planner-panel">
       <header className="batch-planner-heading">
         <div>
-          <p className="recipe-page-kicker">{progressLabel}</p>
-          <h2 id="batch-planner-title">{t("planner.title")}</h2>
+          <p className="recipe-page-kicker">
+            {t("planner.plannedCount", { count: entries.length })}
+          </p>
+          <Heading id="batch-planner-title">{t("planner.title")}</Heading>
           <p>{t("planner.description")}</p>
+          <span className="batch-planned-portions">
+            {t("planner.portionCount", { count: totalPortions })}
+          </span>
         </div>
         {onClose ? (
           <button
@@ -141,124 +186,82 @@ function BatchPlannerPanel({
         ) : null}
       </header>
 
-      {!hasHydrated || entries.length === 0 ? (
-        <div className="batch-planner-empty">
-          <CookingPot aria-hidden="true" size={24} />
-          <p>{t("planner.empty")}</p>
-          <span>{t("planner.addOne")}</span>
+      {!hasHydrated ? (
+        <div aria-busy="true" aria-label={t("planner.loading")} className="batch-planner-skeleton">
+          <span />
+          <span />
+          <span />
         </div>
       ) : (
-        <>
-          <div className="batch-planner-recipes">
-            {entries.map(({ recipe, portions }) => {
-              const name = getRecipeName(recipe, locale);
-              return (
-                <article className="batch-recipe-row" key={recipe.id}>
-                  <Link
-                    aria-label={name}
-                    className="batch-recipe-image"
-                    href={`/recipes/${recipe.slug}`}
-                  >
-                    <RecipeImage alt="" src={getRecipeImagePath(recipe)} />
-                  </Link>
-                  <div className="batch-recipe-row-main">
-                    <Link href={`/recipes/${recipe.slug}`}>{name}</Link>
-                    {!isRecipeComplete(recipe) ? (
-                      <p className="batch-incomplete-note">{t("planner.recipeWarning")}</p>
-                    ) : null}
-                    <label className="batch-portions-control">
-                      <span>{t("planner.portions")}</span>
-                      <input
-                        min={1}
-                        onChange={(event) =>
-                          setPortions(recipe.id, Number(event.currentTarget.value))
-                        }
-                        type="number"
-                        value={portions}
-                      />
-                    </label>
-                  </div>
-                  <button
-                    aria-label={t("planner.remove", { name })}
-                    className="recipe-icon-button"
-                    onClick={() => removeBatchRecipe(recipe.id)}
-                    type="button"
-                  >
-                    <Trash2 aria-hidden="true" size={15} />
-                  </button>
-                </article>
-              );
-            })}
-          </div>
+        <div className={`batch-planner-layout${showSelector ? " has-selector" : ""}`}>
+          {showSelector ? (
+            <BatchRecipeSelector
+              cookedRecipeIds={cookedRecipeIds}
+              items={items}
+              locale={locale}
+              onAdd={addRecipe}
+              plannedPortions={plannedPortions}
+              recipes={recipes}
+            />
+          ) : null}
+          <div className="batch-planner-plan-area">
+            {entries.length ? (
+              <>
+                <BatchRecipeList
+                  cookedRecipeCounts={cookedRecipeCounts}
+                  cookingLevel={cookingLevel}
+                  entries={entries}
+                  items={items}
+                  locale={locale}
+                  onCookOne={recordCookedPortion}
+                  onDuplicate={duplicateBatchRecipe}
+                  onMove={moveBatchRecipe}
+                  onPortions={setPortions}
+                  onRemove={removeBatchRecipe}
+                  onReorder={reorderRecipe}
+                />
+                <div className="batch-appliance-groups">
+                  {[...groupedRecipes, { appliance: "", recipes: unassigned }].map(
+                    ({ appliance, recipes: applianceRecipes }) =>
+                      applianceRecipes.length ? (
+                        <section
+                          className="batch-appliance-group"
+                          key={appliance || "unassigned"}
+                        >
+                          <h3>
+                            {appliance
+                              ? t("planner.applianceGroup", { appliance })
+                              : t("planner.applianceNotListed")}
+                          </h3>
+                          {applianceRecipes.map(({ recipe, portions }) => (
+                            <p key={recipe.id}>
+                              {getRecipeName(recipe, locale)} ×{portions}
+                            </p>
+                          ))}
+                        </section>
+                      ) : null,
+                  )}
+                </div>
 
-          <div className="batch-appliance-groups">
-            {[...groupedRecipes, { appliance: "", recipes: unassigned }].map(
-              ({ appliance, recipes: applianceRecipes }) =>
-                applianceRecipes.length ? (
-                  <section className="batch-appliance-group" key={appliance || "unassigned"}>
-                    <h3>
-                      {appliance
-                        ? t("planner.applianceGroup", { appliance })
-                        : t("planner.applianceNotListed")}
-                    </h3>
-                    {applianceRecipes.map(({ recipe, portions }) => (
-                      <p key={recipe.id}>
-                        {getRecipeName(recipe, locale)} ×{portions}
-                      </p>
-                    ))}
-                  </section>
-                ) : null,
-            )}
-          </div>
-
-          <section aria-labelledby="batch-ingredients-title" className="batch-ingredients">
-            <div className="batch-section-heading">
-              <h3 id="batch-ingredients-title">{t("planner.ingredientTotals")}</h3>
-              <p>{t("planner.selectIngredientWarning")}</p>
-            </div>
-            {totals.length ? (
-              <ul>
-                {totals.map((entry) => {
-                  const ingredientName = getIngredientName(entry);
-                  const stock = inventory[entry.key] ?? 0;
-                  const shortage = Math.max(0, entry.qty - stock);
-                  return (
-                    <li key={entry.key}>
-                      <span className="batch-ingredient-name">
-                        {entry.type === "category" ? (
-                          <span aria-hidden="true" className="generic-ingredient-mark">∿</span>
-                        ) : null}
-                        {ingredientName}
-                        <strong>×{entry.qty}</strong>
-                      </span>
-                      <label className="batch-stock-input">
-                        <span className="sr-only">
-                          {t("planner.stockLabel")}: {ingredientName}
-                        </span>
-                        <input
-                          min={0}
-                          onChange={(event) =>
-                            setInventory(entry.key, Number(event.currentTarget.value))
-                          }
-                          placeholder={t("planner.stockPlaceholder")}
-                          type="number"
-                          value={stock || ""}
-                        />
-                      </label>
-                      {shortage > 0 ? (
-                        <span className="batch-shortage">
-                          {t("planner.shortage", { count: shortage })}
-                        </span>
-                      ) : null}
-                    </li>
-                  );
-                })}
-              </ul>
+                <BatchIngredientsPanel
+                  allocations={genericAllocations}
+                  items={items}
+                  locale={locale}
+                  onAllocationChange={setGenericAllocation}
+                  onInventoryChange={setInventory}
+                  shortages={shortages}
+                  totals={totals}
+                />
+              </>
             ) : (
-              <p className="recipe-missing-copy">{t("detail.dataNotAvailable")}</p>
+              <div className="batch-planner-empty">
+                <CookingPot aria-hidden="true" size={24} />
+                <p>{t("planner.empty")}</p>
+                <span>{t("planner.addOne")}</span>
+              </div>
             )}
-          </section>
-        </>
+          </div>
+        </div>
       )}
 
       <div className="batch-planner-actions">
@@ -381,7 +384,7 @@ export function BatchPlannerPage({
 }) {
   return (
     <main className="recipe-tools-page page-shell">
-      <BatchPlannerPanel items={items} locale={locale} recipes={recipes} />
+      <BatchPlannerPanel items={items} locale={locale} recipes={recipes} showSelector />
     </main>
   );
 }

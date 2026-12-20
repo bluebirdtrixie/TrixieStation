@@ -12,6 +12,7 @@ import {
   RecipeImage,
   TierBadge,
 } from "@/components/recipes/recipe-components";
+import { BatchAddButton } from "@/components/recipes/batch-add-button";
 import { RecipeDetailActions } from "@/components/recipes/recipe-detail-actions";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -305,6 +306,7 @@ export default async function RecipeDetailPage({
         <aside className="recipe-detail-sidebar">
           <section className="recipe-sidebar-panel">
             <RecipeDetailActions />
+            <BatchAddButton recipeId={recipe.id} />
           </section>
 
           <nav aria-label={t("detail.breadcrumbRecipes")} className="recipe-detail-pagination">
